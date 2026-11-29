@@ -1,1 +1,1 @@
-active: "" # name of the active profile under profiles: (internal/batcher.Active); the template default is the cautious profile, and an empty value resolves to the identity batchifier (one card, one batch)
+{}
