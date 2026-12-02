@@ -1,5 +1,3 @@
-discussion:
-    model: opus[effort=high] # model-spec for the discussion-phase interview agent (see contracts/specs/llm-model-spec.md)
 code:
     hard_max_bounces: 4 # hard cap of the Code-Review perch: a round numbered at or past it is never continued, it is accepted or escalated hard-cap; 0 takes review_hard_max_bounces
 review:
