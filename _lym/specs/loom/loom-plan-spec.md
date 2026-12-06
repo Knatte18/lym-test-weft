@@ -1,4 +1,4 @@
-<!-- lym-stencil: sha256=32346473c2e29d66853867b0c7bf59a02f1ef0b2cc083eb3fafbe65810c20a99 build=039e596dafa9a5e45ab12174d90d5d1baf4fea93 time=2026-12-02T12:11:52Z -->
+<!-- lym-stencil: sha256=4810f603ffd8c2b551e8222eba694fc38f8b076609ff5ace834b89513513ceba build=7a25dac7151686e8b597ca6cea19620307b3f7be time=2026-12-06T15:49:27Z -->
 
 # Loom plan-spec — flat card list
 
@@ -61,7 +61,7 @@ _lym/plan/
 format: 5
 approved: true
 root: <optional worktree-relative dir>   # see Card path resolution below
-language: go                             # optional; "go" (default), "csharp" or "none"
+language: go                             # optional; a language row's name or its glyph alphabet's name; "go" by default
 first_card: 1                            # optional positive integer, default 1; see Numbering below
 ```
 
@@ -180,10 +180,11 @@ A card's target, `Uses` and `Rename` entries are classified by shape alone, in t
 4. Otherwise a ref with no `.` and no `/` is a **path**: an extensionless repository-root file such as `Makefile`.
 5. Otherwise it is a **bare symbol** (`shedrecipe.Lookup`).
 
-`language:` sets the glyph alphabet:
+`language:` names a language row (`docs/languages.md`) by the row's name or by its glyph alphabet's name.
+The row's glyph alphabet sets the plan's:
 `go`, the default, reads refs in Go's glyph grammar;
-`csharp` in C#'s, per `loom-plan-csharp-spec.md`;
-`none` opts out of the alphabet and skips every glyph check.
+`csharp`, the glyph alphabet of the `dotnet` row, which `dotnet` names too, reads them in C#'s, per `loom-plan-csharp-spec.md`;
+`none`, like any row with no glyph alphabet, opts out of the alphabet and skips every glyph check.
 The writer sets `csharp` when the code the cards change is C#.
 
 Two hard rules hold under `go` and `csharp`:
@@ -340,9 +341,11 @@ so a plan names no gate, tier list or target list.
 
 - **Per card.** The fork runs `lym gate test --gate card --card <card id>`.
   The call computes the card's packages from the plan and runs every tier the key lists over them alone.
+  It also runs tier1 over the packages where the change edits a test file and that hold tier1 tests, unless the key lists tier1 or a tier that covers it.
   It then runs the `//lym:guard` tests of the tiers the key lists, and the lints the key lists.
   A higher tier's `//lym:guard` tests wait for the batch gate.
-  It does not test the rest of the module or the tiers the key leaves out,
+  It does not test the rest of the module,
+  or the tiers the key leaves out, tier1 aside over those packages,
   and a passing call names the declared tiers it did not run.
 - **Per batch.** The fork runs `lym gate test --gate batch` after its last card.
   The call carries one `--card <card id>` per card of the batch.

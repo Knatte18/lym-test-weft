@@ -1,4 +1,4 @@
-<!-- lym-stencil: sha256=2d4cbe9f6d9d1edc6bea92d2da3ec24480f41eb1001fc8a48784287b697f703e build=055ad6cdef701a1c5d428abaf31314b6ed4266bf time=2026-12-02T10:08:54Z -->
+<!-- lym-stencil: sha256=665d17092179dd542d1db44755c374d0e1ceda5e1cadec61d0d67bd63fee7852 build=7a25dac7151686e8b597ca6cea19620307b3f7be time=2026-12-06T15:49:27Z -->
 
 # Loom plan-checks spec — the plan gate's validation checks
 
@@ -37,11 +37,10 @@ Under `language: none` the glyph checks are skipped:
 ## Frontmatter, index and numbering
 
 - `format-unrecognized` — `format:` is not `5`.
-- `plan-language-unrecognized` — `language:` is set to anything but `go`, `csharp` or `none`.
+- `plan-language-unrecognized` — `language:` names no language row, by a row's name or its glyph alphabet's name.
 - `plan-language-mismatch` — `language:` does not fit the files the cards target:
-  under `go`, the file targets are `.cs` files and no `.go` file,
-  or *(planglyph)* the targets resolve into `.cs` files only;
-  under `csharp`, they are `.go` files and no `.cs` file.
+  the file targets are source files of another row with a glyph alphabet and none are of the plan's own row,
+  or *(planglyph)*, under `go`, the targets resolve into such another row's files only.
   A member glyph, a `plan:` handle or an extensionless self glyph silences the plan-text half.
   The resolve half runs only while no card is done.
   It is silent when a card creates a declaration whose head opens with a Go keyword.

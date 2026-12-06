@@ -1,4 +1,4 @@
-<!-- lym-stencil: sha256=3c6d4f2c849fe5f4ad0d6219abf322362e36e4e40908c027fcd069ee98714681 build=2bc62d626810d8eb25759e08749fa2a1a411e4bc time=2026-11-27T15:03:55Z -->
+<!-- lym-stencil: sha256=70ee1335a4a9d8036d038a3fb716612ee79607b8848794f9289365edda1d3852 build=7a25dac7151686e8b597ca6cea19620307b3f7be time=2026-12-06T15:49:27Z -->
 
 # Discussion spec — the decision record, the support log and the relevant list
 
@@ -91,7 +91,7 @@ A Record-Write record's citations are not tested, and neither is its relevant li
   `_lym/` and `.lym/` paths are never tested.
   A path must exist in the worktree, and a token ending in `/` must be a directory; otherwise the check reports `citation-path-missing`.
 - A token is a glyph when it parses as a member glyph `<unit>#<member>` whose unit holds a `/` or `.`
-  and does not name an existing file other than a `.go` or `.cs` one.
+  and does not name an existing file other than a source file of a language row with a glyph alphabet.
   So `docs/overview.md#Modules`, `C#` and `## Decisions` are no glyph.
   A Go symbol is cited qualified with its package, `pkg.Member` or `pkg.Member.Sub`, or as a glyph.
   A trailing call parenthesis is ignored.

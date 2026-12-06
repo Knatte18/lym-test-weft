@@ -1,4 +1,4 @@
-<!-- lym-stencil: sha256=c8e76545ec460a9ffeee9a292a1b51b5d19d2d8d17183b244b88c50022d8dc9f build=8c2df4358219f2e05ef6d121d53a782862a5b39a time=2026-12-02T12:29:28Z -->
+<!-- lym-stencil: sha256=44a7a02f25a7216d6cd990cda53a5f1036f1e6e566f41d55f75c48521fce2dad build=7a25dac7151686e8b597ca6cea19620307b3f7be time=2026-12-06T15:49:27Z -->
 
 # Raddle proposal-spec — how a Sketch splits into filed entries
 
@@ -46,8 +46,8 @@ A part holds:
 - `labels` — the module labels of the modules the part's own work changes, at least one, each listed once and each a module label of the board's vocabulary.
   A label the Sketch does not carry is allowed, since a split can find a module the Sketch's labels missed.
   Raddle-File files the part with its `type` and these labels, and the project with its `type` and every label its parts carry.
-- `recipe` — `jacquard` or `darn`.
-  A part is filed with its decision record, so a part that needs a plan names `jacquard`, which builds from that record, and never `tapestry`.
+- `recipe` — `arras` or `darn`.
+  A part is filed with its decision record, so a part that needs a plan names `arras`, which builds from that record, and never `tapestry`.
 - `profile` — a profile of `profiles.yaml` that holds a block for that recipe.
 - `decisions` — the Sketch decision ids the part builds, such as `D3`.
 - `packages` — a list of `{path, size}`, `size` the rough number of changed lines.
@@ -60,6 +60,7 @@ A part holds:
   The Sketch's own record keeps its bullets.
 - `expected_cost_usd` — a number, or null when a cell the figure rests on reads "too few runs".
 - `cost_line` — one line saying what the figure rests on and why the part's split stands.
+  It states the sum of the part's package sizes as `<N> changed lines`, `N` in digits with or without thousands commas.
 
 `cost` holds:
 
@@ -67,23 +68,11 @@ A part holds:
 - `line` — one line saying what the figure rests on.
 - `next_best` — `{split, expected_usd, line}`: the next-best split in one line, its expected cost and the line that says what that figure rests on.
 - `cells` — the `lym report cost` cells both figures rest on, each `{recipe, profile, stored_record}`.
-  A jacquard part is filed as discussed, so its cost rests on the jacquard cell with `stored_record` true,
+  An arras part is filed as discussed, so its cost rests on the arras cell with `stored_record` true,
   where `lym report cost` counts such runs.
 
 Shape `tapestry` has exactly one part, which builds every decision.
 Every filed slug, each part's and the project's, is new, and one the board's slug rules admit: free on the board and in the raddle store, and not the Sketch's.
-The one exception is a perch-mode run's project, whose slug is the run's own entry.
-
-## Perch mode
-
-A run whose recipe rows hold a split perch, a Bouncer row over the proposal, records perch mode in its raddle state at Raddle-Write's first call.
-The perch's approval files the proposal in place of the operator's, so `loom.raddle.auto_approve` is never read.
-In perch mode the checks allow two outcomes:
-
-- One task: shape `tapestry`, or shape `tasks` with one part.
-- A family: shape `project` whose `project.slug` is the run's own entry.
-
-Shape `beam`, shape `tasks` with more than one part and shape `project` under another slug fail `perch-outcome`.
 
 ## Checks
 
@@ -96,6 +85,7 @@ The gate, `raddle-propose` and `raddle-approve` run the checks of the proposal a
 - `criterion-uncarried`, `risk-uncarried` — an Acceptance criterion or Open risk bullet of the record that no part carries;
   an Open risk bullet `settled_risks` lists is exempt.
 - `criterion-unknown`, `risk-unknown` — a bullet a part carries that the record does not hold.
+- `criterion-cut`, `risk-cut` — a carried text that is only the start of a record bullet, such as one that stops before the bullet's later paragraph; it is reported instead of `criterion-unknown` or `risk-unknown`.
 - `risk-settled-invalid` — a `settled_risks` entry whose `risk` is no Open risks bullet of the record or is carried by a part too,
   whose `landed` is empty or lists a slug the bullet does not set in backticks,
   or whose bullet sets in backticks a task or project open on the board, the run's own entry aside.
@@ -110,20 +100,28 @@ The gate, `raddle-propose` and `raddle-approve` run the checks of the proposal a
 - `board-unchecked` — an open task or project, other than the run's own entry, that carries a module label the Sketch carries and is absent from `board_checked`.
 - `depends-cycle` — a cycle in `depends_on`.
 - `depends-unknown` — a `depends_on` that names no part, no board entry and no `board_checked` entry; a `board_checked` entry that is gone from the board passes as landed.
+- `depends-landed` — a `depends_on` that names a task or project done on the board.
+- `depends-missing` — a part that lists a package an open task on the board also changes, when no `depends_on` path from the part reaches that task, a path through a board task's own `depends_on` included, and the part's `cost_line` does not name its slug.
+  A task changes the files its run in flight has changed since it forked, and the packages its part lists in another Sketch's approved proposal in the raddle store, a draft's included.
+  A file changes a package when it lies directly in the package's directory.
+  The run's own entry is never weighed.
 - `packages-shared` — two parts with no `depends_on` path between them that list a common package.
-- `recipe-invalid` — a recipe that is neither `jacquard` nor `darn`; for a part naming `tapestry` the finding names `jacquard` as the recipe of a part filed from a Sketch.
+- `recipe-invalid` — a recipe that is neither `arras` nor `darn`; for a part naming `tapestry` the finding names `arras` as the recipe of a part filed from a Sketch.
 - `profile-unknown` — a profile that `profiles.yaml` does not hold, or holds without a block for the part's recipe.
 - `type-invalid` — a part's or the project's type that is not in the board's vocabulary, or is `sketch`.
 - `labels-missing` — a part with no module label.
 - `label-unknown` — a part label that is not a module label of the board's vocabulary, a type label included.
 - `label-duplicate` — a part that lists one module label more than once.
 - `slug-taken` — a new slug already on the board or in the raddle store; the run's own entry is exempt, which `slug-sketch` judges.
-- `slug-sketch` — a filed slug equal to the Sketch's; a perch-mode project whose slug is the run's own entry is exempt.
+- `slug-sketch` — a filed slug equal to the Sketch's.
 - `slug-duplicate` — a slug that two filed entries share.
 - `slug-invalid` — a filed slug the board's slug rules refuse: one over the board's slug length limit, the reserved `root`, or one the pair slug rule refuses, which `lym board` writes and pair creation apply; its way forward is a slug the board admits.
 - `shape-invalid` — a `tapestry` shape with other than one part or with a part that does not build every decision, a `project` or `beam` shape with no project, or another shape with one.
-- `perch-outcome` — in perch mode, a proposal that is neither one task nor one project under the run's own entry.
 - `cost-missing` — a missing proposal cost line or next-best cost line.
+- `cost-line-sum` — a part whose `cost_line` states no `<N> changed lines` equal to the sum of its package sizes.
+- `darn-over-size` — a `darn` part whose package sizes sum past 2,000 changed lines.
+
+Raddle-File runs every check but `depends-landed`, `depends-missing` and `cost-line-sum`, which weigh the board and the cost line as the approval saw them.
 
 The re-check against the board runs at `raddle-approve` and in Raddle-File, which runs it before its first step and again inside its board write.
 It passes only when it names none of these failures:
@@ -142,7 +140,7 @@ A proposal edited since is not skipped: the stage then holds another hash, and e
 
 The approval hash is the SHA-256 of the proposal file's bytes, in hex.
 `raddle-approve` records it, and in interactive mode Raddle-File files only a proposal whose hash matches the recorded approval.
-Auto and perch mode file with no approval match, and `raddle-approve` refuses in perch mode.
+Auto mode files with no approval match.
 
 ## Example
 
@@ -157,7 +155,7 @@ Auto and perch mode file with no approval match, and `raddle-approve` refuses in
       "title": "Usage record writer",
       "type": "feature",
       "labels": ["shed"],
-      "recipe": "jacquard",
+      "recipe": "arras",
       "profile": "standard",
       "decisions": ["D1", "D2"],
       "packages": [{"path": "internal/shedrun", "size": 120}],
@@ -167,14 +165,14 @@ Auto and perch mode file with no approval match, and `raddle-approve` refuses in
       "criteria": ["D1 and D2: every session leaves one record file"],
       "pattern_changes": [],
       "expected_cost_usd": null,
-      "cost_line": "the jacquard cell reads too few runs; one part, since the work changes a single package"
+      "cost_line": "the arras cell reads too few runs; 120 changed lines in one part, since the work changes a single package"
     }
   ],
   "cost": {
     "expected_usd": null,
-    "line": "one jacquard part; its cell reads too few runs",
-    "next_best": {"split": "two parts", "expected_usd": null, "line": "two jacquard parts; the same cell reads too few runs"},
-    "cells": [{"recipe": "jacquard", "profile": "standard", "stored_record": true}]
+    "line": "one arras part; its cell reads too few runs",
+    "next_best": {"split": "two parts", "expected_usd": null, "line": "two arras parts; the same cell reads too few runs"},
+    "cells": [{"recipe": "arras", "profile": "standard", "stored_record": true}]
   }
 }
 ```
