@@ -1,3 +1,2 @@
-# This file holds the hub's tuned values over lym's template.
-plan:
-    model: opus[effort=high] # model-spec for the plan-phase producer agent (see contracts/specs/llm-model-spec.md)
+# jacquard.yaml: the jacquard config module is now arras; its values live in arras.yaml.
+# The operator's "lym config reconcile --layer default --apply", run from the hub's prime worktree, removes this file.

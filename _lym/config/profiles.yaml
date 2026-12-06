@@ -14,7 +14,7 @@ defaults:
   darn: light
   motif: solid
   raddle: light
-  jacquard: solid
+  arras: solid
 speed:
   tapestry:
     loom: {code: {hard_max_bounces: 2, max_bounces: 1, reviewer_fan: ""}}
@@ -22,7 +22,7 @@ speed:
       discussion:
         hard_max_bounces: 1
         max_bounces: 0
-    jacquard:
+    arras:
       plan:
         hard_max_bounces: 1
         max_bounces: 0
@@ -37,12 +37,9 @@ speed:
     loom: {code: {hard_max_bounces: 1, max_bounces: 0}}
   raddle:
     loom: {raddle: {auto_approve: false}}
-  jacquard:
+  arras:
     loom: {code: {max_bounces: 1, hard_max_bounces: 2, reviewer_fan: ""}}
-    jacquard:
-      plan:
-        hard_max_bounces: 1
-        max_bounces: 0
+    arras: {plan: {max_bounces: 0, hard_max_bounces: 1}}
 light:
   tapestry:
     loom: {code: {hard_max_bounces: 2, max_bounces: 1}}
@@ -50,7 +47,7 @@ light:
       discussion:
         hard_max_bounces: 2
         max_bounces: 1
-    jacquard:
+    arras:
       plan:
         hard_max_bounces: 2
         max_bounces: 1
@@ -66,12 +63,9 @@ light:
     sampler: {code_review: true}
   raddle:
     loom: {raddle: {auto_approve: false}}
-  jacquard:
+  arras:
     loom: {code: {max_bounces: 1, hard_max_bounces: 2}}
-    jacquard:
-      plan:
-        hard_max_bounces: 2
-        max_bounces: 1
+    arras: {plan: {max_bounces: 1, hard_max_bounces: 2}}
 solid:
   tapestry:
     loom: {code: {hard_max_bounces: 2, max_bounces: 1}}
@@ -79,7 +73,7 @@ solid:
       discussion:
         hard_max_bounces: 3
         max_bounces: 2
-    jacquard:
+    arras:
       plan:
         hard_max_bounces: 3
         max_bounces: 2
@@ -95,12 +89,9 @@ solid:
     sampler: {code_review: true}
   raddle:
     loom: {raddle: {auto_approve: false}}
-  jacquard:
+  arras:
     loom: {code: {max_bounces: 1, hard_max_bounces: 2}}
-    jacquard:
-      plan:
-        hard_max_bounces: 3
-        max_bounces: 2
+    arras: {plan: {max_bounces: 2, hard_max_bounces: 3}}
 wide:
   tapestry:
     loom: {code: {hard_max_bounces: 2, max_bounces: 1}}
@@ -108,7 +99,7 @@ wide:
       discussion:
         hard_max_bounces: 4
         max_bounces: 3
-    jacquard:
+    arras:
       plan:
         hard_max_bounces: 3
         max_bounces: 2
@@ -124,12 +115,9 @@ wide:
     sampler: {code_review: true}
   raddle:
     loom: {raddle: {auto_approve: false}}
-  jacquard:
+  arras:
     loom: {code: {max_bounces: 1, hard_max_bounces: 2}}
-    jacquard:
-      plan:
-        hard_max_bounces: 3
-        max_bounces: 2
+    arras: {plan: {max_bounces: 2, hard_max_bounces: 3}}
 docs:
   darn:
     darn: {writer: "sonnet[medium]"}

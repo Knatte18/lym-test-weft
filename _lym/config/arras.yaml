@@ -1,0 +1,3 @@
+# This file holds the hub's tuned values over lym's template.
+plan:
+    model: opus[effort=high] # model-spec for the plan-phase producer agent (see contracts/specs/llm-model-spec.md)
