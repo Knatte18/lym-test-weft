@@ -1,1 +1,2 @@
 {"time":"2026-12-06T15:55:11.561979223Z","id":"d21de9f3e4c47cec","machine":"neve","actor":"ly:orch","kind":"config-change","what":"area.enabled absent → true in the default layer","why":""}
+{"time":"2026-12-06T15:55:32.609025507Z","id":"b8f4fbcc51578b03","machine":"neve","actor":"ly:orch","kind":"config-change","what":"area.enabled false → true in the default layer","why":""}
