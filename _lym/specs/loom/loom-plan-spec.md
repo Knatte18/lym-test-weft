@@ -1,4 +1,4 @@
-<!-- lym-stencil: sha256=4810f603ffd8c2b551e8222eba694fc38f8b076609ff5ace834b89513513ceba build=7a25dac7151686e8b597ca6cea19620307b3f7be time=2026-12-06T15:49:27Z -->
+<!-- lym-stencil: sha256=3994c79a8c51fd9ed7153c5a88e08dd4033932fad042e0266a1e3b4398d6325e build=a6e3e38ab14393dbd1c4c642da208b1e4892a60f time=2026-12-07T11:20:51Z -->
 
 # Loom plan-spec — flat card list
 
@@ -252,6 +252,10 @@ The section is reproduced verbatim:
 ```
 
 A hub with an empty `language.rename_tools` list cannot run a symbol pair (`rename-tool-missing`).
+Before a batch holding a symbol pair begins, each `language.rename_checks` command runs from the worktree root;
+one that exits non-zero refuses the batch, naming the command and its output.
+An empty `language.rename_checks` list runs no check.
+With a rename tool listed, the batch then goes ahead with a warning that the tool was not checked.
 
 ## Plan: handles
 
