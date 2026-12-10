@@ -78,14 +78,14 @@ solid:
         hard_max_bounces: 3
         max_bounces: 2
   darn:
-    loom: {code: {hard_max_bounces: 3, max_bounces: 2, reviewer_model: "opus[medium]"}}
+    loom: {code: {hard_max_bounces: 2, max_bounces: 1, reviewer_model: "opus[medium]"}}
   motif:
     motif:
       discussion:
         hard_max_bounces: 3
         max_bounces: 2
   sampler:
-    loom: {code: {hard_max_bounces: 3, max_bounces: 2}}
+    loom: {code: {hard_max_bounces: 2, max_bounces: 1}}
     sampler: {code_review: true}
   raddle:
     loom: {raddle: {auto_approve: false}}
@@ -104,14 +104,14 @@ wide:
         hard_max_bounces: 3
         max_bounces: 2
   darn:
-    loom: {code: {hard_max_bounces: 4, max_bounces: 3, reviewer_model: "opus[medium]"}}
+    loom: {code: {hard_max_bounces: 2, max_bounces: 1, reviewer_model: "opus[medium]"}}
   motif:
     motif:
       discussion:
         hard_max_bounces: 4
         max_bounces: 3
   sampler:
-    loom: {code: {hard_max_bounces: 4, max_bounces: 3}}
+    loom: {code: {hard_max_bounces: 2, max_bounces: 1}}
     sampler: {code_review: true}
   raddle:
     loom: {raddle: {auto_approve: false}}
