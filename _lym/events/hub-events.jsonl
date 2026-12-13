@@ -79,3 +79,4 @@
 {"time":"2026-12-13T15:12:48.826071094Z","id":"a544d0e6ed6647ab","machine":"neve","actor":"parent","slug":"dummy-r2-greet","kind":"settle","what":"driver hand-back at failed of Darn-Write: the tackler handed the stop back","why":""}
 {"time":"2026-12-13T15:13:41.72213276Z","id":"3ea23333860e18c6","machine":"neve","actor":"lyt:DOBBY","slug":"dummy-r2-greet","kind":"halt","what":"read halt Darn-Write/20261213T151248.466797732Z-1 at Darn-Write: class unnamed, settle orch","why":"","class":"hand-back","beam":"lym-test","delivery":"wake"}
 {"time":"2026-12-13T15:14:22.772094905Z","id":"7d9af5843b767a4f","machine":"neve","actor":"ly:orch","kind":"config-change","what":"batten.open_window absent → false in the worktree layer","why":""}
+{"time":"2026-12-13T15:48:58.381538963Z","id":"1059f8d63a15e0d8","machine":"neve","actor":"tackler","slug":"dummy-r2-greet","kind":"settle","what":"driver spawn at failed of Darn-Write: tackler spawned, to attempt-2","why":""}

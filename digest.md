@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-13T15:14:22Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-13T15:48:58Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## dummy-r2-greet
 
+- 12-13 15:48 settle by tackler: driver spawn at failed of Darn-Write: tackler spawned, to attempt-2
 - 12-13 15:12 settle by tackler: driver spawn at failed of Darn-Write: tackler spawned, to attempt-1
 - 12-13 15:11 run-start by lyt:DOBBY: started the run's first pass
 - 12-13 14:55 board-write by ly:orch: changed T4 dummy-r2-greet: released, status draft → none
