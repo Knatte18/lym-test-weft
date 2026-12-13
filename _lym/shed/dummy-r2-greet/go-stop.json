@@ -1,0 +1,19 @@
+{
+  "stop": {
+    "id": "20261213T151248.466797732Z-1",
+    "stop_key": {
+      "current_producer": "Darn-Write",
+      "history_length": 5,
+      "state": "failed"
+    },
+    "class": "unnamed",
+    "facts": {
+      "class": "unnamed",
+      "settle": "orch",
+      "halts_at_row": 1,
+      "halt": "Darn-Write/20261213T151248.466797732Z-1"
+    }
+  },
+  "open": true,
+  "opened": 1
+}
