@@ -75,3 +75,4 @@
 {"time":"2026-12-13T14:55:36.684874051Z","id":"cac4d8a87be2cddd","machine":"neve","actor":"ly:orch","handle":"T4","slug":"dummy-r2-greet","kind":"board-write","what":"changed T4 dummy-r2-greet: profile none → speed, recipe none → darn","why":""}
 {"time":"2026-12-13T14:55:36.797895414Z","id":"ebc649f0e4d76739","machine":"neve","actor":"ly:orch","handle":"T4","slug":"dummy-r2-greet","kind":"board-write","what":"changed T4 dummy-r2-greet: released, status draft → none","why":""}
 {"time":"2026-12-13T15:11:58.784965992Z","id":"b05bf511ca1c696d","machine":"neve","actor":"lyt:DOBBY","slug":"dummy-r2-greet","kind":"run-start","what":"started the run's first pass","why":""}
+{"time":"2026-12-13T15:12:48.806474483Z","id":"c26a370afa8f07ae","machine":"neve","actor":"tackler","slug":"dummy-r2-greet","kind":"settle","what":"driver spawn at failed of Darn-Write: tackler spawned, to attempt-1","why":""}
