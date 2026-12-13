@@ -1,0 +1,20 @@
+{
+  "number": 3,
+  "stop_key": {
+    "current_producer": "Darn-Write",
+    "history_length": 5,
+    "state": "failed"
+  },
+  "pause_before": "",
+  "pause_after": "",
+  "snapshot": {
+    "head": "536f1b90ad1af4a656374126c0b0a89c7576d149",
+    "branch": "dummy-r2-greet",
+    "dirty": {}
+  },
+  "spawned_at": "2026-12-13T17:06:29.153803453+01:00",
+  "deadline": "2026-12-13T17:16:29.153803453+01:00",
+  "envelope_path": "/home/knatte/Code/lym-test-LYMHUB/dummy-r2-greet/_lym/shed/dummy-r2-greet/drive-reports/drive-envelope-20261213-170629-e9c5.json",
+  "report_path": "/home/knatte/Code/lym-test-LYMHUB/dummy-r2-greet/_lym/shed/dummy-r2-greet/drive-reports/drive-report-20261213-170629-fa8d.md",
+  "strand_guid": ""
+}
