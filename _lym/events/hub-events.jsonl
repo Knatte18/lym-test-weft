@@ -85,3 +85,4 @@
 {"time":"2026-12-13T16:06:29.518446194Z","id":"d060ab5facdabda1","machine":"neve","actor":"tackler","slug":"dummy-r2-greet","kind":"settle","what":"driver spawn at failed of Darn-Write: tackler spawned, to attempt-3","why":""}
 {"time":"2026-12-13T16:06:29.554785712Z","id":"463b33d3f1f57a9e","machine":"neve","actor":"parent","slug":"dummy-r2-greet","kind":"settle","what":"driver hand-back at failed of Darn-Write: the tackler handed the stop back","why":""}
 {"time":"2026-12-13T16:07:03.969539014Z","id":"8ff83f7365332680","machine":"neve","actor":"lyt:DOBBY","slug":"dummy-r2-greet","kind":"halt","what":"read halt Darn-Write/20261213T160629.138806338Z-3 at Darn-Write: class unnamed, settle orch","why":"","class":"hand-back","beam":"lym-test","delivery":"wake"}
+{"time":"2026-12-13T16:12:46.733836649Z","id":"ffacdbe26ea4f49e","machine":"neve","actor":"ly:orch","slug":"dummy-r2-greet","kind":"settle","what":"resume","why":""}
