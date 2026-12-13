@@ -73,3 +73,4 @@
 {"time":"2026-12-11T06:43:46.530268702Z","id":"5f228b6b0badd1d9","machine":"neve","actor":"hubreconcile","kind":"config-change","what":"beam.pull_request absent → off in the default layer","why":""}
 {"time":"2026-12-13T14:55:33.520170007Z","id":"586e3049a54d6725","machine":"neve","actor":"ly:orch","kind":"config-change","what":"shuttle.tenting absent → true in the default layer","why":""}
 {"time":"2026-12-13T14:55:36.684874051Z","id":"cac4d8a87be2cddd","machine":"neve","actor":"ly:orch","handle":"T4","slug":"dummy-r2-greet","kind":"board-write","what":"changed T4 dummy-r2-greet: profile none → speed, recipe none → darn","why":""}
+{"time":"2026-12-13T14:55:36.797895414Z","id":"ebc649f0e4d76739","machine":"neve","actor":"ly:orch","handle":"T4","slug":"dummy-r2-greet","kind":"board-write","what":"changed T4 dummy-r2-greet: released, status draft → none","why":""}
