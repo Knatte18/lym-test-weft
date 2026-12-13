@@ -1,6 +1,6 @@
 # Add a ComposeGreeting helper with default-name handling in services/api
 
-`dummy-r2-greet` · Task · enhancement · starting · Seed-Child
+`dummy-r2-greet` · Task · enhancement · starting · Open-IDE
 
 ## Background
 
