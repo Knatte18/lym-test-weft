@@ -205,7 +205,7 @@ grants:
   # lym refuses a start whose tent could read it.
   lym-state-hashed:
     kind: path
-    path: ~/.local/state/lym/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]
+    path: ~/.local/state/lym/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]*
     access: [read]
   lym-state-hubs:
     kind: path
