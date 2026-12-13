@@ -268,12 +268,13 @@ read_only:
     path: "${worktree}/.claude"
     missing: skip
   # The files that name each worktree's common dir and admin dir.
+  # A main checkout such as the prime has no commondir; forbid keeps one from appearing there.
   git-commondir:
     path: "${git_dir}/commondir"
-    missing: refuse
+    missing: forbid
   records-git-commondir:
     path: "${records_git_dir}/commondir"
-    missing: refuse
+    missing: forbid
   worktree-git-file:
     path: "${worktree}/.git"
     missing: refuse
