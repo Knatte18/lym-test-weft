@@ -1,13 +1,13 @@
 {
   "current_producer": "Darn-Write",
-  "state": "running",
-  "error": "",
+  "state": "failed",
+  "error": "shedadapters: Darn-Write (seats): seat run: seatengine: seat \"darn\": start: shuttle: tenter refused the start: lym tenter: config /home/knatte/Code/lym-test-LYMHUB/_bolt/_tenter is not approved; run tenter approve from a terminal outside tenter, so no session starts under it; way forward: for a config not approved or a layer missing since its approval, review and approve it with `TENTER_CONFIG_DIR=/home/knatte/Code/lym-test-LYMHUB/_bolt/_tenter lym tenter approve` from your own terminal, outside tenter; for any other refusal, fix what tenter names",
   "pending_by": "shed",
   "pause_requested": false,
   "activity": {
     "now": "Darn-Write",
     "last": "Drift-Expect → skipped",
-    "wait": ""
+    "wait": "shedadapters: Darn-Write (seats): seat run: seatengine: seat \"darn\": start: shuttle: tenter refused the start: lym tenter: config /home/knatte/Code/lym-test-LYMHUB/_bolt/_tenter is not approved; run tenter approve from a terminal outside tenter, so no session starts under it; way forward: for a config not approved or a layer missing since its approval, review and approve it with `TENTER_CONFIG_DIR=/home/knatte/Code/lym-test-LYMHUB/_bolt/_tenter lym tenter approve` from your own terminal, outside tenter; for any other refusal, fix what tenter names"
   },
   "history": [
     {
