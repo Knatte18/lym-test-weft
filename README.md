@@ -1,9 +1,24 @@
 # Board
 
-Rendered 2026-11-27 16:01 UTC; every age below is as of then.
+Rendered 2026-12-13 14:55 UTC; every age below is as of then.
 Prime owner: `neve`.
 
-Hub-wide default: autonomy `off` · PR setting `off`.
+## Settings
+
+As read on `neve`.
+
+| Beam | Autonomy | Triage cadence | Triage types | PR setting | Window | Max runs | Account | Tasks' account | Hub max runs |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| P0 | _off_ (default) · [table](AUTONOMY.md) | _batch_ (default) | _bug_ (default) | **off** | _off_ (machine) | _3_ (default) | _auto_ (default) | _auto_ (default) | `8` |
+
+| Hub setting | Value |
+| --- | --- |
+| Gate slots | `2` |
+| Farm | _off_ (default) |
+| Intake | every `60` min, triage wait `24` h; on the operator's word |
+| Default recipe | `darn` |
+| Default profiles | arras `solid`, darn `light`, motif `solid`, raddle `light`, tapestry `solid` |
+| Re-login | `A [1]` 17d 4h left, until Dec 30 19:48 UTC; `B [2]` 14d 18h left, until Dec 28 09:40 UTC |
 
 Tasks are grouped by dependency layer and notes by type.
 An entry waits only on the open entries it names under After, so the entries in one layer can run in parallel.
@@ -12,13 +27,16 @@ An entry waits only on the open entries it names under After, so the entries in 
 
 Owner `neve`
 
-Autonomy _off_ (hub-wide) · PR setting **off**
+### Ready (1)
 
-### Draft (4)
+| # | Task | Slug | Recipe | After | Queue | Account | Age<br>Revised | Labels |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| T4 | **Add a ComposeGreeting helper with default-name handling in services/api**<br>• Extend the FormatGreeting helper in services/api with default-name handling and a unit test. | [`dummy-r2-greet`](design-dummy-r2-greet.md) | darn · speed |  | 1 |  | <br>0m |  |
 
-| # | Task | Slug | Recipe | After | Age<br>Revised | Labels |
-| --- | --- | --- | --- | --- | --- | --- |
-| T1 | `draft` **Add and rename a greeting helper in services/api**<br>• Add a small greeting helper, call it from main, then rename it to a clearer name. | [`glyph-demo-greet`](design-glyph-demo-greet.md) | darn |  |  |  |
-| T2 | `draft` **Rename FormatGreeting to ComposeGreeting in services/api**<br>• Pure rename of an existing exported helper to a clearer name | [`glyph-rename-format`](design-glyph-rename-format.md) | darn |  |  |  |
-| T3 | `draft` **Add a farewell path alongside ComposeGreeting in services/api**<br>• Extract a defaultName helper, add ComposeFarewell, and cover it with a table-driven test. | [`r4-crash-hub`](design-r4-crash-hub.md) | darn |  |  |  |
-| T4 | `draft` **Add a ComposeGreeting helper with default-name handling in services/api**<br>• Extend the FormatGreeting helper in services/api with default-name handling and a unit test. | [`dummy-r2-greet`](design-dummy-r2-greet.md) | darn |  |  |  |
+### Draft (3)
+
+| # | Task | Slug | Recipe | After | Queue | Account | Age<br>Revised | Labels |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| T1 | `draft` **Add and rename a greeting helper in services/api**<br>• Add a small greeting helper, call it from main, then rename it to a clearer name. | [`glyph-demo-greet`](design-glyph-demo-greet.md) | darn |  |  |  |  |  |
+| T2 | `draft` **Rename FormatGreeting to ComposeGreeting in services/api**<br>• Pure rename of an existing exported helper to a clearer name | [`glyph-rename-format`](design-glyph-rename-format.md) | darn |  |  |  |  |  |
+| T3 | `draft` **Add a farewell path alongside ComposeGreeting in services/api**<br>• Extract a defaultName helper, add ComposeFarewell, and cover it with a table-driven test. | [`r4-crash-hub`](design-r4-crash-hub.md) | darn |  |  |  |  |  |
