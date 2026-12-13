@@ -201,9 +201,47 @@ grants:
     kind: path
     path: ~/.config/lym
     access: [read]
-  lym-state:
+  # Each entry of the state directory but lym-credentials, which holds lym's token files and no tent may read;
+  # lym refuses a start whose tent could read it.
+  lym-state-hashed:
     kind: path
-    path: ~/.local/state/lym
+    path: ~/.local/state/lym/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]
+    access: [read]
+  lym-state-hubs:
+    kind: path
+    path: ~/.local/state/lym/hubs
+    access: [read]
+  lym-state-hubs-json:
+    kind: path
+    path: ~/.local/state/lym/hubs.json
+    access: [read]
+  lym-state-hubs-lock:
+    kind: path
+    path: ~/.local/state/lym/hubs.lock
+    access: [read]
+  lym-state-claude-accounts:
+    kind: path
+    path: ~/.local/state/lym/claude-accounts
+    access: [read]
+  lym-state-git-hooks:
+    kind: path
+    path: ~/.local/state/lym/git-hooks
+    access: [read]
+  lym-state-reed-launch:
+    kind: path
+    path: ~/.local/state/lym/reed-launch
+    access: [read]
+  lym-state-reed-identity:
+    kind: path
+    path: ~/.local/state/lym/reed-identity
+    access: [read]
+  lym-state-farm-machines:
+    kind: path
+    path: ~/.local/state/lym/farm-machines
+    access: [read]
+  lym-state-host-wait:
+    kind: path
+    path: ~/.local/state/lym/host-wait
     access: [read]
   # The user's git config.
   gitconfig:
