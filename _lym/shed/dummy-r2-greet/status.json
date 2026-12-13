@@ -1,14 +1,13 @@
 {
   "current_producer": "Darn-Write",
-  "state": "failed",
-  "error": "shedadapters: Darn-Write (seats): seat run: seatengine: seat \"darn\": start: shuttle: start: shuttle: the provider never became ready — run dir /home/knatte/Code/lym-test-LYMHUB/dummy-r2-greet/.lym/shuttle/ef46b4575677afac9a367dd0a59bb70c, strand \"b6d343ee9efc8232622939767f28be32\", outcome \"died\"; the last pane capture was saved to startup-capture.txt; the strand was removed; no session-start line in the events file /home/knatte/Code/lym-test-LYMHUB/dummy-r2-greet/.lym/shuttle/ef46b4575677afac9a367dd0a59bb70c/events.jsonl. The pane's last lines:\nknatte@Neve:~/Code/lym-test-LYMHUB/dummy-r2-greet$ . '/home/knatte/.local/state/lym/reed-launch/9f5fe805/b6d343ee9efc8232622939767f28be32.sh'\n───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n  Settings Error\n  /home/knatte/Code/lym-test-LYMHUB/lym-test/.claude/settings.local.json\n  └ Settings file could not be read: EACCES: permission denied, open '/home/knatte/Code/lym-test-LYMHUB/lym-test/.claude/settings.local.json'\n  Files with errors are skipped entirely, not just the invalid settings.\n  ❯ 1. Fix with Claude\n    2. Exit and fix manually\n    3. Continue without these settings\n  enter to confirm · esc to cancel",
-  "transient": "agent-start",
+  "state": "running",
+  "error": "",
   "pending_by": "shed",
   "pause_requested": false,
   "activity": {
     "now": "Darn-Write",
     "last": "Drift-Expect → skipped",
-    "wait": "shedadapters: Darn-Write (seats): seat run: seatengine: seat \"darn\": start: shuttle: start: shuttle: the provider never became ready — run dir /home/knatte/Code/lym-test-LYMHUB/dummy-r2-greet/.lym/shuttle/ef46b4575677afac9a367dd0a59bb70c, strand \"b6d343ee9efc8232622939767f28be32\", outcome \"died\"; the last pane capture was saved to startup-capture.txt; the strand was removed; no session-start line in the events file /home/knatte/Code/lym-test-LYMHUB/dummy-r2-greet/.lym/shuttle/ef46b4575677afac9a367dd0a59bb70c/events.jsonl. The pane's last lines:\nknatte@Neve:~/Code/lym-test-LYMHUB/dummy-r2-greet$ . '/home/knatte/.local/state/lym/reed-launch/9f5fe805/b6d343ee9efc8232622939767f28be32.sh'\n───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n  Settings Error\n  /home/knatte/Code/lym-test-LYMHUB/lym-test/.claude/settings.local.json\n  └ Settings file could not be read: EACCES: permission denied, open '/home/knatte/Code/lym-test-LYMHUB/lym-test/.claude/settings.local.json'\n  Files with errors are skipped entirely, not just the invalid settings.\n  ❯ 1. Fix with Claude\n    2. Exit and fix manually\n    3. Continue without these settings\n  enter to confirm · esc to cancel"
+    "wait": ""
   },
   "history": [
     {
