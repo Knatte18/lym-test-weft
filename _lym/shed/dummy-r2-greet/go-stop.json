@@ -1,6 +1,6 @@
 {
   "stop": {
-    "id": "20261213T195142.773766381Z-17",
+    "id": "20261214T065042.952065938Z-18",
     "stop_key": {
       "current_producer": "Darn-Write",
       "history_length": 5,
@@ -10,10 +10,10 @@
     "facts": {
       "class": "agent-failure",
       "settle": "orch",
-      "halts_at_row": 15,
-      "halt": "Darn-Write/20261213T195142.773766381Z-17"
+      "halts_at_row": 16,
+      "halt": "Darn-Write/20261214T065042.952065938Z-18"
     }
   },
-  "open": false,
-  "opened": 17
+  "open": true,
+  "opened": 18
 }
