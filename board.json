@@ -64,7 +64,7 @@
       "isolated": false,
       "brief": "Extend the FormatGreeting helper in services/api with default-name handling and a unit test.",
       "body": "## Background\n\nservices/api currently exposes a greeting helper used by main. We want callers to be able to pass an empty name and still get a friendly greeting.\n\n## What to do\n\n- Extend the FormatGreeting helper in services/api so an empty name falls back to a default name (\"friend\").\n- Keep the exported surface small: one exported function returning a greeting string.\n- Add a table-driven unit test covering the empty-name fallback and an ordinary name.\n\n## Acceptance\n\n- go build ./... and go test ./... pass in the worktree.\n- The helper is called from main.go so the package has a real consumer.",
-      "status": "running · Darn-Write",
+      "status": "halted · Darn-Write",
       "revised": "2026-12-13T14:55:36Z",
       "released": "2026-12-13T14:55:36Z",
       "profile": "speed"
