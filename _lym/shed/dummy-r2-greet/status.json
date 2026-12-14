@@ -84,7 +84,11 @@
         }
       ],
       "budget_exempt": true,
-      "by": "shed"
+      "by": "shed",
+      "class": "unnamed",
+      "settle": "orch",
+      "halts_at_row": 28,
+      "halt": "Darn-Write/20261214T131209.730721666Z-31"
     }
   ],
   "product": {
