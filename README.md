@@ -1,6 +1,6 @@
 # Board
 
-Rendered 2026-12-14 13:28 UTC; every age below is as of then.
+Rendered 2026-12-14 13:35 UTC; every age below is as of then.
 Prime owner: `neve`.
 
 ## Settings
@@ -31,7 +31,7 @@ Owner `neve`
 
 | # | Task | Slug | Recipe | At | Owner | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| T4 | **Add a ComposeGreeting helper with default-name handling in services/api**<br>• Extend the FormatGreeting helper in services/api with default-name handling and a unit test. | [`dummy-r2-greet`](design-dummy-r2-greet.md) | darn · speed | Darn-Write | neve | `A [1]` | <br>22h |  |
+| T4 | **Add a ComposeGreeting helper with default-name handling in services/api**<br>• Extend the FormatGreeting helper in services/api with default-name handling and a unit test. | [`dummy-r2-greet`](design-dummy-r2-greet.md) | darn · speed | halted · Darn-Write | neve | `A [1]` | <br>22h |  |
 
 ### Draft (3)
 
