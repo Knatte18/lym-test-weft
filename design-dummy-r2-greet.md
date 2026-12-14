@@ -1,6 +1,6 @@
 # Add a ComposeGreeting helper with default-name handling in services/api
 
-`dummy-r2-greet` · Task · enhancement · running · Darn-Write
+`dummy-r2-greet` · Task · enhancement · halted · Darn-Write
 
 ## Background
 
