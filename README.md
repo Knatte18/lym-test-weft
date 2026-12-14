@@ -1,6 +1,6 @@
 # Board
 
-Rendered 2026-12-14 14:49 UTC; every age below is as of then.
+Rendered 2026-12-14 17:49 UTC; every age below is as of then.
 Prime owner: `neve`.
 
 ## Settings
@@ -18,7 +18,7 @@ As read on `neve`.
 | Intake | every `60` min, triage wait `24` h; on the operator's word |
 | Default recipe | `darn` |
 | Default profiles | arras `solid`, darn `light`, motif `solid`, raddle `light`, tapestry `solid` |
-| Re-login | `A [1]` 16d 4h left, until Dec 30 19:48 UTC; `B [2]` 13d 18h left, until Dec 28 09:40 UTC |
+| Re-login | `A [1]` 16d 1h left, until Dec 30 19:48 UTC; `B [2]` 13d 15h left, until Dec 28 09:40 UTC |
 
 Tasks are grouped by dependency layer and notes by type.
 An entry waits only on the open entries it names under After, so the entries in one layer can run in parallel.
@@ -31,7 +31,7 @@ Owner `neve`
 
 | # | Task | Slug | Recipe | At | Owner | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| T4 | **Add a ComposeGreeting helper with default-name handling in services/api**<br>• Extend the FormatGreeting helper in services/api with default-name handling and a unit test. | [`dummy-r2-greet`](design-dummy-r2-greet.md) | darn · speed | Darn-Write | neve | `A [1]` | <br>23h |  |
+| T4 | **Add a ComposeGreeting helper with default-name handling in services/api**<br>• Extend the FormatGreeting helper in services/api with default-name handling and a unit test. | [`dummy-r2-greet`](design-dummy-r2-greet.md) | darn · speed | halted · Darn-Write | neve | `A [1]` | <br>1d |  |
 
 ### Draft (3)
 
