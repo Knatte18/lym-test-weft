@@ -1,13 +1,14 @@
 {
   "current_producer": "Darn-Write",
-  "state": "running",
-  "error": "",
+  "state": "failed",
+  "error": "shedadapters: Darn-Write (seats): seat run: seatengine: seat \"darn\": start: shuttle: start: shuttle: the provider never became ready — run dir /home/knatte/Code/lym-test-LYMHUB/dummy-r2-greet/.lym/shuttle/78ba99acaf9394999f0fd557e15a3ffc, strand \"3fc5ee10cca081e6b879d0a21dbfa36f\", outcome \"died\"; the last pane capture was saved to startup-capture.txt; the strand was removed: shuttle: deliver the prompt after loading skills: shuttle: the session is not idle: strand \"3fc5ee10cca081e6b879d0a21dbfa36f\": the session's process is gone; retry once the session is idle. The pane's last lines:\n ▝▝   ▝▝   ~/Code/lym-test-LYMHUB/dummy-r2-greet\n❯ Load these skills now, all in this one turn, with one Skill tool call each, in this order: scribe:prose, scribe:code-quality, scribe:testing. Do nothing\n  else, and reply only ok followed by the skill names in order.\n● Skill(scribe:prose)\n  ⎿  Loaded skill\n● Skill(scribe:code-quality)\n  ⎿  Loaded skill\n● Skill(scribe:testing)\n  ⎿  Loaded skill\n● ok scribe:prose, scribe:code-quality, scribe:testing\n✻ Cooked for 3s · done 18:53\n───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── lyt:dummy-r2-greet:darn ─\n❯ \n───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n  ⏵⏵ bypass permissions on (shift+tab to cycle)",
+  "transient": "agent-start",
   "pending_by": "shed",
   "pause_requested": false,
   "activity": {
     "now": "Darn-Write",
     "last": "Darn-Write → stuck",
-    "wait": ""
+    "wait": "shedadapters: Darn-Write (seats): seat run: seatengine: seat \"darn\": start: shuttle: start: shuttle: the provider never became ready — run dir /home/knatte/Code/lym-test-LYMHUB/dummy-r2-greet/.lym/shuttle/78ba99acaf9394999f0fd557e15a3ffc, strand \"3fc5ee10cca081e6b879d0a21dbfa36f\", outcome \"died\"; the last pane capture was saved to startup-capture.txt; the strand was removed: shuttle: deliver the prompt after loading skills: shuttle: the session is not idle: strand \"3fc5ee10cca081e6b879d0a21dbfa36f\": the session's process is gone; retry once the session is idle. The pane's last lines:\n ▝▝   ▝▝   ~/Code/lym-test-LYMHUB/dummy-r2-greet\n❯ Load these skills now, all in this one turn, with one Skill tool call each, in this order: scribe:prose, scribe:code-quality, scribe:testing. Do nothing\n  else, and reply only ok followed by the skill names in order.\n● Skill(scribe:prose)\n  ⎿  Loaded skill\n● Skill(scribe:code-quality)\n  ⎿  Loaded skill\n● Skill(scribe:testing)\n  ⎿  Loaded skill\n● ok scribe:prose, scribe:code-quality, scribe:testing\n✻ Cooked for 3s · done 18:53\n───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── lyt:dummy-r2-greet:darn ─\n❯ \n───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n  ⏵⏵ bypass permissions on (shift+tab to cycle)"
   },
   "history": [
     {
