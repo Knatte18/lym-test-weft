@@ -98,7 +98,11 @@
       "started_at": "2026-12-14T14:49:57Z",
       "budget_exempt": true,
       "by": "shed",
-      "stuck_cause": "session-timeout"
+      "stuck_cause": "session-timeout",
+      "class": "stale-build",
+      "settle": "orch",
+      "halts_at_row": 30,
+      "halt": "Darn-Write/20261214T174958.946551414Z-33"
     }
   ],
   "product": {
