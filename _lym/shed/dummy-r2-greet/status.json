@@ -1,13 +1,12 @@
 {
   "current_producer": "Darn-Write",
-  "state": "running",
-  "error": "",
-  "pending_by": "shed",
+  "state": "blocked",
+  "error": "Darn-Write (seats): the chair's session timed out and was stopped; elapsed 3h0m1s, limit 3h0m0s, last session state dead (cause process-gone); way forward: run lym loom resume, which starts the row over in a fresh session",
   "pause_requested": false,
   "activity": {
     "now": "Darn-Write",
     "last": "Darn-Write → stuck",
-    "wait": ""
+    "wait": "Darn-Write (seats): the chair's session timed out and was stopped; elapsed 3h0m1s, limit 3h0m0s, last session state dead (cause process-gone); way forward: run lym loom resume, which starts the row over in a fresh session"
   },
   "history": [
     {
@@ -90,6 +89,16 @@
       "settle": "orch",
       "halts_at_row": 28,
       "halt": "Darn-Write/20261214T131209.730721666Z-31"
+    },
+    {
+      "producer": "Darn-Write",
+      "outcome": "stuck",
+      "output": "",
+      "at": "2026-12-14T17:49:58Z",
+      "started_at": "2026-12-14T14:49:57Z",
+      "budget_exempt": true,
+      "by": "shed",
+      "stuck_cause": "session-timeout"
     }
   ],
   "product": {
