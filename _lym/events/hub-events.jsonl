@@ -215,3 +215,4 @@
 {"time":"2026-12-15T14:23:07.466252978Z","id":"365a43f871f6039c","machine":"neve","actor":"ly:orch","handle":"T5","slug":"glyph-farm-gate","kind":"board-write","what":"changed T5 glyph-farm-gate: released, status draft → none","why":""}
 {"time":"2026-12-15T14:23:07.487729513Z","id":"5dafeb88b8a44dce","machine":"neve","actor":"lyt:AUTONOMY","slug":"dummy-r2-greet","kind":"settle","what":"mailed lyt:orch the draft-offer item with its orch instruction","why":"the orch verdict of the item's row","class":"lym-settle"}
 {"time":"2026-12-15T14:25:33.703373616Z","id":"92d65d7cb9db994d","machine":"neve","actor":"go-rule","slug":"glyph-demo-greet","kind":"settle","what":"driver hand-over at blocked of Darn-Write: handed over to a fresh driver","why":""}
+{"time":"2026-12-15T14:26:36.36799671Z","id":"3ff78b87cc07854c","machine":"neve","actor":"lyt:DOBBY","slug":"glyph-farm-gate","kind":"run-start","what":"started the run's first pass","why":""}
