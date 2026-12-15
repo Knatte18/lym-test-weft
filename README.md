@@ -14,7 +14,7 @@ As read on `neve`.
 | Hub setting | Value |
 | --- | --- |
 | Gate slots | `2` |
-| Farm | _auto_ (default) |
+| Farm | _off_ (default) |
 | Intake | every `60` min, triage wait `24` h; automatic, since the root's autonomy is full |
 | Default recipe | `darn` |
 | Default profiles | arras `solid`, darn `light`, motif `solid`, raddle `light`, tapestry `solid` |
