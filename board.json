@@ -73,7 +73,7 @@
       "isolated": false,
       "brief": "Small test-only task whose gate tier runs on the farm",
       "body": "In services/api, add one table-driven test TestComposeGreetingNames beside the existing greeting tests, covering a name with surrounding spaces, a name with a non-ASCII letter and a very long name, with expected strings taken from the helper's documented behaviour. Change no production code. Run the package tests with the hub's gate before finishing.",
-      "status": "running · Drift-Verify",
+      "status": "running · Code-Bouncer",
       "created": "2026-12-15T14:22:26Z",
       "revised": "2026-12-15T14:22:26Z",
       "released": "2026-12-15T14:23:07Z",
