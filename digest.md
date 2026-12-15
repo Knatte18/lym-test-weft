@@ -1,20 +1,21 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-15T13:50:44Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-15T13:51:12Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
+
+## glyph-rename-format
+
+- 12-15 13:51 settle by lyt:orch: hold: The recorded option (b) rests on mail #241 from EXTERNAL, not on the operator's word; waits for the operator, because The authority for the decision was misread
+- 12-15 13:50 settle by lyt:orch: decision add: Rename main's Greeting to ComposeGreeting, because FormatGreeting is not on main; main's 47e693a and c0226c2 have Greeting and ShoutGreeting instead, so the rename the entry asks for applies to Greeting. ly:orch chose this in mail #246, and the pane message of 2026-12-15 sends the operator's questions to ly:orch.
+- 12-15 11:07 run-start by lyt:DOBBY: started the run's first pass
+- 12-15 11:07 board-write by ly:orch: changed T2 glyph-rename-format: released, status draft → none
+- 12-15 11:07 board-write by ly:orch: changed T2 glyph-rename-format: profile none → speed
 
 ## r4-crash-hub
 
 - 12-15 13:50 settle by lyt:orch: hold: Waits for glyph-rename-format to land, since both change the greeting files in services/api, because The recorded decision builds on glyph-rename-format's result
 - 12-15 13:50 settle by lyt:orch: decision add: Wait for glyph-rename-format, then build the farewell on main, because The branch predates main's Greeting and services/api/go.mod, which is why the verify gate fails, and glyph-rename-format changes the same files. ly:orch chose this in mail #246, and the pane message of 2026-12-15 sends the operator's questions to ly:orch.
 - 12-15 11:09 run-start by lyt:DOBBY: started the run's first pass
-
-## glyph-rename-format
-
-- 12-15 13:50 settle by lyt:orch: decision add: Rename main's Greeting to ComposeGreeting, because FormatGreeting is not on main; main's 47e693a and c0226c2 have Greeting and ShoutGreeting instead, so the rename the entry asks for applies to Greeting. ly:orch chose this in mail #246, and the pane message of 2026-12-15 sends the operator's questions to ly:orch.
-- 12-15 11:07 run-start by lyt:DOBBY: started the run's first pass
-- 12-15 11:07 board-write by ly:orch: changed T2 glyph-rename-format: released, status draft → none
-- 12-15 11:07 board-write by ly:orch: changed T2 glyph-rename-format: profile none → speed
 
 ## glyph-demo-greet
 
