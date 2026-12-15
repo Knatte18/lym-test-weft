@@ -1,0 +1,1 @@
+{"stop_key":{"current_producer":"Darn-Write","history_length":5,"state":"failed"},"settler":"go-rule","action":"restep","outcome":"a failed agent launch, session, fixer spawn or strand within the settlement table's bound: start the row's producer afresh","at":"2026-12-15T16:09:18.587686658+01:00","stop_id":"20261215T150918.587268065Z-1","class":"agent-failure"}
