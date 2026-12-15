@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-15T14:36:49Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-15T14:37:15Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## glyph-demo-greet
 
+- 12-15 14:37 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
 - 12-15 14:36 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
 - 12-15 14:32 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
 - 12-15 14:32 settle by lyt:orch: resume, because The darn start failed twice on the process-gone misreading (loomyard issue 465) with no work lost; other tented starts have passed on a later try
