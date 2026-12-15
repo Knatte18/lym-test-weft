@@ -5,6 +5,7 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 
 ## T1 glyph-demo-greet
 
+- 12-15 10:44 board-write by ly:orch: changed T1 glyph-demo-greet: released, status draft → none
 - 12-15 10:44 board-write by ly:orch: changed T1 glyph-demo-greet: profile none → speed
 
 ## dummy-r2-greet

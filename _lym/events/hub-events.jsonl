@@ -157,3 +157,4 @@
 {"time":"2026-12-15T10:44:17.00683196Z","id":"8c557783321641b5","machine":"neve","actor":"ly:orch","slug":"dummy-r2-greet","kind":"settle","what":"cancel --remove","why":""}
 {"time":"2026-12-15T10:44:19.401842537Z","id":"1178b585f3d491b2","machine":"neve","actor":"ly:orch","kind":"config-change","what":"shuttle.tenting true → false in the default layer","why":""}
 {"time":"2026-12-15T10:44:22.094145388Z","id":"65f082e8b6ab9e3e","machine":"neve","actor":"ly:orch","handle":"T1","slug":"glyph-demo-greet","kind":"board-write","what":"changed T1 glyph-demo-greet: profile none → speed","why":""}
+{"time":"2026-12-15T10:44:22.307929863Z","id":"e2bed715eb11942d","machine":"neve","actor":"ly:orch","handle":"T1","slug":"glyph-demo-greet","kind":"board-write","what":"changed T1 glyph-demo-greet: released, status draft → none","why":""}
