@@ -1,7 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-15T14:43:10Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-15T14:43:11Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
+
+## glyph-closed-probe
+
+- 12-15 14:43 run-start by lyt:DOBBY: started the run's first pass
 
 ## glyph-demo-greet
 
