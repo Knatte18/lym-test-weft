@@ -1,7 +1,14 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-15T13:49:58Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-15T13:50:18Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
+
+## glyph-rename-format
+
+- 12-15 13:50 settle by lyt:orch: decision add: Rename main's Greeting to ComposeGreeting, because FormatGreeting is not on main; main's 47e693a and c0226c2 have Greeting and ShoutGreeting instead, so the rename the entry asks for applies to Greeting. ly:orch chose this in mail #246, and the pane message of 2026-12-15 sends the operator's questions to ly:orch.
+- 12-15 11:07 run-start by lyt:DOBBY: started the run's first pass
+- 12-15 11:07 board-write by ly:orch: changed T2 glyph-rename-format: released, status draft → none
+- 12-15 11:07 board-write by ly:orch: changed T2 glyph-rename-format: profile none → speed
 
 ## glyph-demo-greet
 
@@ -13,12 +20,6 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 ## r4-crash-hub
 
 - 12-15 11:09 run-start by lyt:DOBBY: started the run's first pass
-
-## glyph-rename-format
-
-- 12-15 11:07 run-start by lyt:DOBBY: started the run's first pass
-- 12-15 11:07 board-write by ly:orch: changed T2 glyph-rename-format: released, status draft → none
-- 12-15 11:07 board-write by ly:orch: changed T2 glyph-rename-format: profile none → speed
 
 ## dummy-r2-greet
 
