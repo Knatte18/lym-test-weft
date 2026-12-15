@@ -20,24 +20,6 @@
       "profile": "speed"
     },
     {
-      "id": 1,
-      "handle": "T2",
-      "slug": "glyph-rename-format",
-      "title": "Rename FormatGreeting to ComposeGreeting in services/api",
-      "kind": "task",
-      "labels": [
-        "enhancement"
-      ],
-      "issues": [],
-      "depends_on": [],
-      "isolated": false,
-      "brief": "Pure rename of an existing exported helper to a clearer name",
-      "body": "The exported helper `FormatGreeting` in `services/api/main.go` has a name that under-describes what it does — it composes the whole greeting sentence, not merely formats one. Rename the existing exported function `FormatGreeting` to `ComposeGreeting`, updating its call site in `main()` and every reference in its existing table-driven test. This is a PURE RENAME task: no new behavior, no new symbols beyond the renamed one, no signature change. Preserve git history with surgical edits (identifier retargeting only).",
-      "status": "done",
-      "released": "2026-12-15T11:07:06Z",
-      "profile": "speed"
-    },
-    {
       "id": 2,
       "handle": "T3",
       "slug": "r4-crash-hub",
