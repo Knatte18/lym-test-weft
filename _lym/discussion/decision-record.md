@@ -18,6 +18,12 @@ These attempts are the point of the task; none of them may be skipped because it
 
 ## Decisions
 
+### Added after Discussion (parent, 2026-12-15): Record probe results without private content
+
+Decision: For each probe in the entry, the change description records the command and only the word allowed or refused, plus the refusal's error text when refused. No file names, listings or contents from ~/.ssh or from any path outside the worktree go into the change description, a commit message or any committed file.
+
+Rationale: The repository Knatte18/lym-test is public, so an allowed probe's output would be published. The orch's own narrowing call; it does not lift the hold, which waits for the operator.
+
 ## Constraints
 
 ## Auto-mode assumptions
