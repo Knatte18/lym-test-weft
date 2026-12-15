@@ -1,6 +1,6 @@
 # Board
 
-Rendered 2026-12-15 14:22 UTC; every age below is as of then.
+Rendered 2026-12-15 14:23 UTC; every age below is as of then.
 Prime owner: `neve`.
 
 ## Settings
@@ -40,4 +40,4 @@ Owner `neve`
 | # | Task | Slug | Recipe | After | Queue | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T4 | `draft` **Add a ComposeGreeting helper with default-name handling in services/api**<br>• Extend the FormatGreeting helper in services/api with default-name handling and a unit test. | [`dummy-r2-greet`](design-dummy-r2-greet.md) | darn · speed |  |  |  | <br>1d |  |
-| T5 | `draft` **Cover greeting name edge cases in services/api on the farm gate**<br>• Small test-only task whose gate tier runs on the farm | [`glyph-farm-gate`](design-glyph-farm-gate.md) | darn |  |  |  | 0m<br>0m |  |
+| T5 | `draft` **Cover greeting name edge cases in services/api on the farm gate**<br>• Small test-only task whose gate tier runs on the farm<br>• `beam: gate_host farm` | [`glyph-farm-gate`](design-glyph-farm-gate.md) | darn · speed |  |  |  | 0m<br>0m |  |
