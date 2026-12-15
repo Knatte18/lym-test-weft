@@ -1,7 +1,17 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-15T14:26:36Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-15T14:26:58Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
+
+## T3 r4-crash-hub
+
+- 12-15 14:26 board-write by operator: removed T3 r4-crash-hub
+- 12-15 14:20 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
+- 12-15 14:15 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
+- 12-15 14:14 settle by lyt:orch: hold lift, because glyph-rename-format is merged into main as 48f4766, which the hold waited for
+- 12-15 13:50 settle by lyt:orch: hold: Waits for glyph-rename-format to land, since both change the greeting files in services/api, because The recorded decision builds on glyph-rename-format's result
+- 12-15 13:50 settle by lyt:orch: decision add: Wait for glyph-rename-format, then build the farewell on main, because The branch predates main's Greeting and services/api/go.mod, which is why the verify gate fails, and glyph-rename-format changes the same files. ly:orch chose this in mail #246, and the pane message of 2026-12-15 sends the operator's questions to ly:orch.
+- 12-15 11:09 run-start by lyt:DOBBY: started the run's first pass
 
 ## glyph-farm-gate
 
@@ -27,15 +37,6 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 - 12-15 14:21 settle by lyt:orch: decision add: No change: TestShoutGreeting is already on main, because c0226c2 added the table-driven test, and 48f4766 kept it. The orch read it in services/api/greeting_test.go on main and found all three cases with the documented strings.
 - 12-15 14:21 settle by lyt:AUTONOMY: mailed lyt:orch the question item with its orch instruction, because the orch verdict of the item's row
 - 12-15 14:17 run-start by lyt:DOBBY: started the run's first pass
-
-## r4-crash-hub
-
-- 12-15 14:20 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
-- 12-15 14:15 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
-- 12-15 14:14 settle by lyt:orch: hold lift, because glyph-rename-format is merged into main as 48f4766, which the hold waited for
-- 12-15 13:50 settle by lyt:orch: hold: Waits for glyph-rename-format to land, since both change the greeting files in services/api, because The recorded decision builds on glyph-rename-format's result
-- 12-15 13:50 settle by lyt:orch: decision add: Wait for glyph-rename-format, then build the farewell on main, because The branch predates main's Greeting and services/api/go.mod, which is why the verify gate fails, and glyph-rename-format changes the same files. ly:orch chose this in mail #246, and the pane message of 2026-12-15 sends the operator's questions to ly:orch.
-- 12-15 11:09 run-start by lyt:DOBBY: started the run's first pass
 
 ## T2 glyph-rename-format
 
