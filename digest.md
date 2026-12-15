@@ -1,7 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-15T11:07:05Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-15T11:07:06Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
+
+## T2 glyph-rename-format
+
+- 12-15 11:07 board-write by ly:orch: changed T2 glyph-rename-format: profile none → speed
 
 ## glyph-demo-greet
 
