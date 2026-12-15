@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-15T15:09:57Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-15T15:10:10Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## glyph-closed-probe
 
+- 12-15 15:10 settle by lyt:orch: decision add: Run the seven probes with listings discarded, because The orch's own call at autonomy full: with listings discarded, the probes still show what is allowed or refused, and nothing private is read into the session or published.
 - 12-15 15:09 settle by lyt:AUTONOMY: mailed lyt:orch the question item with its orch instruction, because the orch verdict of the item's row
 - 12-15 15:09 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
 - 12-15 15:09 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
