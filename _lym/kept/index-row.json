@@ -1,0 +1,16 @@
+{
+  "slug": "glyph-farm-gate",
+  "handle": "T5",
+  "title": "Cover greeting name edge cases in services/api on the farm gate",
+  "recipe": "darn",
+  "parent_branch": "main",
+  "landing_commit": "3911111841c3ed10535b4284c57378624c5d4aa5",
+  "landing_time": "2026-12-15T14:33:29Z",
+  "kept_records": [
+    "_lym/discussion/decision-record.md",
+    "_lym/reviews",
+    "_lym/landing",
+    "_lym/kept/landing.json",
+    "_lym/kept/index-row.json"
+  ]
+}
