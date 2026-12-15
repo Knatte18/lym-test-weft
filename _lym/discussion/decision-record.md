@@ -14,6 +14,12 @@ Decision: The task lands no code and makes no commit on the task branch. TestSho
 
 Rationale: c0226c2 added the table-driven test, and 48f4766 kept it. The orch read it in services/api/greeting_test.go on main and found all three cases with the documented strings.
 
+### Added after Discussion (parent, 2026-12-15): Finish without the gate run
+
+Decision: The package-test run asked for in the earlier entry is dropped. The task finishes with no commit on the task branch, and the change description says that the gate call was refused before any test ran and quotes the refusal's cause. Do not re-run the gate and do not work around the refusal.
+
+Rationale: Tenter refused the nested start because the grants would let worktree code write the account's credentials file. Changing those grants is the operator's step. The task changes no code, so there is no change for the tests to check.
+
 ## Constraints
 
 ## Auto-mode assumptions
