@@ -163,3 +163,4 @@
 {"time":"2026-12-15T11:07:05.809915629Z","id":"b5cb7b84d7464e5b","machine":"neve","actor":"ly:orch","kind":"config-change","what":"shuttle.tenting false → true in the default layer","why":""}
 {"time":"2026-12-15T11:07:06.302086552Z","id":"b127e61ac0d6683e","machine":"neve","actor":"ly:orch","handle":"T2","slug":"glyph-rename-format","kind":"board-write","what":"changed T2 glyph-rename-format: profile none → speed","why":""}
 {"time":"2026-12-15T11:07:06.485484133Z","id":"07d36b1904ae9783","machine":"neve","actor":"ly:orch","handle":"T2","slug":"glyph-rename-format","kind":"board-write","what":"changed T2 glyph-rename-format: released, status draft → none","why":""}
+{"time":"2026-12-15T11:07:07.222359178Z","id":"fef730147b762af2","machine":"neve","actor":"lyt:DOBBY","slug":"glyph-rename-format","kind":"run-start","what":"started the run's first pass","why":""}
