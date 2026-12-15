@@ -1,6 +1,6 @@
 # Add a farewell path alongside ComposeGreeting in services/api
 
-`r4-crash-hub` · Task · enhancement · running · Drift-Baseline
+`r4-crash-hub` · Task · enhancement · running · Drift-Await
 
 `services/api/main.go` currently exposes `ComposeGreeting(name string) string`, which returns `Hello, <name>!` and defaults an empty name to `world`.
 
