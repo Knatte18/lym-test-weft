@@ -1,11 +1,11 @@
 {
-  "current_producer": "Darn-Write",
+  "current_producer": "Drift-Verify",
   "state": "running",
   "error": "",
   "pause_requested": false,
   "activity": {
-    "now": "Darn-Write",
-    "last": "Drift-Expect → skipped",
+    "now": "Drift-Verify",
+    "last": "Darn-Write → done",
     "wait": ""
   },
   "history": [
@@ -43,6 +43,46 @@
       "output": "",
       "at": "2026-12-15T11:07:55Z",
       "reason": "drift.enabled = false"
+    },
+    {
+      "producer": "Darn-Write",
+      "outcome": "done",
+      "output": "/home/knatte/Code/lym-test-LYMHUB/glyph-rename-format/_lym/landing/summary.md",
+      "at": "2026-12-15T13:50:52Z",
+      "started_at": "2026-12-15T11:07:55Z",
+      "gate_attempts": 0,
+      "gate_spans": [
+        {
+          "gate": "clean",
+          "kind": "gate",
+          "start": "2026-12-15T13:50:51.261468198Z",
+          "end": "2026-12-15T13:50:51.264033139Z"
+        },
+        {
+          "gate": "verify",
+          "kind": "gate",
+          "start": "2026-12-15T13:50:51.325190906Z",
+          "end": "2026-12-15T13:50:51.721598131Z"
+        },
+        {
+          "gate": "red-first",
+          "kind": "gate",
+          "start": "2026-12-15T13:50:51.75898399Z",
+          "end": "2026-12-15T13:50:51.759774547Z"
+        },
+        {
+          "gate": "drift",
+          "kind": "gate",
+          "start": "2026-12-15T13:50:51.795962268Z",
+          "end": "2026-12-15T13:50:51.802414742Z"
+        },
+        {
+          "gate": "description",
+          "kind": "gate",
+          "start": "2026-12-15T13:50:51.840796752Z",
+          "end": "2026-12-15T13:50:51.841081624Z"
+        }
+      ]
     }
   ],
   "product": {
