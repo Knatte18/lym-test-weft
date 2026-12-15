@@ -154,3 +154,4 @@
 {"time":"2026-12-15T06:45:08.626123983Z","id":"0e44c7d6c64789f4","machine":"neve","actor":"parent","slug":"dummy-r2-greet","kind":"settle","what":"driver hand-back at failed of Darn-Write: the tackler was unavailable or refused the stop","why":""}
 {"time":"2026-12-15T06:49:00.956316054Z","id":"c6443ecf1cf414b0","machine":"neve","actor":"lyt:DOBBY","slug":"dummy-r2-greet","kind":"halt","what":"read halt Darn-Write/20261215T064508.624223740Z-35 at Darn-Write: class unnamed, settle orch","why":"","class":"hand-back","beam":"lym-test","delivery":"wake"}
 {"time":"2026-12-15T10:44:06.336109749Z","id":"b7a12d2d5ad662e2","machine":"neve","actor":"operator","handle":"T4","slug":"dummy-r2-greet","kind":"board-write","what":"changed T4 dummy-r2-greet: status halted · Darn-Write → draft","why":""}
+{"time":"2026-12-15T10:44:17.00683196Z","id":"8c557783321641b5","machine":"neve","actor":"ly:orch","slug":"dummy-r2-greet","kind":"settle","what":"cancel --remove","why":""}
