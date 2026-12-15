@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-15T14:13:51Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-15T14:14:20Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## glyph-demo-greet
 
+- 12-15 14:14 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
 - 12-15 14:13 settle by lyt:orch: hold lift, because beam.autonomy is full since 15:12, recorded as set by the operator, so the design-question and resume rows are the orch's; the orch adopts option (a), since main has the helper and glyph-rename-format does the rename
 - 12-15 13:51 settle by lyt:orch: hold: The recorded option (a) rests on mail #241 from EXTERNAL, not on the operator's word; waits for the operator, because The authority for the decision was misread
 - 12-15 13:49 settle by lyt:orch: decision add: Drop the change: main already has the helper, because Main's 47e693a already has Greeting(name) and calls it from main(), so the entry's helper exists. The call came in the orch's pane on 2026-12-15 from ly:orch, stating that it stands in for the operator: take the narrower option on #199.
