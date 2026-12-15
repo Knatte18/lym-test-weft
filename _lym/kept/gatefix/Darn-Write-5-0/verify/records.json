@@ -1,0 +1,58 @@
+[
+  {
+    "strandGuid": "437cbbc77f0d918326dea25f12786d8c",
+    "sessionId": "cd0eb205-0630-464e-95af-3ee0f1cbc26c",
+    "engine": "claude",
+    "spawnedAt": "2026-12-15T11:10:50Z",
+    "shuttleRunDir": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/.lym/shuttle/8e887d10992baaf06bc95f2292bcad97",
+    "eventsPath": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/.lym/shuttle/8e887d10992baaf06bc95f2292bcad97/events.jsonl",
+    "eventsOffset": 2032,
+    "reportPath": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/_lym/kept/gatefix/Darn-Write-5-0/verify/report-1.md",
+    "replyPath": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/_lym/kept/gatefix/Darn-Write-5-0/verify/reply-1.md",
+    "status": "done",
+    "endedAt": "2026-12-15T11:11:06Z",
+    "verdict": "handed-back"
+  },
+  {
+    "strandGuid": "344d6e66344a5b1fd3caaee740d6fe5b",
+    "sessionId": "0170ef25-6de6-4442-bf03-4ac02c6e2af2",
+    "engine": "claude",
+    "spawnedAt": "2026-12-15T11:58:39Z",
+    "shuttleRunDir": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/.lym/shuttle/30b44f7f541571d1834cbecdd9ab8f06",
+    "eventsPath": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/.lym/shuttle/30b44f7f541571d1834cbecdd9ab8f06/events.jsonl",
+    "eventsOffset": 2032,
+    "reportPath": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/_lym/kept/gatefix/Darn-Write-5-0/verify/report-2.md",
+    "replyPath": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/_lym/kept/gatefix/Darn-Write-5-0/verify/reply-2.md",
+    "status": "done",
+    "endedAt": "2026-12-15T11:58:50Z",
+    "verdict": "handed-back"
+  },
+  {
+    "strandGuid": "68334c8155429abaabf009599b32ad86",
+    "sessionId": "ca4d48eb-f2b7-4cd8-8f44-39a44d1b27b2",
+    "engine": "claude",
+    "spawnedAt": "2026-12-15T11:59:04Z",
+    "shuttleRunDir": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/.lym/shuttle/46c8c0f28ec2c1d17d1f2fac8262e8fd",
+    "eventsPath": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/.lym/shuttle/46c8c0f28ec2c1d17d1f2fac8262e8fd/events.jsonl",
+    "eventsOffset": 2032,
+    "reportPath": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/_lym/kept/gatefix/Darn-Write-5-0/verify/report-3.md",
+    "replyPath": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/_lym/kept/gatefix/Darn-Write-5-0/verify/reply-3.md",
+    "status": "done",
+    "endedAt": "2026-12-15T11:59:19Z",
+    "verdict": "handed-back"
+  },
+  {
+    "strandGuid": "e687aaff60ff465d2f2c56e5e37c10be",
+    "sessionId": "cd2c90fa-c9a0-4fba-97af-8cf443a97e29",
+    "engine": "claude",
+    "spawnedAt": "2026-12-15T12:45:00Z",
+    "shuttleRunDir": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/.lym/shuttle/c6d8ae9f86ed97b089e5ff3baef11520",
+    "eventsPath": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/.lym/shuttle/c6d8ae9f86ed97b089e5ff3baef11520/events.jsonl",
+    "eventsOffset": 2032,
+    "reportPath": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/_lym/kept/gatefix/Darn-Write-5-0/verify/report-4.md",
+    "replyPath": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/_lym/kept/gatefix/Darn-Write-5-0/verify/reply-4.md",
+    "status": "done",
+    "endedAt": "2026-12-15T12:45:13Z",
+    "verdict": "handed-back"
+  }
+]
