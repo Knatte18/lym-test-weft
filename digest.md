@@ -32,3 +32,7 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 - 12-14 19:47 settle by ly:orch: resume
 - 12-14 14:49 settle by ly:orch: resume
 
+## Events with no entry
+
+- 12-15 14:12 settle by lyt:AUTONOMY: mailed lyt:orch the notice item with its info instruction, because the info verdict of the item's row
+
