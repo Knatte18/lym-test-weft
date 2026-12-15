@@ -3,6 +3,10 @@
 The important events of the 24 hours up to 2026-12-15T11:09:19Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
+## r4-crash-hub
+
+- 12-15 11:09 run-start by lyt:DOBBY: started the run's first pass
+
 ## glyph-rename-format
 
 - 12-15 11:07 run-start by lyt:DOBBY: started the run's first pass
