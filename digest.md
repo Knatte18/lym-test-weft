@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-15T14:21:56Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-15T14:22:01Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## glyph-shout-test
 
+- 12-15 14:22 settle by lyt:orch: decision add: Finish without the gate run, because Tenter refused the nested start because the grants would let worktree code write the account's credentials file. Changing those grants is the operator's step. The task changes no code, so there is no change for the tests to check.
 - 12-15 14:21 settle by lyt:AUTONOMY: mailed lyt:orch the question item with its orch instruction, because the orch verdict of the item's row
 - 12-15 14:21 settle by lyt:AUTONOMY: relayed lyt:orch's answer to question #272 to lyt:glyph-shout-test:darn, because the orch answered the forward of the question
 - 12-15 14:21 settle by lyt:orch: decision add: No change: TestShoutGreeting is already on main, because c0226c2 added the table-driven test, and 48f4766 kept it. The orch read it in services/api/greeting_test.go on main and found all three cases with the documented strings.
