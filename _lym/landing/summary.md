@@ -1,29 +1,21 @@
-# Stopped: services/api farewell tests need a go.mod the change forbids
+# services/api: add ComposeFarewell beside ComposeGreeting
 
-The farewell path is complete in three commits on this branch:
-`defaultName` is extracted and `ComposeGreeting` calls it,
-`ComposeFarewell` returns `Goodbye, <name>!` through the same helper,
-and a table-driven `TestComposeFarewell` covers the three cases `TestComposeGreeting` covers while `main()` prints both lines.
+Adds a farewell path to the `services/api` executable, parallel to the greeting.
 
-## Why it stopped
+- `defaultName` in `greeting.go` returns `world` for an empty or whitespace-only name and the name otherwise.
+  `ComposeGreeting` now calls it instead of inlining the check.
+- `ComposeFarewell(name)` returns `Goodbye, <name>!` through the same helper, so greeting and farewell share one default-name rule.
+- `TestComposeFarewell` in `greeting_test.go` covers the named, empty and whitespace-only cases `TestComposeGreeting` covers.
+- `main()` prints the farewell after the greeting.
 
-The requirement contradicts itself.
-It asks that every step pass `go test ./...`, and it says no other files change and no new files are added.
-This branch holds no `go.mod` at any level, so `go test ./...` fails before any test runs with
-`pattern ./...: directory prefix . does not contain main module or its selected dependencies`.
-Only a new root `go.mod` makes the tests runnable, and the requirement forbids it.
-The main branch later added a root `go.mod` in `56c0545`, which is not an ancestor of this branch.
+## Design decisions
 
-## Way forward
-
-Record a decision amending the requirement, choosing one of:
-
-- allow a root `go.mod` as its own commit, such as a copy of the one in `56c0545`;
-- accept the failure as a problem of the base and leave it unfixed.
-
-Then resume the change.
+- The farewell lives in `greeting.go` beside `ComposeGreeting`, not in `main.go`, because `main` moved the greeting helpers there.
+- `defaultName` keeps the whitespace-only rule `ComposeGreeting` already had, so the greeting's behaviour is unchanged.
+- The branch's earlier copy of `ComposeGreeting` in `main.go` and its `main_test.go` are dropped in the merge of `main`, which already holds both under `greeting.go` and `greeting_test.go`.
+- No `go.mod` is added: `services/api/go.mod` from `main` declares the module.
 
 ## Merge danger
 
 **Door:** two-way
-**Blast radius:** `services/api`
+**Blast radius:** services/api
