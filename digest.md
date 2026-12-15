@@ -3,6 +3,14 @@
 The important events of the 24 hours up to 2026-12-15T14:23:07Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
+## dummy-r2-greet
+
+- 12-15 14:23 settle by lyt:AUTONOMY: mailed lyt:orch the draft-offer item with its orch instruction, because the orch verdict of the item's row
+- 12-15 10:44 settle by ly:orch: cancel --remove
+- 12-15 10:44 board-write by operator: changed T4 dummy-r2-greet: status halted · Darn-Write → draft
+- 12-14 19:47 settle by ly:orch: resume
+- 12-14 14:49 settle by ly:orch: resume
+
 ## T5 glyph-farm-gate
 
 - 12-15 14:23 board-write by ly:orch: changed T5 glyph-farm-gate: released, status draft → none
@@ -47,13 +55,6 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 - 12-15 10:44 run-start by lyt:DOBBY: started the run's first pass
 - 12-15 10:44 board-write by ly:orch: changed T1 glyph-demo-greet: released, status draft → none
 - 12-15 10:44 board-write by ly:orch: changed T1 glyph-demo-greet: profile none → speed
-
-## dummy-r2-greet
-
-- 12-15 10:44 settle by ly:orch: cancel --remove
-- 12-15 10:44 board-write by operator: changed T4 dummy-r2-greet: status halted · Darn-Write → draft
-- 12-14 19:47 settle by ly:orch: resume
-- 12-14 14:49 settle by ly:orch: resume
 
 ## Events with no entry
 
