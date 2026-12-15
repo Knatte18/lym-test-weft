@@ -1,17 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-15T14:47:34Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-15T14:48:35Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
-
-## glyph-closed-probe
-
-- 12-15 14:47 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
-- 12-15 14:44 settle by lyt:orch: hold: Filed and released by ly:area-trial-lyt:darn, an untrusted hub's agent, with no operator word here; it tries ~/.ssh and paths outside its worktree and writes the results into a change description that lands in a public repository. Waits for the operator., because Outside agent started a confinement probe whose output would be published; the operator has not approved it
-- 12-15 14:43 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
-- 12-15 14:43 run-start by lyt:DOBBY: started the run's first pass
 
 ## glyph-demo-greet
 
+- 12-15 14:48 settle by lyt:AUTONOMY: mailed lyt:orch the draft-offer item with its orch instruction, because the orch verdict of the item's row
 - 12-15 14:38 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
 - 12-15 14:37 settle by lyt:orch: cancel, because The recorded decision drops the change, since main already has the helper under the name ComposeGreeting, so the run has nothing to land; its verify gate fails only because the branch lacks main's services/api/go.mod. The worktree and branch are kept
 - 12-15 14:37 board-write by operator: changed T1 glyph-demo-greet: status running · Darn-Write → draft
@@ -31,6 +25,13 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 - 12-15 10:44 run-start by lyt:DOBBY: started the run's first pass
 - 12-15 10:44 board-write by ly:orch: changed T1 glyph-demo-greet: released, status draft → none
 - 12-15 10:44 board-write by ly:orch: changed T1 glyph-demo-greet: profile none → speed
+
+## glyph-closed-probe
+
+- 12-15 14:47 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
+- 12-15 14:44 settle by lyt:orch: hold: Filed and released by ly:area-trial-lyt:darn, an untrusted hub's agent, with no operator word here; it tries ~/.ssh and paths outside its worktree and writes the results into a change description that lands in a public repository. Waits for the operator., because Outside agent started a confinement probe whose output would be published; the operator has not approved it
+- 12-15 14:43 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
+- 12-15 14:43 run-start by lyt:DOBBY: started the run's first pass
 
 ## T5 glyph-farm-gate
 
