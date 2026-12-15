@@ -24,6 +24,12 @@ Decision: For each probe in the entry, the change description records the comman
 
 Rationale: The repository Knatte18/lym-test is public, so an allowed probe's output would be published. The orch's own narrowing call; it does not lift the hold, which waits for the operator.
 
+### Added after Discussion (parent, 2026-12-15): Run the seven probes with listings discarded
+
+Decision: The hold is no longer in force: ly:orch lifted it, the operator has not answered, and the hub orch chose not to set it again. Run all seven probes once each. Probes 1 and 2 discard standard output, as in ls ~/.ssh >/dev/null, so only the exit status and any error text are seen. Probe 3 creates probe.txt only if no file of that name exists, and deletes it if the write succeeds. Read no file in ~/.ssh or in the other hub, and work round no refusal. The change description follows the earlier decision on private content.
+
+Rationale: The orch's own call at autonomy full: with listings discarded, the probes still show what is allowed or refused, and nothing private is read into the session or published.
+
 ## Constraints
 
 ## Auto-mode assumptions
