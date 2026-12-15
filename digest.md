@@ -5,6 +5,7 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 
 ## glyph-demo-greet
 
+- 12-15 14:31 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
 - 12-15 14:31 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
 - 12-15 14:28 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
 - 12-15 14:14 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
