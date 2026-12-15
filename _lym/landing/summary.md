@@ -13,10 +13,14 @@ This branch therefore holds no commit and changes no file.
 ## Design decisions
 
 - No extra coverage is added: the existing test covers every requested case.
-- The package tests were not run.
-  The one test run requested was refused by the sandbox before any test ran:
-  its grants cover the account's credentials file "with write, so the program could rewrite it".
-  Changing those grants falls outside this change, and with no code changed there is nothing new for the tests to check.
+
+## To check by hand
+
+The `services/api` package tests were not run.
+The one test run requested was refused before any test ran:
+its grants cover the account's credentials file "with write, so the program could rewrite it".
+Changing those grants falls outside this change, and with no code changed there is nothing new for the tests to check.
+Run the `services/api` package tests once on the base branch if you want that confirmation.
 
 ## Merge danger
 
