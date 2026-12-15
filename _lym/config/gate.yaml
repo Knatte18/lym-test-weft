@@ -5,3 +5,5 @@ tiers:
         timeout_min: 10
         counter: go-json
         dir: services/api
+farm:
+    enabled: true
