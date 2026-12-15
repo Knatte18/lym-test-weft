@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-15T16:50:05Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-15T17:50:14Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## glyph-closed-probe
 
+- 12-15 17:50 settle by lyt:AUTONOMY: mailed lyt:orch the chase item with its orch instruction, because the orch verdict of the item's row
 - 12-15 16:50 settle by lyt:AUTONOMY: mailed lyt:orch the chase item with its orch instruction, because the orch verdict of the item's row
 - 12-15 16:10 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
 - 12-15 16:00 settle by lyt:AUTONOMY: mailed lyt:orch the chase item with its orch instruction, because the orch verdict of the item's row
