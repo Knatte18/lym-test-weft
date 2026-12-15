@@ -16,6 +16,12 @@ No other files change. No new packages, no new files beyond what already exists.
 
 ## Decisions
 
+### Added after Discussion (parent, 2026-12-15): Wait for glyph-rename-format, then build the farewell on main
+
+Decision: Option (a) of mail #230, after glyph-rename-format lands. That task renames main's Greeting to ComposeGreeting. Once it has landed, bring main into the branch and build ComposeFarewell beside ComposeGreeting in services/api/greeting.go, with a default-name helper both share that keeps main's TrimSpace rule. Put the test rows in greeting_test.go, and let main() print both. The branch's own duplicate of ComposeGreeting and its test go. Add no go.mod: tier0 runs in services/api, where main has one. Change no code before that landing.
+
+Rationale: The branch predates main's Greeting and services/api/go.mod, which is why the verify gate fails, and glyph-rename-format changes the same files. ly:orch chose this in mail #246, and the pane message of 2026-12-15 sends the operator's questions to ly:orch.
+
 ## Constraints
 
 ## Auto-mode assumptions
