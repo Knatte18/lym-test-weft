@@ -1,6 +1,6 @@
 {
   "current_producer": "Run-Shed",
-  "state": "running",
+  "state": "cancelled",
   "error": "",
   "pause_requested": false,
   "activity": {
@@ -75,6 +75,10 @@
   "cancel": {
     "started_at": "2026-12-15T15:37:15+01:00",
     "machine": "neve",
-    "remove": false
+    "remove": false,
+    "finish": {
+      "ended_at": "2026-12-15T15:37:23+01:00",
+      "remove": false
+    }
   }
 }
