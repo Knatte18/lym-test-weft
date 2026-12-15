@@ -1,0 +1,16 @@
+{
+  "slug": "glyph-shout-test",
+  "handle": "T2",
+  "title": "Cover ShoutGreeting with a table-driven test in services/api",
+  "recipe": "darn",
+  "parent_branch": "main",
+  "landing_commit": "48f4766c39421cdb162c184b6a5b4440cc0ea4df",
+  "landing_time": "2026-12-15T14:14:07Z",
+  "kept_records": [
+    "_lym/discussion/decision-record.md",
+    "_lym/reviews",
+    "_lym/landing",
+    "_lym/kept/landing.json",
+    "_lym/kept/index-row.json"
+  ]
+}
