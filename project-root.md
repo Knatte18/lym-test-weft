@@ -21,9 +21,3 @@ An entry waits only on the open entries it names under After, so the entries in 
 | # | Task | Slug | Recipe | After | Queue | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T4 | `draft` **Add a ComposeGreeting helper with default-name handling in services/api**<br>• Extend the FormatGreeting helper in services/api with default-name handling and a unit test. | [`dummy-r2-greet`](design-dummy-r2-greet.md) | darn · speed |  |  |  | <br>1d |  |
-
-## Done (1)
-
-| # | Entry | Slug | Account | Age<br>Revised | Labels |
-| --- | --- | --- | --- | --- | --- |
-| T5 | **Cover greeting name edge cases in services/api on the farm gate**<br>• Small test-only task whose gate tier runs on the farm<br>• `beam: gate_host farm` | [`glyph-farm-gate`](design-glyph-farm-gate.md) |  | 11m<br>11m |  |
