@@ -1,0 +1,15 @@
+{
+  "fix_scope": "source",
+  "target_paths": null,
+  "target_id": "55c4c960a4d723cdc2c3ed942d87d8212570b18d",
+  "added_decisions": [
+    {
+      "title": "No change: TestShoutGreeting is already on main",
+      "digest": "b0dbd8e5969554642b6514e5d91b892017e470866023d98fe6a6c00570819411"
+    },
+    {
+      "title": "Finish without the gate run",
+      "digest": "4bb2b2009c7c77a06814da52c1c214cda2d98a0197f50de0fef0c7f1b194b0a5"
+    }
+  ]
+}
