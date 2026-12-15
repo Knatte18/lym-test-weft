@@ -1,7 +1,17 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-15T14:14:35Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-15T14:15:18Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
+
+## T2 glyph-rename-format
+
+- 12-15 14:15 board-write by operator: removed T2 glyph-rename-format
+- 12-15 14:13 settle by lyt:orch: hold lift, because beam.autonomy is full since 15:12, recorded as set by the operator, so the design-question and resume rows are the orch's; the orch adopts option (b), its own recommendation, in place of the authority of mail #241
+- 12-15 13:51 settle by lyt:orch: hold: The recorded option (b) rests on mail #241 from EXTERNAL, not on the operator's word; waits for the operator, because The authority for the decision was misread
+- 12-15 13:50 settle by lyt:orch: decision add: Rename main's Greeting to ComposeGreeting, because FormatGreeting is not on main; main's 47e693a and c0226c2 have Greeting and ShoutGreeting instead, so the rename the entry asks for applies to Greeting. ly:orch chose this in mail #246, and the pane message of 2026-12-15 sends the operator's questions to ly:orch.
+- 12-15 11:07 run-start by lyt:DOBBY: started the run's first pass
+- 12-15 11:07 board-write by ly:orch: changed T2 glyph-rename-format: released, status draft → none
+- 12-15 11:07 board-write by ly:orch: changed T2 glyph-rename-format: profile none → speed
 
 ## r4-crash-hub
 
@@ -19,15 +29,6 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 - 12-15 10:44 run-start by lyt:DOBBY: started the run's first pass
 - 12-15 10:44 board-write by ly:orch: changed T1 glyph-demo-greet: released, status draft → none
 - 12-15 10:44 board-write by ly:orch: changed T1 glyph-demo-greet: profile none → speed
-
-## glyph-rename-format
-
-- 12-15 14:13 settle by lyt:orch: hold lift, because beam.autonomy is full since 15:12, recorded as set by the operator, so the design-question and resume rows are the orch's; the orch adopts option (b), its own recommendation, in place of the authority of mail #241
-- 12-15 13:51 settle by lyt:orch: hold: The recorded option (b) rests on mail #241 from EXTERNAL, not on the operator's word; waits for the operator, because The authority for the decision was misread
-- 12-15 13:50 settle by lyt:orch: decision add: Rename main's Greeting to ComposeGreeting, because FormatGreeting is not on main; main's 47e693a and c0226c2 have Greeting and ShoutGreeting instead, so the rename the entry asks for applies to Greeting. ly:orch chose this in mail #246, and the pane message of 2026-12-15 sends the operator's questions to ly:orch.
-- 12-15 11:07 run-start by lyt:DOBBY: started the run's first pass
-- 12-15 11:07 board-write by ly:orch: changed T2 glyph-rename-format: released, status draft → none
-- 12-15 11:07 board-write by ly:orch: changed T2 glyph-rename-format: profile none → speed
 
 ## dummy-r2-greet
 
