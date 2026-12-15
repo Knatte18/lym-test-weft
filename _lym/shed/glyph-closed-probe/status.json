@@ -1,13 +1,13 @@
 {
   "current_producer": "Darn-Write",
-  "state": "running",
-  "error": "",
+  "state": "failed",
+  "error": "shedadapters: Darn-Write (seats): seat run: seatengine: seat \"darn\": start: shuttle: resolve the tenter the session starts in: tenting: the policy in /home/knatte/Code/lym-test-LYMHUB/_bolt/_tenter/grants.yaml declares the placeholder account_dir and not login_file, so it would hand the provider the stand-in login of the account's config directory; way forward: from a host shell, copy internal/tenting/agentpolicy/grants.yaml of the loomyard repository, at the commit the running lym was built from, to the hub's _tenter/grants.yaml, /home/knatte/Code/lym-test-LYMHUB/_bolt/_tenter/grants.yaml, then approve it with `TENTER_CONFIG_DIR=/home/knatte/Code/lym-test-LYMHUB/_bolt/_tenter lym tenter approve`",
   "pending_by": "shed",
   "pause_requested": false,
   "activity": {
     "now": "Darn-Write",
     "last": "Darn-Write → stuck",
-    "wait": ""
+    "wait": "shedadapters: Darn-Write (seats): seat run: seatengine: seat \"darn\": start: shuttle: resolve the tenter the session starts in: tenting: the policy in /home/knatte/Code/lym-test-LYMHUB/_bolt/_tenter/grants.yaml declares the placeholder account_dir and not login_file, so it would hand the provider the stand-in login of the account's config directory; way forward: from a host shell, copy internal/tenting/agentpolicy/grants.yaml of the loomyard repository, at the commit the running lym was built from, to the hub's _tenter/grants.yaml, /home/knatte/Code/lym-test-LYMHUB/_bolt/_tenter/grants.yaml, then approve it with `TENTER_CONFIG_DIR=/home/knatte/Code/lym-test-LYMHUB/_bolt/_tenter lym tenter approve`"
   },
   "history": [
     {
