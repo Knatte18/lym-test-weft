@@ -1,0 +1,57 @@
+diff --git a/services/api/greeting.go b/services/api/greeting.go
+index 430e814..02402b0 100644
+--- a/services/api/greeting.go
++++ b/services/api/greeting.go
+@@ -2,8 +2,8 @@ package main
+ 
+ import "strings"
+ 
+-// Greeting returns a greeting for name, using "world" when name is empty or whitespace.
+-func Greeting(name string) string {
++// ComposeGreeting returns a greeting for name, using "world" when name is empty or whitespace.
++func ComposeGreeting(name string) string {
+ 	if strings.TrimSpace(name) == "" {
+ 		name = "world"
+ 	}
+@@ -12,5 +12,5 @@ func Greeting(name string) string {
+ 
+ // ShoutGreeting returns the greeting for name upper-cased, using "world" when name is empty or whitespace.
+ func ShoutGreeting(name string) string {
+-	return strings.ToUpper(Greeting(name))
++	return strings.ToUpper(ComposeGreeting(name))
+ }
+diff --git a/services/api/greeting_test.go b/services/api/greeting_test.go
+index ce7fad4..0c304ec 100644
+--- a/services/api/greeting_test.go
++++ b/services/api/greeting_test.go
+@@ -2,7 +2,7 @@ package main
+ 
+ import "testing"
+ 
+-func TestGreeting(t *testing.T) {
++func TestComposeGreeting(t *testing.T) {
+ 	tests := []struct {
+ 		description string
+ 		name        string
+@@ -15,8 +15,8 @@ func TestGreeting(t *testing.T) {
+ 
+ 	for _, test := range tests {
+ 		t.Run(test.description, func(t *testing.T) {
+-			if got := Greeting(test.name); got != test.want {
+-				t.Errorf("Greeting(%q) = %q, want %q", test.name, got, test.want)
++			if got := ComposeGreeting(test.name); got != test.want {
++				t.Errorf("ComposeGreeting(%q) = %q, want %q", test.name, got, test.want)
+ 			}
+ 		})
+ 	}
+diff --git a/services/api/main.go b/services/api/main.go
+index 85874b0..6f084d2 100644
+--- a/services/api/main.go
++++ b/services/api/main.go
+@@ -3,5 +3,5 @@ package main
+ import "fmt"
+ 
+ func main() {
+-	fmt.Println(Greeting(""))
++	fmt.Println(ComposeGreeting(""))
+ }
