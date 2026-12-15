@@ -5,6 +5,7 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 
 ## T2 glyph-rename-format
 
+- 12-15 11:07 board-write by ly:orch: changed T2 glyph-rename-format: released, status draft → none
 - 12-15 11:07 board-write by ly:orch: changed T2 glyph-rename-format: profile none → speed
 
 ## glyph-demo-greet

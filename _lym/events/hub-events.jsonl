@@ -162,3 +162,4 @@
 {"time":"2026-12-15T11:02:56.338086923Z","id":"20ecb68a24364710","machine":"neve","actor":"go-rule","slug":"glyph-demo-greet","kind":"settle","what":"driver hand-over at blocked of Darn-Write: handed over to a fresh driver","why":""}
 {"time":"2026-12-15T11:07:05.809915629Z","id":"b5cb7b84d7464e5b","machine":"neve","actor":"ly:orch","kind":"config-change","what":"shuttle.tenting false → true in the default layer","why":""}
 {"time":"2026-12-15T11:07:06.302086552Z","id":"b127e61ac0d6683e","machine":"neve","actor":"ly:orch","handle":"T2","slug":"glyph-rename-format","kind":"board-write","what":"changed T2 glyph-rename-format: profile none → speed","why":""}
+{"time":"2026-12-15T11:07:06.485484133Z","id":"07d36b1904ae9783","machine":"neve","actor":"ly:orch","handle":"T2","slug":"glyph-rename-format","kind":"board-write","what":"changed T2 glyph-rename-format: released, status draft → none","why":""}
