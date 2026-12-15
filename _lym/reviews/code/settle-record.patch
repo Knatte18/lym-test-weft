@@ -1,0 +1,72 @@
+diff --git a/services/api/greeting.go b/services/api/greeting.go
+index 02402b0..b098cfe 100644
+--- a/services/api/greeting.go
++++ b/services/api/greeting.go
+@@ -2,12 +2,22 @@ package main
+ 
+ import "strings"
+ 
+-// ComposeGreeting returns a greeting for name, using "world" when name is empty or whitespace.
+-func ComposeGreeting(name string) string {
++// defaultName returns "world" when name is empty or whitespace, and name otherwise.
++func defaultName(name string) string {
+ 	if strings.TrimSpace(name) == "" {
+-		name = "world"
++		return "world"
+ 	}
+-	return "Hello, " + name + "!"
++	return name
++}
++
++// ComposeGreeting returns a greeting for name, using "world" when name is empty or whitespace.
++func ComposeGreeting(name string) string {
++	return "Hello, " + defaultName(name) + "!"
++}
++
++// ComposeFarewell returns a farewell for name, using "world" when name is empty or whitespace.
++func ComposeFarewell(name string) string {
++	return "Goodbye, " + defaultName(name) + "!"
+ }
+ 
+ // ShoutGreeting returns the greeting for name upper-cased, using "world" when name is empty or whitespace.
+diff --git a/services/api/greeting_test.go b/services/api/greeting_test.go
+index 0c304ec..4245d17 100644
+--- a/services/api/greeting_test.go
++++ b/services/api/greeting_test.go
+@@ -22,6 +22,26 @@ func TestComposeGreeting(t *testing.T) {
+ 	}
+ }
+ 
++func TestComposeFarewell(t *testing.T) {
++	tests := []struct {
++		description string
++		name        string
++		want        string
++	}{
++		{description: "named", name: "Ada", want: "Goodbye, Ada!"},
++		{description: "empty", name: "", want: "Goodbye, world!"},
++		{description: "whitespace-only", name: " \t\n", want: "Goodbye, world!"},
++	}
++
++	for _, test := range tests {
++		t.Run(test.description, func(t *testing.T) {
++			if got := ComposeFarewell(test.name); got != test.want {
++				t.Errorf("ComposeFarewell(%q) = %q, want %q", test.name, got, test.want)
++			}
++		})
++	}
++}
++
+ func TestShoutGreeting(t *testing.T) {
+ 	tests := []struct {
+ 		description string
+diff --git a/services/api/main.go b/services/api/main.go
+index 6f084d2..6b83536 100644
+--- a/services/api/main.go
++++ b/services/api/main.go
+@@ -4,4 +4,5 @@ import "fmt"
+ 
+ func main() {
+ 	fmt.Println(ComposeGreeting(""))
++	fmt.Println(ComposeFarewell(""))
+ }
