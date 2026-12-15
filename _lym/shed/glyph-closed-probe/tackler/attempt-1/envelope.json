@@ -1,0 +1,11 @@
+{
+  "verdict": "hand-back",
+  "reason": "starting the tackler failed: shuttle: resolve the tenter the session starts in: tenting: the policy in /home/knatte/Code/lym-test-LYMHUB/_bolt/_tenter/grants.yaml declares the placeholder account_dir and not login_file, so it would hand the provider the stand-in login of the account's config directory; way forward: from a host shell, copy internal/tenting/agentpolicy/grants.yaml of the loomyard repository, at the commit the running lym was built from, to the hub's _tenter/grants.yaml, /home/knatte/Code/lym-test-LYMHUB/_bolt/_tenter/grants.yaml, then approve it with `TENTER_CONFIG_DIR=/home/knatte/Code/lym-test-LYMHUB/_bolt/_tenter lym tenter approve`",
+  "question": "The tackler could not settle this stop (died); decide it yourself and report the choice in the stop report.",
+  "goto": "",
+  "cause": "died",
+  "attempt": 1,
+  "attempt_dir": "/home/knatte/Code/lym-test-LYMHUB/glyph-closed-probe/_lym/shed/glyph-closed-probe/tackler/attempt-1",
+  "verdict_path": "/home/knatte/Code/lym-test-LYMHUB/glyph-closed-probe/_lym/shed/glyph-closed-probe/tackler/attempt-1/verdict.yaml",
+  "case_brief_path": ""
+}

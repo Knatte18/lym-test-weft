@@ -1,0 +1,20 @@
+{
+  "number": 1,
+  "stop_key": {
+    "current_producer": "Darn-Write",
+    "history_length": 6,
+    "state": "failed"
+  },
+  "pause_before": "",
+  "pause_after": "",
+  "snapshot": {
+    "head": "00cae2a83e0621e30733e2d6fb561ccd08a1bb75",
+    "branch": "glyph-closed-probe",
+    "dirty": {}
+  },
+  "spawned_at": "2026-12-15T19:09:25.124665249+01:00",
+  "deadline": "2026-12-15T19:19:25.124665249+01:00",
+  "envelope_path": "/home/knatte/Code/lym-test-LYMHUB/glyph-closed-probe/_lym/shed/glyph-closed-probe/drive-reports/drive-envelope-20261215-190925-0d60.json",
+  "report_path": "/home/knatte/Code/lym-test-LYMHUB/glyph-closed-probe/_lym/shed/glyph-closed-probe/drive-reports/drive-report-20261215-190925-af55.md",
+  "strand_guid": ""
+}
