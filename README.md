@@ -34,9 +34,14 @@ Owner `neve`
 | T1 | **Add and rename a greeting helper in services/api**<br>• Add a small greeting helper, call it from main, then rename it to a clearer name. | [`glyph-demo-greet`](design-glyph-demo-greet.md) | darn · speed | Darn-Write | neve | `B [2]` |  |  |
 | T3 | **Add a farewell path alongside ComposeGreeting in services/api**<br>• Extract a defaultName helper, add ComposeFarewell, and cover it with a table-driven test. | [`r4-crash-hub`](design-r4-crash-hub.md) | darn | Code-Burler-Review | neve | `B [2]` |  |  |
 
-### Draft (2)
+### Ready (1)
 
 | # | Task | Slug | Recipe | After | Queue | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| T2 | `draft` **Cover ShoutGreeting with a table-driven test in services/api**<br>• Add a table-driven unit test for ShoutGreeting; the local gate runs it | [`glyph-shout-test`](design-glyph-shout-test.md) | darn |  |  |  | 0m<br>0m |  |
+| T2 | **Cover ShoutGreeting with a table-driven test in services/api**<br>• Add a table-driven unit test for ShoutGreeting; the local gate runs it | [`glyph-shout-test`](design-glyph-shout-test.md) | darn |  | 1 |  | 0m<br>0m |  |
+
+### Draft (1)
+
+| # | Task | Slug | Recipe | After | Queue | Account | Age<br>Revised | Labels |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T4 | `draft` **Add a ComposeGreeting helper with default-name handling in services/api**<br>• Extend the FormatGreeting helper in services/api with default-name handling and a unit test. | [`dummy-r2-greet`](design-dummy-r2-greet.md) | darn · speed |  |  |  | <br>1d |  |
