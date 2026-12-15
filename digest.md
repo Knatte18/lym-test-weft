@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-15T13:50:21Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-15T13:50:44Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## r4-crash-hub
 
+- 12-15 13:50 settle by lyt:orch: hold: Waits for glyph-rename-format to land, since both change the greeting files in services/api, because The recorded decision builds on glyph-rename-format's result
 - 12-15 13:50 settle by lyt:orch: decision add: Wait for glyph-rename-format, then build the farewell on main, because The branch predates main's Greeting and services/api/go.mod, which is why the verify gate fails, and glyph-rename-format changes the same files. ly:orch chose this in mail #246, and the pane message of 2026-12-15 sends the operator's questions to ly:orch.
 - 12-15 11:09 run-start by lyt:DOBBY: started the run's first pass
 
