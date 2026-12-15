@@ -1,6 +1,6 @@
 # Board
 
-Rendered 2026-12-15 14:15 UTC; every age below is as of then.
+Rendered 2026-12-15 14:16 UTC; every age below is as of then.
 Prime owner: `neve`.
 
 ## Settings
@@ -14,7 +14,7 @@ As read on `neve`.
 | Hub setting | Value |
 | --- | --- |
 | Gate slots | `2` |
-| Farm | _off_ (default) |
+| Farm | _auto_ (default) |
 | Intake | every `60` min, triage wait `24` h; automatic, since the root's autonomy is full |
 | Default recipe | `darn` |
 | Default profiles | arras `solid`, darn `light`, motif `solid`, raddle `light`, tapestry `solid` |
