@@ -1,7 +1,24 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-15T14:34:01Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-15T14:36:49Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
+
+## glyph-demo-greet
+
+- 12-15 14:36 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
+- 12-15 14:32 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
+- 12-15 14:32 settle by lyt:orch: resume, because The darn start failed twice on the process-gone misreading (loomyard issue 465) with no work lost; other tented starts have passed on a later try
+- 12-15 14:32 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
+- 12-15 14:31 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
+- 12-15 14:31 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
+- 12-15 14:28 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
+- 12-15 14:14 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
+- 12-15 14:13 settle by lyt:orch: hold lift, because beam.autonomy is full since 15:12, recorded as set by the operator, so the design-question and resume rows are the orch's; the orch adopts option (a), since main has the helper and glyph-rename-format does the rename
+- 12-15 13:51 settle by lyt:orch: hold: The recorded option (a) rests on mail #241 from EXTERNAL, not on the operator's word; waits for the operator, because The authority for the decision was misread
+- 12-15 13:49 settle by lyt:orch: decision add: Drop the change: main already has the helper, because Main's 47e693a already has Greeting(name) and calls it from main(), so the entry's helper exists. The call came in the orch's pane on 2026-12-15 from ly:orch, stating that it stands in for the operator: take the narrower option on #199.
+- 12-15 10:44 run-start by lyt:DOBBY: started the run's first pass
+- 12-15 10:44 board-write by ly:orch: changed T1 glyph-demo-greet: released, status draft → none
+- 12-15 10:44 board-write by ly:orch: changed T1 glyph-demo-greet: profile none → speed
 
 ## T5 glyph-farm-gate
 
@@ -23,22 +40,6 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 - 12-15 14:21 settle by lyt:orch: decision add: No change: TestShoutGreeting is already on main, because c0226c2 added the table-driven test, and 48f4766 kept it. The orch read it in services/api/greeting_test.go on main and found all three cases with the documented strings.
 - 12-15 14:21 settle by lyt:AUTONOMY: mailed lyt:orch the question item with its orch instruction, because the orch verdict of the item's row
 - 12-15 14:17 run-start by lyt:DOBBY: started the run's first pass
-
-## glyph-demo-greet
-
-- 12-15 14:32 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
-- 12-15 14:32 settle by lyt:orch: resume, because The darn start failed twice on the process-gone misreading (loomyard issue 465) with no work lost; other tented starts have passed on a later try
-- 12-15 14:32 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
-- 12-15 14:31 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
-- 12-15 14:31 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
-- 12-15 14:28 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
-- 12-15 14:14 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
-- 12-15 14:13 settle by lyt:orch: hold lift, because beam.autonomy is full since 15:12, recorded as set by the operator, so the design-question and resume rows are the orch's; the orch adopts option (a), since main has the helper and glyph-rename-format does the rename
-- 12-15 13:51 settle by lyt:orch: hold: The recorded option (a) rests on mail #241 from EXTERNAL, not on the operator's word; waits for the operator, because The authority for the decision was misread
-- 12-15 13:49 settle by lyt:orch: decision add: Drop the change: main already has the helper, because Main's 47e693a already has Greeting(name) and calls it from main(), so the entry's helper exists. The call came in the orch's pane on 2026-12-15 from ly:orch, stating that it stands in for the operator: take the narrower option on #199.
-- 12-15 10:44 run-start by lyt:DOBBY: started the run's first pass
-- 12-15 10:44 board-write by ly:orch: changed T1 glyph-demo-greet: released, status draft → none
-- 12-15 10:44 board-write by ly:orch: changed T1 glyph-demo-greet: profile none → speed
 
 ## T3 r4-crash-hub
 
