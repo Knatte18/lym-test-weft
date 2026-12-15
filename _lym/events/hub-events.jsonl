@@ -165,3 +165,4 @@
 {"time":"2026-12-15T11:07:06.485484133Z","id":"07d36b1904ae9783","machine":"neve","actor":"ly:orch","handle":"T2","slug":"glyph-rename-format","kind":"board-write","what":"changed T2 glyph-rename-format: released, status draft → none","why":""}
 {"time":"2026-12-15T11:07:07.222359178Z","id":"fef730147b762af2","machine":"neve","actor":"lyt:DOBBY","slug":"glyph-rename-format","kind":"run-start","what":"started the run's first pass","why":""}
 {"time":"2026-12-15T11:09:12.180883892Z","id":"c28c93c27d5c7a5e","machine":"neve","actor":"ly:area-trial-lyt:darn","kind":"config-change","what":"shuttle.tenting true → false in the default layer","why":""}
+{"time":"2026-12-15T11:09:19.035364922Z","id":"e5d688395521fb79","machine":"neve","actor":"ly:area-trial-lyt:darn","handle":"T3","slug":"r4-crash-hub","kind":"board-write","what":"changed T3 r4-crash-hub: released, status draft → none","why":"tenting trial step 1: release with tenting off"}
