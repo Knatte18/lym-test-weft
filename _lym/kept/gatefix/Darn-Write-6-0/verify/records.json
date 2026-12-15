@@ -1,0 +1,16 @@
+[
+  {
+    "strandGuid": "f2637c381f5f65c86f44e7ae874066bd",
+    "sessionId": "8c84dac1-d324-48ff-9823-252386f8f3a5",
+    "engine": "claude",
+    "spawnedAt": "2026-12-15T13:31:17Z",
+    "shuttleRunDir": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/.lym/shuttle/c6a975fa5fc4d0df4f6aa565550563d1",
+    "eventsPath": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/.lym/shuttle/c6a975fa5fc4d0df4f6aa565550563d1/events.jsonl",
+    "eventsOffset": 2032,
+    "reportPath": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/_lym/kept/gatefix/Darn-Write-6-0/verify/report-1.md",
+    "replyPath": "/home/knatte/Code/lym-test-LYMHUB/r4-crash-hub/_lym/kept/gatefix/Darn-Write-6-0/verify/reply-1.md",
+    "status": "done",
+    "endedAt": "2026-12-15T13:31:28Z",
+    "verdict": "handed-back"
+  }
+]
