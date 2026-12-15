@@ -1,6 +1,6 @@
 # Board
 
-Rendered 2026-12-15 10:45 UTC; every age below is as of then.
+Rendered 2026-12-15 11:02 UTC; every age below is as of then.
 Prime owner: `neve`.
 
 ## Settings
@@ -18,7 +18,7 @@ As read on `neve`.
 | Intake | every `60` min, triage wait `24` h; on the operator's word |
 | Default recipe | `darn` |
 | Default profiles | arras `solid`, darn `light`, motif `solid`, raddle `light`, tapestry `solid` |
-| Re-login | `A [1]` 15d 9h left, until Dec 30 19:48 UTC; `B [2]` 12d 22h left, until Dec 28 09:40 UTC |
+| Re-login | `A [1]` 15d 8h left, until Dec 30 19:48 UTC; `B [2]` 12d 22h left, until Dec 28 09:40 UTC |
 
 Tasks are grouped by dependency layer and notes by type.
 An entry waits only on the open entries it names under After, so the entries in one layer can run in parallel.
@@ -31,7 +31,7 @@ Owner `neve`
 
 | # | Task | Slug | Recipe | At | Owner | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| T1 | **Add and rename a greeting helper in services/api**<br>• Add a small greeting helper, call it from main, then rename it to a clearer name. | [`glyph-demo-greet`](design-glyph-demo-greet.md) | darn · speed | Darn-Write | neve |  |  |  |
+| T1 | **Add and rename a greeting helper in services/api**<br>• Add a small greeting helper, call it from main, then rename it to a clearer name. | [`glyph-demo-greet`](design-glyph-demo-greet.md) | darn · speed | halted · Darn-Write | neve | `B [2]` |  |  |
 
 ### Draft (3)
 
