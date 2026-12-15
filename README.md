@@ -1,6 +1,6 @@
 # Board
 
-Rendered 2026-12-15 13:50 UTC; every age below is as of then.
+Rendered 2026-12-15 14:12 UTC; every age below is as of then.
 Prime owner: `neve`.
 
 ## Settings
@@ -9,13 +9,13 @@ As read on `neve`.
 
 | Beam | Autonomy | Triage cadence | Triage types | PR setting | Window | Max runs | Account | Tasks' account | Hub max runs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| P0 | _off_ (default) · [table](AUTONOMY.md) | _batch_ (default) | _bug_ (default) | **off** | _off_ (machine) | _3_ (default) | _auto_ (default) | _auto_ (default) | `8` |
+| P0 | **full** · [table](AUTONOMY.md) | _batch_ (default) | _bug_ (default) | **off** | _off_ (machine) | _3_ (default) | _auto_ (default) | _auto_ (default) | `8` |
 
 | Hub setting | Value |
 | --- | --- |
 | Gate slots | `2` |
 | Farm | _off_ (default) |
-| Intake | every `60` min, triage wait `24` h; on the operator's word |
+| Intake | every `60` min, triage wait `24` h; automatic, since the root's autonomy is full |
 | Default recipe | `darn` |
 | Default profiles | arras `solid`, darn `light`, motif `solid`, raddle `light`, tapestry `solid` |
 | Re-login | `A [1]` 15d 5h left, until Dec 30 19:48 UTC; `B [2]` 12d 19h left, until Dec 28 09:40 UTC |
