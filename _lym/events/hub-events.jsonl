@@ -184,3 +184,4 @@
 {"time":"2026-12-15T14:12:54.8826841Z","id":"3f76e8471befed03","machine":"neve","actor":"operator","kind":"config-change","what":"beam.autonomy absent → full in the default layer","why":""}
 {"time":"2026-12-15T14:12:54.977123426Z","id":"2b9acad5d47a3cc1","machine":"neve","actor":"lyt:AUTONOMY","kind":"settle","what":"mailed lyt:orch the notice item with its info instruction","why":"the info verdict of the item's row","class":"lym-settle"}
 {"time":"2026-12-15T14:13:01.011631292Z","id":"f47a7c65e31ca7a8","machine":"neve","actor":"lyt:DOBBY","kind":"intake-start","what":"started the intake agent lyt:intake over #5","why":""}
+{"time":"2026-12-15T14:13:10.608613205Z","id":"0a4c0f595c7a7dc2","machine":"neve","actor":"lyt:intake","kind":"intake-close","what":"closed issue #5 as not planned","why":"No actionable content: a pinned test issue with a placeholder body and a comment that only says it is pinned."}
