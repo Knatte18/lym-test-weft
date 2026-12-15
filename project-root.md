@@ -18,9 +18,14 @@ An entry waits only on the open entries it names under After, so the entries in 
 | T2 | **Cover ShoutGreeting with a table-driven test in services/api**<br>• Add a table-driven unit test for ShoutGreeting; the local gate runs it | [`glyph-shout-test`](design-glyph-shout-test.md) | darn · speed | Code-Burler-Review | neve | `B [2]` | 5m<br>5m |  |
 | T3 | **Add a farewell path alongside ComposeGreeting in services/api**<br>• Extract a defaultName helper, add ComposeFarewell, and cover it with a table-driven test. | [`r4-crash-hub`](design-r4-crash-hub.md) | darn | Describe | neve | `B [2]` |  |  |
 
-## Draft (2)
+## Ready (1)
+
+| # | Task | Slug | Recipe | After | Queue | Account | Age<br>Revised | Labels |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| T5 | **Cover greeting name edge cases in services/api on the farm gate**<br>• Small test-only task whose gate tier runs on the farm<br>• `beam: gate_host farm` | [`glyph-farm-gate`](design-glyph-farm-gate.md) | darn · speed |  | 1 |  | 0m<br>0m |  |
+
+## Draft (1)
 
 | # | Task | Slug | Recipe | After | Queue | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T4 | `draft` **Add a ComposeGreeting helper with default-name handling in services/api**<br>• Extend the FormatGreeting helper in services/api with default-name handling and a unit test. | [`dummy-r2-greet`](design-dummy-r2-greet.md) | darn · speed |  |  |  | <br>1d |  |
-| T5 | `draft` **Cover greeting name edge cases in services/api on the farm gate**<br>• Small test-only task whose gate tier runs on the farm<br>• `beam: gate_host farm` | [`glyph-farm-gate`](design-glyph-farm-gate.md) | darn · speed |  |  |  | 0m<br>0m |  |
