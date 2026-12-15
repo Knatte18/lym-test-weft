@@ -27,18 +27,13 @@ An entry waits only on the open entries it names under After, so the entries in 
 
 Owner `neve`
 
-### Running (2)
+### Running (3)
 
 | # | Task | Slug | Recipe | At | Owner | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T1 | **Add and rename a greeting helper in services/api**<br>• Add a small greeting helper, call it from main, then rename it to a clearer name. | [`glyph-demo-greet`](design-glyph-demo-greet.md) | darn · speed | Darn-Write | neve | `B [2]` |  |  |
+| T2 | **Cover ShoutGreeting with a table-driven test in services/api**<br>• Add a table-driven unit test for ShoutGreeting; the local gate runs it | [`glyph-shout-test`](design-glyph-shout-test.md) | darn | starting · Worktree-Create | neve |  | 0m<br>0m |  |
 | T3 | **Add a farewell path alongside ComposeGreeting in services/api**<br>• Extract a defaultName helper, add ComposeFarewell, and cover it with a table-driven test. | [`r4-crash-hub`](design-r4-crash-hub.md) | darn | Code-Bouncer | neve | `B [2]` |  |  |
-
-### Ready (1)
-
-| # | Task | Slug | Recipe | After | Queue | Account | Age<br>Revised | Labels |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| T2 | **Cover ShoutGreeting with a table-driven test in services/api**<br>• Add a table-driven unit test for ShoutGreeting; the local gate runs it | [`glyph-shout-test`](design-glyph-shout-test.md) | darn |  | 1 |  | 0m<br>0m |  |
 
 ### Draft (1)
 
