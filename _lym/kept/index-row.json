@@ -1,0 +1,17 @@
+{
+  "slug": "r4-crash-hub",
+  "handle": "T3",
+  "title": "Add a farewell path alongside ComposeGreeting in services/api",
+  "recipe": "darn",
+  "parent_branch": "main",
+  "landing_commit": "03ab172000efe1b971b2c25c9c62f7b1954cc4c4",
+  "landing_time": "2026-12-15T14:24:36Z",
+  "kept_records": [
+    "_lym/discussion/decision-record.md",
+    "_lym/reviews",
+    "_lym/landing",
+    "_lym/kept/gatefix",
+    "_lym/kept/landing.json",
+    "_lym/kept/index-row.json"
+  ]
+}
