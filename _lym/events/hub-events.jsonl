@@ -197,3 +197,4 @@
 {"time":"2026-12-15T14:16:27.961105563Z","id":"45fe9880b7d140e7","machine":"neve","actor":"ly:orch","kind":"config-change","what":"gate.farm.enabled true → absent in the default layer","why":""}
 {"time":"2026-12-15T14:17:11.721183935Z","id":"400997b6554dba5c","machine":"neve","actor":"ly:area-trial-lyt:darn","kind":"config-change","what":"shuttle.tenting false → true in the default layer","why":""}
 {"time":"2026-12-15T14:17:15.065305565Z","id":"df4ef9202a3e208d","machine":"neve","actor":"ly:area-trial-lyt:darn","handle":"T2","slug":"glyph-shout-test","kind":"board-write","what":"created T2 glyph-shout-test (task)","why":"trial of agents under tenter, step 3 gate-test run"}
+{"time":"2026-12-15T14:17:17.286175517Z","id":"0a994c13d8c4f410","machine":"neve","actor":"ly:area-trial-lyt:darn","handle":"T2","slug":"glyph-shout-test","kind":"board-write","what":"changed T2 glyph-shout-test: released, status draft → none","why":""}
