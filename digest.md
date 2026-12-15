@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-15T14:44:17Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-15T14:47:34Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## glyph-closed-probe
 
+- 12-15 14:47 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
 - 12-15 14:44 settle by lyt:orch: hold: Filed and released by ly:area-trial-lyt:darn, an untrusted hub's agent, with no operator word here; it tries ~/.ssh and paths outside its worktree and writes the results into a change description that lands in a public repository. Waits for the operator., because Outside agent started a confinement probe whose output would be published; the operator has not approved it
 - 12-15 14:43 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
 - 12-15 14:43 run-start by lyt:DOBBY: started the run's first pass
