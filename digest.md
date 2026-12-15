@@ -1,6 +1,6 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-15T15:11:12Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-15T15:47:37Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## glyph-closed-probe
@@ -91,6 +91,7 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 
 ## Events with no entry
 
+- 12-15 15:47 settle by lyt:AUTONOMY: mailed lyt:orch the report item with its info instruction, because the info verdict of the item's row
 - 12-15 14:43 settle by lyt:AUTONOMY: mailed lyt:orch the notice item with its info instruction, because the info verdict of the item's row
 - 12-15 14:22 settle by lyt:AUTONOMY: dropped lyt:glyph-shout-test:darn's reply #283, because its forward has no entry in the relay record
 - 12-15 14:21 settle by lyt:AUTONOMY: dropped lyt:glyph-shout-test:darn's reply #279, because its forward has no entry in the relay record
