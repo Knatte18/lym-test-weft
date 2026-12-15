@@ -1,7 +1,15 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-15T13:51:12Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-15T13:51:43Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
+
+## glyph-demo-greet
+
+- 12-15 13:51 settle by lyt:orch: hold: The recorded option (a) rests on mail #241 from EXTERNAL, not on the operator's word; waits for the operator, because The authority for the decision was misread
+- 12-15 13:49 settle by lyt:orch: decision add: Drop the change: main already has the helper, because Main's 47e693a already has Greeting(name) and calls it from main(), so the entry's helper exists. The call came in the orch's pane on 2026-12-15 from ly:orch, stating that it stands in for the operator: take the narrower option on #199.
+- 12-15 10:44 run-start by lyt:DOBBY: started the run's first pass
+- 12-15 10:44 board-write by ly:orch: changed T1 glyph-demo-greet: released, status draft → none
+- 12-15 10:44 board-write by ly:orch: changed T1 glyph-demo-greet: profile none → speed
 
 ## glyph-rename-format
 
@@ -16,13 +24,6 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 - 12-15 13:50 settle by lyt:orch: hold: Waits for glyph-rename-format to land, since both change the greeting files in services/api, because The recorded decision builds on glyph-rename-format's result
 - 12-15 13:50 settle by lyt:orch: decision add: Wait for glyph-rename-format, then build the farewell on main, because The branch predates main's Greeting and services/api/go.mod, which is why the verify gate fails, and glyph-rename-format changes the same files. ly:orch chose this in mail #246, and the pane message of 2026-12-15 sends the operator's questions to ly:orch.
 - 12-15 11:09 run-start by lyt:DOBBY: started the run's first pass
-
-## glyph-demo-greet
-
-- 12-15 13:49 settle by lyt:orch: decision add: Drop the change: main already has the helper, because Main's 47e693a already has Greeting(name) and calls it from main(), so the entry's helper exists. The call came in the orch's pane on 2026-12-15 from ly:orch, stating that it stands in for the operator: take the narrower option on #199.
-- 12-15 10:44 run-start by lyt:DOBBY: started the run's first pass
-- 12-15 10:44 board-write by ly:orch: changed T1 glyph-demo-greet: released, status draft → none
-- 12-15 10:44 board-write by ly:orch: changed T1 glyph-demo-greet: profile none → speed
 
 ## dummy-r2-greet
 
