@@ -1,0 +1,44 @@
+[
+  {
+    "strandGuid": "c569c319654fa310ce701c696f6966e5",
+    "sessionId": "2fc52d78-76c8-4cab-8353-c6d626bcd08e",
+    "engine": "claude",
+    "spawnedAt": "2026-12-15T11:01:37Z",
+    "shuttleRunDir": "/home/knatte/Code/lym-test-LYMHUB/glyph-demo-greet/.lym/shuttle/04f5d4296f5fac988a4244eea5de03d6",
+    "eventsPath": "/home/knatte/Code/lym-test-LYMHUB/glyph-demo-greet/.lym/shuttle/04f5d4296f5fac988a4244eea5de03d6/events.jsonl",
+    "eventsOffset": 2064,
+    "reportPath": "/home/knatte/Code/lym-test-LYMHUB/glyph-demo-greet/_lym/kept/gatefix/Darn-Write-5-0/verify/report-1.md",
+    "replyPath": "/home/knatte/Code/lym-test-LYMHUB/glyph-demo-greet/_lym/kept/gatefix/Darn-Write-5-0/verify/reply-1.md",
+    "status": "done",
+    "endedAt": "2026-12-15T11:01:52Z",
+    "verdict": "handed-back"
+  },
+  {
+    "strandGuid": "999b05e9d0ea59cd123aefd0b74d4320",
+    "sessionId": "4367588f-9312-4b57-9a47-f56d00d777d7",
+    "engine": "claude",
+    "spawnedAt": "2026-12-15T11:02:08Z",
+    "shuttleRunDir": "/home/knatte/Code/lym-test-LYMHUB/glyph-demo-greet/.lym/shuttle/db6c8b7eae46179cb45c2b0e375c743d",
+    "eventsPath": "/home/knatte/Code/lym-test-LYMHUB/glyph-demo-greet/.lym/shuttle/db6c8b7eae46179cb45c2b0e375c743d/events.jsonl",
+    "eventsOffset": 2064,
+    "reportPath": "/home/knatte/Code/lym-test-LYMHUB/glyph-demo-greet/_lym/kept/gatefix/Darn-Write-5-0/verify/report-2.md",
+    "replyPath": "/home/knatte/Code/lym-test-LYMHUB/glyph-demo-greet/_lym/kept/gatefix/Darn-Write-5-0/verify/reply-2.md",
+    "status": "done",
+    "endedAt": "2026-12-15T11:02:23Z",
+    "verdict": "handed-back"
+  },
+  {
+    "strandGuid": "52968636d850399055c2ac9265a994ec",
+    "sessionId": "89447e7b-84a5-4219-8917-6bba0a3b4b88",
+    "engine": "claude",
+    "spawnedAt": "2026-12-15T11:02:36Z",
+    "shuttleRunDir": "/home/knatte/Code/lym-test-LYMHUB/glyph-demo-greet/.lym/shuttle/9d85871940bedec89dff0d10ffeb0418",
+    "eventsPath": "/home/knatte/Code/lym-test-LYMHUB/glyph-demo-greet/.lym/shuttle/9d85871940bedec89dff0d10ffeb0418/events.jsonl",
+    "eventsOffset": 2064,
+    "reportPath": "/home/knatte/Code/lym-test-LYMHUB/glyph-demo-greet/_lym/kept/gatefix/Darn-Write-5-0/verify/report-3.md",
+    "replyPath": "/home/knatte/Code/lym-test-LYMHUB/glyph-demo-greet/_lym/kept/gatefix/Darn-Write-5-0/verify/reply-3.md",
+    "status": "done",
+    "endedAt": "2026-12-15T11:02:54Z",
+    "verdict": "passed"
+  }
+]

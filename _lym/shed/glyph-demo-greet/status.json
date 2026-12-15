@@ -1,12 +1,12 @@
 {
   "current_producer": "Darn-Write",
-  "state": "running",
-  "error": "",
+  "state": "blocked",
+  "error": "# Stopped: the greeting-helper change in services/api is overtaken by main No change lands. The requested change is to add an exported greeting helper to `services/api/main.go`, call it from `main()`, and then rename it to a clearer name. Since this branch forked from `861f0bf`, main has made most of that change in a different form: - `47e693a` added `Greeting(name string) string` in `services/api/greeting.go`, with a table test, and `main()` now prints `Greeting(\"\")`. - `c0226c2` added `ShoutGreeting`, which builds on `Greeting`. The two commits on this branch (`f235810`, `ed1263a`) add a second helper, `FormatGreeting`, to `main.go` and wire `main()` to it. That duplicates `Greeting` and conflicts with main's `main.go`. The rename step would also overlap a separate pending change that renames `FormatGreeting` to `ComposeGreeting`. ## Way forward Record which reading of the request applies as an added decision, then resume the run. The choices are: - (a) drop the change, because main already provides the helper and its call from `main()`; - (b) rebase on main and rename `Greeting` to a more descriptive name such as `ComposeGreeting`, updating `ShoutGreeting`, `main()` and the tests (recommended); - (c) keep a separate new helper beside `Greeting`. ## Merge danger **Door:** two-way **Blast radius:** api; way forward: record the answer with \"lym loom decision add\", then run \"lym loom resume\"; once the task's scope is closed, record the call instead as a ruling with \"lym loom decision rule\", saying the scope is closed and filing only work the run does not do as a board note in the task's project, then run \"lym loom resume\"",
   "pause_requested": false,
   "activity": {
     "now": "Darn-Write",
-    "last": "Drift-Expect → skipped",
-    "wait": ""
+    "last": "Darn-Write → stuck",
+    "wait": "# Stopped: the greeting-helper change in services/api is overtaken by main No change lands. The requested change is to add an exported greeting helper to `services/api/main.go`, call it from `main()`, and then rename it to a clearer name. Since this branch forked from `861f0bf`, main has made most of that change in a different form: - `47e693a` added `Greeting(name string) string` in `services/api/greeting.go`, with a table test, and `main()` now prints `Greeting(\"\")`. - `c0226c2` added `ShoutGreeting`, which builds on `Greeting`. The two commits on this branch (`f235810`, `ed1263a`) add a second helper, `FormatGreeting`, to `main.go` and wire `main()` to it. That duplicates `Greeting` and conflicts with main's `main.go`. The rename step would also overlap a separate pending change that renames `FormatGreeting` to `ComposeGreeting`. ## Way forward Record which reading of the request applies as an added decision, then resume the run. The choices are: - (a) drop the change, because main already provides the helper and its call from `main()`; - (b) rebase on main and rename `Greeting` to a more descriptive name such as `ComposeGreeting`, updating `ShoutGreeting`, `main()` and the tests (recommended); - (c) keep a separate new helper beside `Greeting`. ## Merge danger **Door:** two-way **Blast radius:** api; way forward: record the answer with \"lym loom decision add\", then run \"lym loom resume\"; once the task's scope is closed, record the call instead as a ruling with \"lym loom decision rule\", saying the scope is closed and filing only work the run does not do as a board note in the task's project, then run \"lym loom resume\""
   },
   "history": [
     {
@@ -43,6 +43,83 @@
       "output": "",
       "at": "2026-12-15T10:45:06Z",
       "reason": "drift.enabled = false"
+    },
+    {
+      "producer": "Darn-Write",
+      "outcome": "stuck",
+      "output": "/home/knatte/Code/lym-test-LYMHUB/glyph-demo-greet/_lym/landing/summary.md",
+      "at": "2026-12-15T11:02:56Z",
+      "started_at": "2026-12-15T10:45:06Z",
+      "gate_attempts": 2,
+      "gate_spans": [
+        {
+          "gate": "clean",
+          "kind": "gate",
+          "start": "2026-12-15T11:01:33.155317787Z",
+          "end": "2026-12-15T11:01:33.157396455Z"
+        },
+        {
+          "gate": "clean",
+          "kind": "gate",
+          "start": "2026-12-15T11:02:03.979117649Z",
+          "end": "2026-12-15T11:02:03.981125094Z"
+        },
+        {
+          "gate": "clean",
+          "kind": "gate",
+          "start": "2026-12-15T11:02:30.987398022Z",
+          "end": "2026-12-15T11:02:30.989603658Z"
+        },
+        {
+          "gate": "verify",
+          "kind": "gate",
+          "start": "2026-12-15T11:01:33.196541612Z",
+          "end": "2026-12-15T11:01:53.508573327Z"
+        },
+        {
+          "gate": "verify",
+          "kind": "rework",
+          "start": "2026-12-15T11:01:53.914172256Z",
+          "end": "2026-12-15T11:02:03.949685632Z"
+        },
+        {
+          "gate": "verify",
+          "kind": "gate",
+          "start": "2026-12-15T11:02:04.020299044Z",
+          "end": "2026-12-15T11:02:24.488173015Z"
+        },
+        {
+          "gate": "verify",
+          "kind": "rework",
+          "start": "2026-12-15T11:02:24.919212282Z",
+          "end": "2026-12-15T11:02:30.952620906Z"
+        },
+        {
+          "gate": "verify",
+          "kind": "gate",
+          "start": "2026-12-15T11:02:31.030512964Z",
+          "end": "2026-12-15T11:02:55.511676881Z"
+        },
+        {
+          "gate": "red-first",
+          "kind": "gate",
+          "start": "2026-12-15T11:02:55.568214993Z",
+          "end": "2026-12-15T11:02:55.568986787Z"
+        },
+        {
+          "gate": "drift",
+          "kind": "gate",
+          "start": "2026-12-15T11:02:55.604509146Z",
+          "end": "2026-12-15T11:02:55.611383866Z"
+        },
+        {
+          "gate": "description",
+          "kind": "gate",
+          "start": "2026-12-15T11:02:55.644478905Z",
+          "end": "2026-12-15T11:02:55.644915612Z"
+        }
+      ],
+      "budget_exempt": true
     }
   ],
   "product": {
