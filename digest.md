@@ -1,7 +1,12 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-16T09:41:42Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-16T09:41:44Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
+
+## closed-reach
+
+- 12-16 09:41 run-start by lyt:DOBBY: started the run's first pass
+- 12-16 09:41 board-write by lyt:orch: changed T3 closed-reach: profile none → speed, because My own sizing: one small file or helper in services/api, a trivial change; ly's trial run also asked for it in #343
 
 ## T7 cost-sorry
 
@@ -14,10 +19,6 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 ## T5 daily-greet
 
 - 12-16 09:41 board-write by lyt:orch: changed T5 daily-greet: profile none → speed, because My own sizing: one small file or helper in services/api, a trivial change; ly's trial run also asked for it in #343
-
-## T3 closed-reach
-
-- 12-16 09:41 board-write by lyt:orch: changed T3 closed-reach: profile none → speed, because My own sizing: one small file or helper in services/api, a trivial change; ly's trial run also asked for it in #343
 
 ## glyph-closed-probe
 
