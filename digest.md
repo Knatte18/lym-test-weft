@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-16T09:46:27Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-16T09:47:37Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## closed-reach
 
+- 12-16 09:47 settle by arbiter: driver spawn at failed of Darn-Write: arbiter spawned, to attempt-1
 - 12-16 09:46 settle by tackler: driver spawn at failed of Darn-Write: tackler spawned, to attempt-2
 - 12-16 09:44 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
 - 12-16 09:44 settle by lyt:orch: resume, because The start check most likely hit its 30 s limit: it was killed while the machine ran at a load of 36; nothing in the run is at fault
