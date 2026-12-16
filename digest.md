@@ -1,7 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-16T09:41:05Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-16T09:41:06Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
+
+## T6 cost-thanks
+
+- 12-16 09:41 board-write by lyt:orch: changed T6 cost-thanks: profile none → speed, because My own sizing: one small file or helper in services/api, a trivial change; ly's trial run also asked for it in #343
 
 ## T5 daily-greet
 
