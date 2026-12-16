@@ -1,11 +1,11 @@
 {
-  "current_producer": "Darn-Write",
+  "current_producer": "Drift-Verify",
   "state": "running",
   "error": "",
   "pause_requested": false,
   "activity": {
-    "now": "Darn-Write",
-    "last": "Drift-Expect → skipped",
+    "now": "Drift-Verify",
+    "last": "Darn-Write → done",
     "wait": ""
   },
   "history": [
@@ -43,6 +43,46 @@
       "output": "",
       "at": "2026-12-16T19:35:21Z",
       "reason": "drift.enabled = false"
+    },
+    {
+      "producer": "Darn-Write",
+      "outcome": "done",
+      "output": "/home/knatte/Code/lym-test-LYMHUB/lyt3-cost-tent-on/_lym/landing/summary.md",
+      "at": "2026-12-16T19:36:14Z",
+      "started_at": "2026-12-16T19:35:21Z",
+      "gate_attempts": 0,
+      "gate_spans": [
+        {
+          "gate": "clean",
+          "kind": "gate",
+          "start": "2026-12-16T19:36:00.750497453Z",
+          "end": "2026-12-16T19:36:00.754059156Z"
+        },
+        {
+          "gate": "verify",
+          "kind": "gate",
+          "start": "2026-12-16T19:36:00.803768008Z",
+          "end": "2026-12-16T19:36:07.592425476Z"
+        },
+        {
+          "gate": "red-first",
+          "kind": "gate",
+          "start": "2026-12-16T19:36:07.673042288Z",
+          "end": "2026-12-16T19:36:07.67401634Z"
+        },
+        {
+          "gate": "drift",
+          "kind": "gate",
+          "start": "2026-12-16T19:36:07.738421685Z",
+          "end": "2026-12-16T19:36:07.747051369Z"
+        },
+        {
+          "gate": "description",
+          "kind": "gate",
+          "start": "2026-12-16T19:36:07.812552122Z",
+          "end": "2026-12-16T19:36:07.812841273Z"
+        }
+      ]
     }
   ],
   "product": {
