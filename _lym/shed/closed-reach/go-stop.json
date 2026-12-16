@@ -1,14 +1,19 @@
 {
   "stop": {
-    "id": "20261216T094458.478713863Z-2",
+    "id": "20261216T094812.849813142Z-3",
     "stop_key": {
       "current_producer": "Darn-Write",
       "history_length": 5,
       "state": "failed"
     },
     "class": "unnamed",
-    "facts": {}
+    "facts": {
+      "class": "unnamed",
+      "settle": "operator",
+      "halts_at_row": 3,
+      "halt": "Darn-Write/20261216T094812.849813142Z-3"
+    }
   },
   "open": true,
-  "opened": 2
+  "opened": 3
 }
