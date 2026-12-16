@@ -349,3 +349,4 @@
 {"time":"2026-12-16T19:34:32.928032186Z","id":"46e228d861f74a16","machine":"neve","actor":"operator","handle":"T3","slug":"lyt3-daily-farewell","kind":"board-write","what":"removed T3 lyt3-daily-farewell","why":""}
 {"time":"2026-12-16T19:40:36.497626333Z","id":"2d13c76a2b0a6f7c","machine":"neve","actor":"ly:area-trial-sandboxes-round-3:darn","kind":"config-change","what":"shuttle.tenting true → false in the default layer","why":""}
 {"time":"2026-12-16T19:40:36.797129141Z","id":"092b6b061c8b00d2","machine":"neve","actor":"ly:area-trial-sandboxes-round-3:darn","handle":"T3","slug":"lyt3-cost-tent-off","kind":"board-write","what":"created T3 lyt3-cost-tent-off (task)","why":""}
+{"time":"2026-12-16T19:40:37.151038287Z","id":"493d0a18cef6ef16","machine":"neve","actor":"ly:area-trial-sandboxes-round-3:darn","handle":"T3","slug":"lyt3-cost-tent-off","kind":"board-write","what":"changed T3 lyt3-cost-tent-off: released, status draft → none","why":""}
