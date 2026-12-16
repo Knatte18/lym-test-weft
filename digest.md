@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-16T10:25:31Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-16T10:25:39Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## daily-greet
 
+- 12-16 10:25 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
 - 12-16 10:25 settle by lyt:orch: decision add: Skip the sleep 240 wait, because The session's harness refuses a standalone sleep and forbids working around the block. The wait serves only the pause and restart trial and no part of the code change, so leaving it out is the narrower reading.
 - 12-16 10:25 settle by lyt:AUTONOMY: mailed lyt:orch the question item with its orch instruction, because the orch verdict of the item's row
 - 12-16 10:23 run-start by lyt:DOBBY: started the run's first pass
