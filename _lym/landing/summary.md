@@ -1,21 +1,18 @@
-# services/api: add an IsBlank helper
+# Add an IsBlank helper to services/api
 
-Adds `IsBlank(name string) bool` to `services/api/greeting.go`.
-It returns true when `name` is empty or holds only whitespace, and false otherwise.
+`services/api/greeting.go` gains `IsBlank(name string) bool`, which returns true when `name` is empty or holds only whitespace.
+`defaultName` now calls it instead of repeating the `strings.TrimSpace(name) == ""` check, so the blank rule lives in one place.
+Behavior of `defaultName` is unchanged.
 
-`defaultName` now calls `IsBlank` instead of repeating the `strings.TrimSpace(name) == ""` check,
-so the greeting helpers and `IsBlank` share one definition of a blank name.
-
-`TestIsBlank` in `greeting_test.go` is one table-driven test covering the empty string, spaces only, mixed whitespace, a plain name and a name with surrounding spaces.
+`TestIsBlank` in `greeting_test.go` is one table-driven test covering empty, spaces-only, mixed-whitespace-only, named, and named-with-surrounding-spaces inputs.
 
 ## Design decisions
 
-- Blank means whitespace, not only the space character:
-  it matches the existing `defaultName` rule, which the greeting tests already pin with a `" \t\n"` row.
-- The test suite is not run as part of writing this change;
-  the package's tests run in the verification that follows on the committed tree.
+- `IsBlank` uses `strings.TrimSpace`, so tabs and newlines count as blank along with spaces.
+  This matches what `defaultName` already did.
 
 ## Merge danger
 
 **Door:** two-way
-**Blast radius:** services/api
+
+**Blast radius:** small
