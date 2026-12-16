@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-16T11:34:00Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-16T11:35:10Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## daily-greet
 
+- 12-16 11:35 settle by piecer: the piecer settled the run-notice driver-dead|running|1797416665244800987 with respawn, because The notice said daily-greet was running at Darn-Write with its driver strand dead since 10:24:25Z. Status showed state running, no pause requested, and no error, so I ran `lym loom start`, which brought the driver back. Status afterwards shows the run moved on to Drift-Recheck (step 9 of 12), running.
 - 12-16 10:25 settle by lyt:AUTONOMY: relayed lyt:orch's answer to question #369 to lyt:daily-greet:darn, because the orch answered the forward of the question
 - 12-16 10:25 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
 - 12-16 10:25 settle by lyt:orch: decision add: Skip the sleep 240 wait, because The session's harness refuses a standalone sleep and forbids working around the block. The wait serves only the pause and restart trial and no part of the code change, so leaving it out is the narrower reading.
