@@ -32,7 +32,7 @@ Owner `neve`
 | # | Task | Slug | Recipe | At | Owner | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | **Document what a session in services/api can and cannot reach**<br>• Probe closed-means-closed and creel posts, report in the change description | [`glyph-closed-probe`](design-glyph-closed-probe.md) | darn | halted · Darn-Write | neve | `A [1]` | 20h<br>20h |  |
-| T5 | **Add a ComposeWelcome helper** | [`daily-greet`](design-daily-greet.md) | darn · speed | Drift-Verify | neve | `A [1]` | 1h<br>1h |  |
+| T5 | **Add a ComposeWelcome helper** | [`daily-greet`](design-daily-greet.md) | darn · speed | Code-Bouncer | neve | `A [1]` | 1h<br>1h |  |
 
 ### Draft (4)
 
