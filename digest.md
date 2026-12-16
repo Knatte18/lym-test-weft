@@ -1,7 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-16T19:33:55Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-16T19:33:56Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
+
+## lyt3-cost-tent-on
+
+- 12-16 19:33 run-start by lyt:DOBBY: started the run's first pass
 
 ## lyt3-daily-farewell
 

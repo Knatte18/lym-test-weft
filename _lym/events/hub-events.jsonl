@@ -345,3 +345,4 @@
 {"time":"2026-12-16T19:33:48.201267627Z","id":"932e58b88decac15","machine":"neve","actor":"ly:area-trial-sandboxes-round-3:darn","kind":"config-change","what":"landing.deploy go -C services/api build -o /dev/null ./... →  in the default layer","why":""}
 {"time":"2026-12-16T19:33:55.126303682Z","id":"aecfd081a7e42ae6","machine":"neve","actor":"ly:area-trial-sandboxes-round-3:darn","handle":"T5","slug":"lyt3-cost-tent-on","kind":"board-write","what":"created T5 lyt3-cost-tent-on (task)","why":""}
 {"time":"2026-12-16T19:33:55.346229062Z","id":"26bed3b706f8ea38","machine":"neve","actor":"ly:area-trial-sandboxes-round-3:darn","handle":"T5","slug":"lyt3-cost-tent-on","kind":"board-write","what":"changed T5 lyt3-cost-tent-on: released, status draft → none","why":""}
+{"time":"2026-12-16T19:33:56.31578298Z","id":"876be1b9305e9a6b","machine":"neve","actor":"lyt:DOBBY","slug":"lyt3-cost-tent-on","kind":"run-start","what":"started the run's first pass","why":""}
