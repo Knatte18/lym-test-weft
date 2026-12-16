@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-16T19:23:00Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-16T19:23:11Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## lyt3-daily-farewell
 
+- 12-16 19:23 settle by lyt:orch: decision add: Farewell delegates to ComposeFarewell, because The entry names the function and its test outright, and ComposeFarewell from 03ab172 already holds the logic. Delegating delivers what was asked without a second copy of that logic, and dropping the task would change its scope.
 - 12-16 19:23 settle by lyt:AUTONOMY: mailed lyt:orch the question item with its orch instruction, because the orch verdict of the item's row
 - 12-16 19:21 run-start by lyt:DOBBY: started the run's first pass
 
