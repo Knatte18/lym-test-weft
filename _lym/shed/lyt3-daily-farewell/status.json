@@ -1,11 +1,11 @@
 {
-  "current_producer": "Darn-Write",
+  "current_producer": "Drift-Verify",
   "state": "running",
   "error": "",
   "pause_requested": false,
   "activity": {
-    "now": "Darn-Write",
-    "last": "Drift-Expect → skipped",
+    "now": "Drift-Verify",
+    "last": "Darn-Write → done",
     "wait": ""
   },
   "history": [
@@ -43,6 +43,46 @@
       "output": "",
       "at": "2026-12-16T19:22:25Z",
       "reason": "drift.enabled = false"
+    },
+    {
+      "producer": "Darn-Write",
+      "outcome": "done",
+      "output": "/home/knatte/Code/lym-test-LYMHUB/lyt3-daily-farewell/_lym/landing/summary.md",
+      "at": "2026-12-16T19:26:10Z",
+      "started_at": "2026-12-16T19:22:25Z",
+      "gate_attempts": 0,
+      "gate_spans": [
+        {
+          "gate": "clean",
+          "kind": "gate",
+          "start": "2026-12-16T19:26:04.390850189Z",
+          "end": "2026-12-16T19:26:04.395894363Z"
+        },
+        {
+          "gate": "verify",
+          "kind": "gate",
+          "start": "2026-12-16T19:26:04.455420134Z",
+          "end": "2026-12-16T19:26:07.339397447Z"
+        },
+        {
+          "gate": "red-first",
+          "kind": "gate",
+          "start": "2026-12-16T19:26:07.390700369Z",
+          "end": "2026-12-16T19:26:07.391721769Z"
+        },
+        {
+          "gate": "drift",
+          "kind": "gate",
+          "start": "2026-12-16T19:26:07.448332678Z",
+          "end": "2026-12-16T19:26:07.483514869Z"
+        },
+        {
+          "gate": "description",
+          "kind": "gate",
+          "start": "2026-12-16T19:26:07.527957239Z",
+          "end": "2026-12-16T19:26:07.528567751Z"
+        }
+      ]
     }
   ],
   "product": {
