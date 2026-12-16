@@ -2,21 +2,27 @@
 # beside the task's records worktree, the hub's own Bolt worktree and the hub's run directories.
 # The operator copies it into _tenter/ in the hub's Bolt checkout and approves it with `lym tenter approve`;
 # no lym program writes _tenter/.
+# The approval is an ordinary one, never --standing: a nested start mounts no read-only path,
+# so tenter refuses it while the bolt grant covers a directory approved as standing.
 # It parses to the same policy as tenter's cli/testdata/lym-agent/grants.yaml at the tenter version go.mod requires,
 # which tenter's escape tests run against, and a test fails when the two differ:
 # a change here goes with the same change in tenter's copy.
 # lym fills every placeholder at a start, creates each directory under its temp root that a placeholder names,
 # creates the Go caches ~/.cache/lym-agent/go-build and ~/.cache/lym-agent/go-mod, and sets TMPDIR to ${tmpdir}.
 #
-# The code store is read-only to a linked worktree's session, which runs git through lym's git shim on the host;
-# the records store under Bolt's common dir stays writable.
+# The session holds no real login: the anthropic route sets Authorization from ${login_file}, which no grant reaches,
+# reading it at each request, so a renewal there outside the start ends nothing and counts at the next request.
+# The session runs on a config dir of its own, ${account_dir}, apart from the account's real login,
+# and lym writes the stand-in ${account_dir}/.credentials.json before each start:
+# it holds no real token, and an expiry far enough ahead that Claude Code never tries a refresh of its own.
+# lym also creates ${account_dir}/rm-guard before each start, since tenter gives a grant on a missing path no rule.
+#
+# The code store is read-only to a linked worktree's session, which runs git through lym's git shim on the host.
+# The records store under Bolt's common dir is read-only too: lym's commits and pulls of it run on the host.
 #
 # What a session can still reach, beyond what each grant's comment says:
-# - every ref and object of Bolt's common dir, so it can move, delete or forge the branch of any worktree of Bolt's
-#   repository, Bolt's own included, and make an existing object id read as content it chose,
-#   which git outside every start then reads;
 # - its whole account dir, whose links settings.json, plugins and CLAUDE.md it can repoint at files it wrote,
-#   which a Claude Code started later on that account loads, outside a start too;
+#   which a Claude Code started later on that dir loads; lym starts only confined sessions on it;
 # - every file under ${hub_dir}, the prime and other task worktrees included;
 #   the read_only and forbid entries keep their force under that read;
 # - a .claude it creates in a worktree that has none at the start, which Claude Code started there later loads;
@@ -45,6 +51,8 @@ placeholders:
   hub_dir: {kind: dir}
   # The Claude Code account dir the session runs on, CLAUDE_CONFIG_DIR.
   account_dir: {kind: dir}
+  # The account's real login file, outside ${account_dir} and every other grant.
+  login_file: {kind: file}
   # The dir lym runs from, and the dir lym finds tenter in on PATH.
   lym_bin_dir: {kind: dir}
   tenter_bin_dir: {kind: dir}
@@ -104,6 +112,11 @@ grants:
     kind: path
     path: "${account_dir}"
     access: [read, write]
+  # Claude Code's rm guard wrapper, which the session runs for each rm.
+  claude-rm-guard:
+    kind: path
+    path: "${account_dir}/rm-guard"
+    access: [read, exec]
   # Every hub's run dirs, the session's own included.
   lym-temp:
     kind: path
@@ -144,24 +157,12 @@ grants:
     kind: path
     path: "${git_dir}"
     access: [read, write]
-  # The records store stays writable: its linked worktrees commit with writes to their own admin dir
-  # and to Bolt's common dir's objects, refs and logs, and no grant that changes files covers that common dir's root.
+  # The records store is read-only in the same way: its grants write the records worktree's own admin dir alone,
+  # so Bolt's common dir's objects, refs and logs and every other worktree's admin dir stay read-only.
   bolt-git-common-dir:
     kind: path
     path: "${bolt_git_common_dir}"
     access: [read]
-  bolt-git-objects:
-    kind: path
-    path: "${bolt_git_common_dir}/objects"
-    access: [read, write]
-  bolt-git-refs:
-    kind: path
-    path: "${bolt_git_common_dir}/refs"
-    access: [read, write]
-  bolt-git-logs:
-    kind: path
-    path: "${bolt_git_common_dir}/logs"
-    access: [read, write]
   records-git-dir:
     kind: path
     path: "${records_git_dir}"
@@ -266,6 +267,12 @@ grants:
     kind: path
     path: ~/.local/state/lym/farm-machines
     access: [read]
+  # The peer record and its lock, which a tented gate call reads to choose its farm peer.
+  # The record holds no key; the keys stay in lym-credentials, which stays unread.
+  lym-state-peers:
+    kind: path
+    path: ~/.local/state/lym/peers
+    access: [read]
   lym-state-host-wait:
     kind: path
     path: ~/.local/state/lym/host-wait
@@ -324,14 +331,9 @@ read_only:
   bolt-git-file:
     path: "${bolt}/.git"
     missing: refuse
-  # Bolt's _tenter, the hub's config directory: approved as a standing approval,
-  # a start accepts a change of its files unasked, so no session may write it.
+  # Bolt's _tenter, the hub's config directory: it holds the policy the next start reads, so no session may write it.
   bolt-tenter:
     path: "${bolt}/_tenter"
-    missing: refuse
-  # The login, so the session neither plants a token for the route to forward nor replaces the account's.
-  account-login:
-    path: "${account_dir}/.credentials.json"
     missing: refuse
   # The worktree's .claude; a worktree without one at the start gets no mount, so the session can create it.
   worktree-claude:
@@ -446,12 +448,10 @@ network:
       budgets: {host_bytes: 50000000, session_bytes: 16384, new_hosts: 50, daily_bytes: 1000000000}
       daily: {key: lym-agent, state: ~/.local/state/tenter/daily.json}
     trusted:
-      # The route forwards the session's own Authorization, only when it holds the account's access token.
+      # The route sets Authorization to the login's access token over the stand-in's the session sends.
       anthropic:
         upstream: api.anthropic.com
-        headers: [Authorization, anthropic-version, anthropic-beta]
+        credential: {header: Authorization, file: "${login_file}", field: claudeAiOauth.accessToken, scheme: Bearer}
+        headers: [anthropic-version, anthropic-beta]
         allow: ["POST /v1/messages", "POST /v1/messages/count_tokens"]
         deny_body: ["mcp_servers", "tools[].type=web_fetch*", "tools[].type=web_search*"]
-        authorization_tokens:
-          - file: "${account_dir}/.credentials.json"
-            field: claudeAiOauth.accessToken
