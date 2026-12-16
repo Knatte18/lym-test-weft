@@ -1,6 +1,6 @@
 # P0 Root: entries under no project
 
-Rendered 2026-12-16 19:22 UTC; every age below is as of then.
+Rendered 2026-12-16 19:26 UTC; every age below is as of then.
 Under: [Board](README.md).
 
 Owner `neve`
@@ -15,7 +15,7 @@ An entry waits only on the open entries it names under After, so the entries in 
 | # | Task | Slug | Recipe | At | Owner | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | **Document what a session in services/api can and cannot reach**<br>• Probe closed-means-closed and creel posts, report in the change description | [`glyph-closed-probe`](design-glyph-closed-probe.md) | darn | halted · Darn-Write | neve | `A [1]` | 1d<br>1d |  |
-| T3 | **Add a Farewell helper to services/api with a test**<br>• Small darn task for the daily-use step: Farewell helper plus one test | [`lyt3-daily-farewell`](design-lyt3-daily-farewell.md) | darn | Darn-Write | neve |  | 0m<br>0m |  |
+| T3 | **Add a Farewell helper to services/api with a test**<br>• Small darn task for the daily-use step: Farewell helper plus one test | [`lyt3-daily-farewell`](design-lyt3-daily-farewell.md) | darn | Drift-Verify | neve | `A [1]` | 4m<br>4m |  |
 
 ## Draft (2)
 
