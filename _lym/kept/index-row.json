@@ -1,0 +1,16 @@
+{
+  "slug": "lyt3-cost-tent-off",
+  "handle": "T3",
+  "title": "Add an IsEmptyName helper to services/api (tenting off)",
+  "recipe": "darn",
+  "parent_branch": "main",
+  "landing_commit": "afb6944985aed2f709b312b9ef1d050dd08d919d",
+  "landing_time": "2026-12-16T19:45:34Z",
+  "kept_records": [
+    "_lym/discussion/decision-record.md",
+    "_lym/reviews",
+    "_lym/landing",
+    "_lym/kept/landing.json",
+    "_lym/kept/index-row.json"
+  ]
+}
