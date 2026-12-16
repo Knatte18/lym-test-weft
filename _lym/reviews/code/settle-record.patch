@@ -1,0 +1,33 @@
+diff --git a/services/api/greeting.go b/services/api/greeting.go
+index 8ede905..f104eb3 100644
+--- a/services/api/greeting.go
++++ b/services/api/greeting.go
+@@ -20,6 +20,11 @@ func ComposeFarewell(name string) string {
+ 	return "Goodbye, " + defaultName(name) + "!"
+ }
+ 
++// Farewell returns a farewell for name, using "world" when name is empty or whitespace.
++func Farewell(name string) string {
++	return ComposeFarewell(name)
++}
++
+ // ComposeWelcome returns a welcome for name, using "world" when name is empty or whitespace.
+ func ComposeWelcome(name string) string {
+ 	return "Welcome, " + defaultName(name) + "!"
+diff --git a/services/api/greeting_test.go b/services/api/greeting_test.go
+index 0425198..1d64055 100644
+--- a/services/api/greeting_test.go
++++ b/services/api/greeting_test.go
+@@ -66,6 +66,12 @@ func TestComposeFarewell(t *testing.T) {
+ 	}
+ }
+ 
++func TestFarewellAddressesName(t *testing.T) {
++	if got := Farewell("Ada"); got != "Goodbye, Ada!" {
++		t.Errorf("Farewell(%q) = %q, want %q", "Ada", got, "Goodbye, Ada!")
++	}
++}
++
+ func TestComposeWelcome(t *testing.T) {
+ 	tests := []struct {
+ 		description string
