@@ -72,7 +72,7 @@
       "isolated": false,
       "brief": "Timed task, tenting off",
       "body": "In services/api add an IsEmptyName(name string) bool helper in greeting.go returning true when name is empty or only spaces, with one test in greeting_test.go. Run the tests with the lym gate before you finish.",
-      "status": "starting · Seed-IDE",
+      "status": "starting · Open-IDE",
       "created": "2026-12-16T19:40:36Z",
       "revised": "2026-12-16T19:40:36Z",
       "released": "2026-12-16T19:40:36Z"
