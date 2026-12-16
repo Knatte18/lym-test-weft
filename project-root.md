@@ -1,6 +1,6 @@
 # P0 Root: entries under no project
 
-Rendered 2026-12-16 10:22 UTC; every age below is as of then.
+Rendered 2026-12-16 10:23 UTC; every age below is as of then.
 Under: [Board](README.md).
 
 Owner `neve`
@@ -22,6 +22,6 @@ An entry waits only on the open entries it names under After, so the entries in 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T1 | `draft` **Add and rename a greeting helper in services/api**<br>• Add a small greeting helper, call it from main, then rename it to a clearer name. | [`glyph-demo-greet`](design-glyph-demo-greet.md) | darn · speed |  |  | `B [2]` |  |  |
 | T4 | `draft` **Add a ComposeGreeting helper with default-name handling in services/api**<br>• Extend the FormatGreeting helper in services/api with default-name handling and a unit test. | [`dummy-r2-greet`](design-dummy-r2-greet.md) | darn · speed |  |  |  | <br>2d |  |
-| T5 | `draft` **Add a ComposeWelcome helper** | [`daily-greet`](design-daily-greet.md) | darn · speed |  |  |  | 42m<br>42m |  |
+| T5 | `draft` **Add a ComposeWelcome helper** | [`daily-greet`](design-daily-greet.md) | darn · speed |  |  |  | 42m<br>0m |  |
 | T6 | `draft` **Add a ComposeThanks helper** | [`cost-thanks`](design-cost-thanks.md) | darn · speed |  |  |  | 42m<br>42m |  |
 | T7 | `draft` **Add a ComposeApology helper** | [`cost-sorry`](design-cost-sorry.md) | darn · speed |  |  |  | 42m<br>42m |  |
