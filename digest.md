@@ -1,6 +1,6 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-16T11:35:10Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-16T11:36:50Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## daily-greet
@@ -135,6 +135,7 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 
 ## Events with no entry
 
+- 12-16 11:36 board-write by operator: removed T3 closed-reach; removed T5 daily-greet
 - 12-16 11:35 settle by lyt:AUTONOMY: mailed lyt:orch the notice item with its info instruction, because the info verdict of the item's row
 - 12-16 11:33 settle by lyt:AUTONOMY: mailed lyt:orch the notice item with its info instruction, because the info verdict of the item's row
 - 12-16 10:29 settle by lyt:AUTONOMY: dropped lyt:daily-greet:darn's reply #375, because its forward has no entry in the relay record
