@@ -72,7 +72,7 @@
       "isolated": false,
       "brief": "Timed task, tenting on",
       "body": "In services/api add an IsBlank(name string) bool helper in greeting.go returning true when name is empty or only spaces, with one test in greeting_test.go. Run the tests with the lym gate before you finish.",
-      "status": "running · Code-Bouncer",
+      "status": "running · Drift-Recheck",
       "created": "2026-12-16T19:33:55Z",
       "revised": "2026-12-16T19:33:55Z",
       "released": "2026-12-16T19:33:55Z"
