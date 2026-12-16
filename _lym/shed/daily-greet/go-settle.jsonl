@@ -1,0 +1,1 @@
+{"stop_key":{"current_producer":"Darn-Write","history_length":5,"state":"failed"},"settler":"go-rule","action":"restep","outcome":"an interrupted step under the reinvoke policy: re-step","at":"2026-12-16T12:34:00.407150335+01:00","stop_id":"20261216T113400.406978734Z-1"}
