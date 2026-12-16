@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-16T10:17:45Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-16T10:18:43Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## closed-reach
 
+- 12-16 10:18 settle by lyt:AUTONOMY: mailed lyt:orch the question item with its orch instruction, because the orch verdict of the item's row
 - 12-16 10:11 settle by ly:orch: resume
 - 12-16 10:11 settle by ly:orch: hold lift
 - 12-16 10:11 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row

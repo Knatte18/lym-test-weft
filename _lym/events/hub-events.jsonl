@@ -305,3 +305,4 @@
 {"time":"2026-12-16T10:11:37.951107291Z","id":"0f281bbbb4f63542","machine":"neve","actor":"ly:orch","slug":"closed-reach","kind":"settle","what":"hold lift","why":""}
 {"time":"2026-12-16T10:11:52.698966299Z","id":"0edc1f1646b8e314","machine":"neve","actor":"ly:orch","slug":"closed-reach","kind":"settle","what":"resume","why":""}
 {"time":"2026-12-16T10:17:45.421803437Z","id":"0814c72054ba92b8","machine":"neve","actor":"go-rule","slug":"closed-reach","kind":"settle","what":"driver restep at failed of Darn-Write: an interrupted step under the reinvoke policy: re-step","why":""}
+{"time":"2026-12-16T10:18:43.749014439Z","id":"4737d3f4d38242a6","machine":"neve","actor":"lyt:AUTONOMY","slug":"closed-reach","kind":"settle","what":"mailed lyt:orch the question item with its orch instruction","why":"the orch verdict of the item's row","class":"lym-settle"}
