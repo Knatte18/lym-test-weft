@@ -1,6 +1,6 @@
 # Board
 
-Rendered 2026-12-16 09:40 UTC; every age below is as of then.
+Rendered 2026-12-16 09:41 UTC; every age below is as of then.
 Prime owner: `neve`.
 
 ## Settings
@@ -38,7 +38,7 @@ Owner `neve`
 | # | Task | Slug | Recipe | After | Queue | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T1 | `draft` **Add and rename a greeting helper in services/api**<br>• Add a small greeting helper, call it from main, then rename it to a clearer name. | [`glyph-demo-greet`](design-glyph-demo-greet.md) | darn · speed |  |  | `B [2]` |  |  |
-| T3 | `draft` **Probe what a session in services/api can reach** | [`closed-reach`](design-closed-reach.md) | darn |  |  |  | 0m<br>0m |  |
+| T3 | `draft` **Probe what a session in services/api can reach** | [`closed-reach`](design-closed-reach.md) | darn · speed |  |  |  | 0m<br>0m |  |
 | T4 | `draft` **Add a ComposeGreeting helper with default-name handling in services/api**<br>• Extend the FormatGreeting helper in services/api with default-name handling and a unit test. | [`dummy-r2-greet`](design-dummy-r2-greet.md) | darn · speed |  |  |  | <br>2d |  |
 | T5 | `draft` **Add a ComposeWelcome helper** | [`daily-greet`](design-daily-greet.md) | darn |  |  |  | 0m<br>0m |  |
 | T6 | `draft` **Add a ComposeThanks helper** | [`cost-thanks`](design-cost-thanks.md) | darn |  |  |  | 0m<br>0m |  |
