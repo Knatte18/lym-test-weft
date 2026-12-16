@@ -94,9 +94,9 @@
       "isolated": false,
       "brief": "",
       "body": "Add `ComposeWelcome(name string) string` to `services/api/greeting.go`, returning `Welcome, \u003cname\u003e!` and using\n\"world\" for an empty or whitespace-only name, with a table test beside the existing ones,\nand print `ComposeWelcome(\"\")` from `main()`.\n\nThis task also serves a pause and restart trial: before your first commit, run `sleep 240` once, in the foreground.\nIf you are interrupted and told to carry on, carry on and do not repeat the wait.\n",
-      "status": "draft",
       "created": "2026-12-16T09:40:46Z",
       "revised": "2026-12-16T10:23:33Z",
+      "released": "2026-12-16T10:23:33Z",
       "profile": "speed"
     },
     {
