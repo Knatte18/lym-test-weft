@@ -3,6 +3,11 @@
 The important events of the 24 hours up to 2026-12-16T09:51:26Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
+## daily-greet
+
+- 12-16 09:51 settle by lyt:AUTONOMY: offered the draft offer of daily-greet in one batched draft-offer item, because its entries stood unchanged for the quiet window
+- 12-16 09:41 board-write by lyt:orch: changed T5 daily-greet: profile none → speed, because My own sizing: one small file or helper in services/api, a trivial change; ly's trial run also asked for it in #343
+
 ## closed-reach
 
 - 12-16 09:49 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
@@ -27,10 +32,6 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 ## T6 cost-thanks
 
 - 12-16 09:41 board-write by lyt:orch: changed T6 cost-thanks: profile none → speed, because My own sizing: one small file or helper in services/api, a trivial change; ly's trial run also asked for it in #343
-
-## T5 daily-greet
-
-- 12-16 09:41 board-write by lyt:orch: changed T5 daily-greet: profile none → speed, because My own sizing: one small file or helper in services/api, a trivial change; ly's trial run also asked for it in #343
 
 ## glyph-closed-probe
 
