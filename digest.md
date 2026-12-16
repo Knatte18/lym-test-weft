@@ -56,6 +56,7 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 
 ## Events with no entry
 
+- 12-16 19:23 settle by lyt:AUTONOMY: dropped lyt:lyt3-daily-farewell:darn's reply #385, because its forward has no entry in the relay record
 - 12-16 12:33 settle by lyt:AUTONOMY: mailed lyt:orch the report item with its info instruction, because the info verdict of the item's row
 - 12-16 11:36 board-write by operator: removed T3 closed-reach; removed T5 daily-greet
 - 12-16 11:35 settle by lyt:AUTONOMY: mailed lyt:orch the notice item with its info instruction, because the info verdict of the item's row
