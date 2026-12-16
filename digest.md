@@ -1,7 +1,25 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-16T09:51:26Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-16T10:11:29Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
+
+## closed-reach
+
+- 12-16 10:11 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
+- 12-16 09:49 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
+- 12-16 09:49 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its info instruction, because the info verdict of the item's row
+- 12-16 09:49 settle by lyt:AUTONOMY: held closed-reach: the halt Darn-Write/20261216T094812.849813142Z-3 waits for the operator (settle: operator); way forward: the operator settles the halt, then lifts the hold with `lym tender resume closed-reach`, because the held-round-hold row gives lym the hold of a run the settlement table holds at its level
+- 12-16 09:47 settle by arbiter: driver restep at failed of Darn-Write: arbiter resume
+- 12-16 09:47 settle by arbiter: driver spawn at failed of Darn-Write: arbiter spawned, to attempt-1
+- 12-16 09:46 settle by tackler: driver spawn at failed of Darn-Write: tackler spawned, to attempt-2
+- 12-16 09:44 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
+- 12-16 09:44 settle by lyt:orch: resume, because The start check most likely hit its 30 s limit: it was killed while the machine ran at a load of 36; nothing in the run is at fault
+- 12-16 09:44 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
+- 12-16 09:43 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
+- 12-16 09:43 settle by tackler: driver spawn at failed of Darn-Write: tackler spawned, to attempt-1
+- 12-16 09:43 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
+- 12-16 09:41 run-start by lyt:DOBBY: started the run's first pass
+- 12-16 09:41 board-write by lyt:orch: changed T3 closed-reach: profile none → speed, because My own sizing: one small file or helper in services/api, a trivial change; ly's trial run also asked for it in #343
 
 ## cost-sorry
 
@@ -17,23 +35,6 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 
 - 12-16 09:51 settle by lyt:AUTONOMY: offered the draft offer of daily-greet in one batched draft-offer item, because its entries stood unchanged for the quiet window
 - 12-16 09:41 board-write by lyt:orch: changed T5 daily-greet: profile none → speed, because My own sizing: one small file or helper in services/api, a trivial change; ly's trial run also asked for it in #343
-
-## closed-reach
-
-- 12-16 09:49 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
-- 12-16 09:49 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its info instruction, because the info verdict of the item's row
-- 12-16 09:49 settle by lyt:AUTONOMY: held closed-reach: the halt Darn-Write/20261216T094812.849813142Z-3 waits for the operator (settle: operator); way forward: the operator settles the halt, then lifts the hold with `lym tender resume closed-reach`, because the held-round-hold row gives lym the hold of a run the settlement table holds at its level
-- 12-16 09:47 settle by arbiter: driver restep at failed of Darn-Write: arbiter resume
-- 12-16 09:47 settle by arbiter: driver spawn at failed of Darn-Write: arbiter spawned, to attempt-1
-- 12-16 09:46 settle by tackler: driver spawn at failed of Darn-Write: tackler spawned, to attempt-2
-- 12-16 09:44 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
-- 12-16 09:44 settle by lyt:orch: resume, because The start check most likely hit its 30 s limit: it was killed while the machine ran at a load of 36; nothing in the run is at fault
-- 12-16 09:44 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
-- 12-16 09:43 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its orch instruction, because the orch verdict of the item's row
-- 12-16 09:43 settle by tackler: driver spawn at failed of Darn-Write: tackler spawned, to attempt-1
-- 12-16 09:43 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
-- 12-16 09:41 run-start by lyt:DOBBY: started the run's first pass
-- 12-16 09:41 board-write by lyt:orch: changed T3 closed-reach: profile none → speed, because My own sizing: one small file or helper in services/api, a trivial change; ly's trial run also asked for it in #343
 
 ## glyph-closed-probe
 
