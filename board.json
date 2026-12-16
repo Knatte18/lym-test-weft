@@ -95,6 +95,25 @@
       "status": "draft",
       "created": "2026-12-16T09:40:46Z",
       "revised": "2026-12-16T09:40:46Z"
+    },
+    {
+      "id": 7,
+      "handle": "T6",
+      "slug": "cost-thanks",
+      "title": "Add a ComposeThanks helper",
+      "kind": "task",
+      "labels": [
+        "enhancement"
+      ],
+      "issues": [],
+      "recipe": "darn",
+      "depends_on": [],
+      "isolated": false,
+      "brief": "",
+      "body": "Add `ComposeThanks(name string) string` to `services/api/greeting.go`, returning `Thank you, \u003cname\u003e!` and using\n\"world\" for an empty or whitespace-only name, with a table test beside the existing ones.\n",
+      "status": "draft",
+      "created": "2026-12-16T09:40:47Z",
+      "revised": "2026-12-16T09:40:47Z"
     }
   ],
   "prime_owner": "neve",
