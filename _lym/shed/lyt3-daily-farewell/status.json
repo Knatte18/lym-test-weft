@@ -5,7 +5,7 @@
   "pause_requested": false,
   "activity": {
     "now": "Run-Shed",
-    "last": "Open-IDE → skipped",
+    "last": "Run-Shed → bounced to Run-Shed",
     "wait": ""
   },
   "history": [
@@ -47,6 +47,28 @@
       "output": "",
       "at": "2026-12-16T19:22:22Z",
       "reason": "batten.open_ide = false",
+      "machine": "neve"
+    },
+    {
+      "producer": "Run-Shed",
+      "outcome": "stuck",
+      "output": "child running → failed at Finalize",
+      "at": "2026-12-16T19:32:41Z",
+      "started_at": "2026-12-16T19:32:35Z",
+      "budget_exempt": true,
+      "routed_to": "Run-Shed",
+      "reason": "child running → failed at Finalize",
+      "machine": "neve"
+    },
+    {
+      "producer": "Run-Shed",
+      "outcome": "stuck",
+      "output": "child failed → running at Finalize",
+      "at": "2026-12-16T19:32:44Z",
+      "started_at": "2026-12-16T19:32:44Z",
+      "budget_exempt": true,
+      "routed_to": "Run-Shed",
+      "reason": "child failed → running at Finalize",
       "machine": "neve"
     }
   ]
