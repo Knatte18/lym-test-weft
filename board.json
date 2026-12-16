@@ -72,7 +72,7 @@
       "isolated": false,
       "brief": "Small darn task for the daily-use step: Farewell helper plus one test",
       "body": "In services/api add a Farewell(name string) string helper in greeting.go returning a farewell with the name, with one test in greeting_test.go. Run the tests with the lym gate before you finish.",
-      "status": "running · PR-Review",
+      "status": "landing · Finalize",
       "created": "2026-12-16T19:21:46Z",
       "revised": "2026-12-16T19:21:46Z",
       "released": "2026-12-16T19:21:46Z"
