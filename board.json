@@ -115,7 +115,8 @@
       "body": "Add `ComposeThanks(name string) string` to `services/api/greeting.go`, returning `Thank you, \u003cname\u003e!` and using\n\"world\" for an empty or whitespace-only name, with a table test beside the existing ones.\n",
       "status": "draft",
       "created": "2026-12-16T09:40:47Z",
-      "revised": "2026-12-16T09:40:47Z"
+      "revised": "2026-12-16T09:40:47Z",
+      "profile": "speed"
     },
     {
       "id": 8,

@@ -41,5 +41,5 @@ Owner `neve`
 | T3 | `draft` **Probe what a session in services/api can reach** | [`closed-reach`](design-closed-reach.md) | darn · speed |  |  |  | 0m<br>0m |  |
 | T4 | `draft` **Add a ComposeGreeting helper with default-name handling in services/api**<br>• Extend the FormatGreeting helper in services/api with default-name handling and a unit test. | [`dummy-r2-greet`](design-dummy-r2-greet.md) | darn · speed |  |  |  | <br>2d |  |
 | T5 | `draft` **Add a ComposeWelcome helper** | [`daily-greet`](design-daily-greet.md) | darn · speed |  |  |  | 0m<br>0m |  |
-| T6 | `draft` **Add a ComposeThanks helper** | [`cost-thanks`](design-cost-thanks.md) | darn |  |  |  | 0m<br>0m |  |
+| T6 | `draft` **Add a ComposeThanks helper** | [`cost-thanks`](design-cost-thanks.md) | darn · speed |  |  |  | 0m<br>0m |  |
 | T7 | `draft` **Add a ComposeApology helper** | [`cost-sorry`](design-cost-sorry.md) | darn |  |  |  | 0m<br>0m |  |
