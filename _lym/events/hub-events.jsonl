@@ -325,3 +325,4 @@
 {"time":"2026-12-16T11:36:50.92014301Z","id":"a82b4e158217c2e7","machine":"neve","actor":"operator","kind":"board-write","what":"removed T3 closed-reach; removed T5 daily-greet","why":""}
 {"time":"2026-12-16T11:38:14.489167653Z","id":"3af869586aab33c8","machine":"neve","actor":"ly:area-trial-lyt-steps-4-7:darn","kind":"config-change","what":"shuttle.tenting false → true in the default layer","why":""}
 {"time":"2026-12-16T11:38:24.707356538Z","id":"449e9b44a09b740f","machine":"neve","actor":"ly:area-trial-lyt-steps-4-7:darn","kind":"config-change","what":"landing.deploy go -C services/api build -o /dev/null ./... →  in the default layer","why":""}
+{"time":"2026-12-16T11:38:25.03137396Z","id":"8718f890dba30bec","machine":"neve","actor":"ly:area-trial-lyt-steps-4-7:darn","handle":"T6","slug":"cost-thanks","kind":"board-write","what":"removed T6 cost-thanks","why":""}
