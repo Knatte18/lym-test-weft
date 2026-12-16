@@ -15,7 +15,7 @@ An entry waits only on the open entries it names under After, so the entries in 
 | # | Task | Slug | Recipe | At | Owner | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | **Document what a session in services/api can and cannot reach**<br>• Probe closed-means-closed and creel posts, report in the change description | [`glyph-closed-probe`](design-glyph-closed-probe.md) | darn | halted · Darn-Write | neve | `A [1]` | 1d<br>1d |  |
-| T3 | **Add an IsEmptyName helper to services/api (tenting off)**<br>• Timed task, tenting off | [`lyt3-cost-tent-off`](design-lyt3-cost-tent-off.md) | darn | Record-Write | neve |  | 1m<br>1m |  |
+| T3 | **Add an IsEmptyName helper to services/api (tenting off)**<br>• Timed task, tenting off | [`lyt3-cost-tent-off`](design-lyt3-cost-tent-off.md) | darn | Drift-Baseline | neve |  | 1m<br>1m |  |
 
 ## Draft (2)
 
