@@ -312,3 +312,4 @@
 {"time":"2026-12-16T10:23:33.544251107Z","id":"125caf05087bdb26","machine":"neve","actor":"ly:area-trial-lyt-steps-4-7:darn","handle":"T5","slug":"daily-greet","kind":"board-write","what":"changed T5 daily-greet: body","why":""}
 {"time":"2026-12-16T10:23:34.53399923Z","id":"542f169f3901d049","machine":"neve","actor":"ly:area-trial-lyt-steps-4-7:darn","handle":"T5","slug":"daily-greet","kind":"board-write","what":"changed T5 daily-greet: released, status draft → none","why":"second tenter trial, step 5"}
 {"time":"2026-12-16T10:23:35.70178159Z","id":"06f91e2f8fdc946a","machine":"neve","actor":"lyt:DOBBY","slug":"daily-greet","kind":"run-start","what":"started the run's first pass","why":""}
+{"time":"2026-12-16T10:25:23.103604415Z","id":"53fdceee1ac3f489","machine":"neve","actor":"lyt:AUTONOMY","slug":"daily-greet","kind":"settle","what":"mailed lyt:orch the question item with its orch instruction","why":"the orch verdict of the item's row","class":"lym-settle"}

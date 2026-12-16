@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-16T10:23:35Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-16T10:25:23Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## daily-greet
 
+- 12-16 10:25 settle by lyt:AUTONOMY: mailed lyt:orch the question item with its orch instruction, because the orch verdict of the item's row
 - 12-16 10:23 run-start by lyt:DOBBY: started the run's first pass
 - 12-16 09:51 settle by lyt:AUTONOMY: offered the draft offer of daily-greet in one batched draft-offer item, because its entries stood unchanged for the quiet window
 - 12-16 09:41 board-write by lyt:orch: changed T5 daily-greet: profile none → speed, because My own sizing: one small file or helper in services/api, a trivial change; ly's trial run also asked for it in #343
