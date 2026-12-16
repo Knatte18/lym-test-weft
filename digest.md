@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-16T09:43:20Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-16T09:43:54Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## closed-reach
 
+- 12-16 09:43 settle by tackler: driver spawn at failed of Darn-Write: tackler spawned, to attempt-1
 - 12-16 09:43 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
 - 12-16 09:41 run-start by lyt:DOBBY: started the run's first pass
 - 12-16 09:41 board-write by lyt:orch: changed T3 closed-reach: profile none → speed, because My own sizing: one small file or helper in services/api, a trivial change; ly's trial run also asked for it in #343
