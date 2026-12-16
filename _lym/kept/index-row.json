@@ -1,0 +1,16 @@
+{
+  "slug": "closed-reach",
+  "handle": "T3",
+  "title": "Probe what a session in services/api can reach",
+  "recipe": "darn",
+  "parent_branch": "main",
+  "landing_commit": "34f02052cd241715f0446192d9d94100a3413605",
+  "landing_time": "2026-12-16T10:22:07Z",
+  "kept_records": [
+    "_lym/discussion/decision-record.md",
+    "_lym/reviews",
+    "_lym/landing",
+    "_lym/kept/landing.json",
+    "_lym/kept/index-row.json"
+  ]
+}
