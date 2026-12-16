@@ -304,3 +304,4 @@
 {"time":"2026-12-16T10:11:29.939084321Z","id":"9152acea9d321658","machine":"neve","actor":"lyt:AUTONOMY","slug":"closed-reach","kind":"settle","what":"mailed lyt:orch the run-watch item with its info instruction","why":"the info verdict of the item's row","class":"lym-settle"}
 {"time":"2026-12-16T10:11:37.951107291Z","id":"0f281bbbb4f63542","machine":"neve","actor":"ly:orch","slug":"closed-reach","kind":"settle","what":"hold lift","why":""}
 {"time":"2026-12-16T10:11:52.698966299Z","id":"0edc1f1646b8e314","machine":"neve","actor":"ly:orch","slug":"closed-reach","kind":"settle","what":"resume","why":""}
+{"time":"2026-12-16T10:17:45.421803437Z","id":"0814c72054ba92b8","machine":"neve","actor":"go-rule","slug":"closed-reach","kind":"settle","what":"driver restep at failed of Darn-Write: an interrupted step under the reinvoke policy: re-step","why":""}
