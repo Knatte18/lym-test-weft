@@ -324,3 +324,4 @@
 {"time":"2026-12-16T11:35:10.530054049Z","id":"ab3b4a1698169d2e","machine":"neve","actor":"lyt:AUTONOMY","kind":"settle","what":"mailed lyt:orch the notice item with its info instruction","why":"the info verdict of the item's row","class":"lym-settle"}
 {"time":"2026-12-16T11:36:50.92014301Z","id":"a82b4e158217c2e7","machine":"neve","actor":"operator","kind":"board-write","what":"removed T3 closed-reach; removed T5 daily-greet","why":""}
 {"time":"2026-12-16T11:38:14.489167653Z","id":"3af869586aab33c8","machine":"neve","actor":"ly:area-trial-lyt-steps-4-7:darn","kind":"config-change","what":"shuttle.tenting false → true in the default layer","why":""}
+{"time":"2026-12-16T11:38:24.707356538Z","id":"449e9b44a09b740f","machine":"neve","actor":"ly:area-trial-lyt-steps-4-7:darn","kind":"config-change","what":"landing.deploy go -C services/api build -o /dev/null ./... →  in the default layer","why":""}
