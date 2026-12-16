@@ -1,0 +1,11 @@
+{
+  "verdict": "hand-back",
+  "reason": "starting the tackler failed: shuttle: check the tenter start: tenting: start /home/knatte/go/bin/lym for a check from /home/knatte/Code/lym-test-LYMHUB/closed-reach: signal: killed; way forward: make the lym binary /home/knatte/go/bin/lym runnable",
+  "question": "The tackler could not settle this stop (died); decide it yourself and report the choice in the stop report.",
+  "goto": "",
+  "cause": "died",
+  "attempt": 1,
+  "attempt_dir": "/home/knatte/Code/lym-test-LYMHUB/closed-reach/_lym/shed/closed-reach/tackler/attempt-1",
+  "verdict_path": "/home/knatte/Code/lym-test-LYMHUB/closed-reach/_lym/shed/closed-reach/tackler/attempt-1/verdict.yaml",
+  "case_brief_path": ""
+}
