@@ -1,0 +1,21 @@
+{
+  "number": 1,
+  "stop_key": {
+    "current_producer": "Darn-Write",
+    "history_length": 5,
+    "state": "failed"
+  },
+  "pause_before": "",
+  "pause_after": "",
+  "spawned_at": "2026-12-16T10:46:27.101031438+01:00",
+  "deadline": "2026-12-16T11:16:27.101031438+01:00",
+  "strand_guid": "d18058d4cf16dc6c401c0ec25bdc0e01",
+  "envelope_path": "/home/knatte/Code/lym-test-LYMHUB/closed-reach/_lym/shed/closed-reach/drive-reports/drive-envelope-20261216-104458-5695.json",
+  "report_path": "/home/knatte/Code/lym-test-LYMHUB/closed-reach/_lym/shed/closed-reach/drive-reports/drive-report-20261216-104627-d280.md",
+  "case_brief_path": "/home/knatte/Code/lym-test-LYMHUB/closed-reach/_lym/shed/closed-reach/tackler/attempt-2/case-brief.md",
+  "snapshot": {
+    "head": "3911111841c3ed10535b4284c57378624c5d4aa5",
+    "branch": "closed-reach",
+    "dirty": {}
+  }
+}

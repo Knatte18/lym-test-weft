@@ -1,0 +1,9 @@
+verdict: escalate
+reason: >-
+  The stop reads "signal: killed; make the lym binary runnable", but the binary is present and executable
+  (/home/knatte/go/bin/lym, 100935680 bytes, mode 775, owner knatte, mtime 10:33 today). Two attempts
+  (traces bafc50f2156ee983 and 23afaf47c305d182) were each killed about 30 seconds after the tenter start
+  check spawned, so the kill looks systematic: a timeout or memory-cap kill inside tenting, not a missing
+  binary. A plain re-launch would hit the same kill, and no goto fixes it. Naming the cause needs the
+  tenting timeout and memory-cap code and the system log for the kill, which this tackler may not read or
+  change. The case brief sets out the facts, what was ruled out, and the open hypothesis.

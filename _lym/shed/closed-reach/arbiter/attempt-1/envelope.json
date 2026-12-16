@@ -1,0 +1,12 @@
+{
+  "verdict": "resume",
+  "reason": "Error stop at Darn-Write: the tenter start check was killed. The binary is not the cause:\n/home/knatte/go/bin/lym is present and runs (mode 775), and the same check has passed since then.\nThe trace logs show the same check (34 arguments, the same path list) for every start.\nThe three failed checks were all killed about 30 s after they started: 10:42:49.1 to 10:43:19.1\n(Darn-Write, trace 23afaf47c305d182), 10:43:24.9 to 10:43:54.9 (tackler attempt 1, trace f8cfe3708f593539),\nand 10:44:26.6 to 10:44:58.3 (Darn-Write, trace bafc50f2156ee983).\nThe next two checks passed: 10:44:59.9 to 10:45:27.1 (27 s, tackler attempt 2) and 10:46:27.9 to 10:46:44.9\n(17 s, this arbiter's own start), both in trace 8cefacacc292e128.\nSo the kill looks like a time limit of about 30 s on the check's filesystem probe, and the probe's run time\nvaries with load. It is not a defect in the task, the plan or the worktree, and no task-code fix applies.\nThe two most recent checks passed well inside the limit, so a plain re-launch at the stopped row is safe and\nis likely to pass. The worktree is clean and nothing was changed.\nIf Darn-Write's check is killed again at about 30 s, the parent should treat it as a lym tenting defect\n(the tenter start check's time limit is too close to the probe's run time on this hub) and not as a task problem.",
+  "question": "",
+  "goto": "",
+  "verbs": [],
+  "cause": "",
+  "attempt": 1,
+  "attempt_dir": "/home/knatte/Code/lym-test-LYMHUB/closed-reach/_lym/shed/closed-reach/arbiter/attempt-1",
+  "verdict_path": "/home/knatte/Code/lym-test-LYMHUB/closed-reach/_lym/shed/closed-reach/arbiter/attempt-1/verdict.yaml",
+  "relaunch": "lym shed step closed-reach --until-stop --arbiter-attempt 1"
+}
