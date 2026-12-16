@@ -352,3 +352,4 @@
 {"time":"2026-12-16T19:40:37.151038287Z","id":"493d0a18cef6ef16","machine":"neve","actor":"ly:area-trial-sandboxes-round-3:darn","handle":"T3","slug":"lyt3-cost-tent-off","kind":"board-write","what":"changed T3 lyt3-cost-tent-off: released, status draft → none","why":""}
 {"time":"2026-12-16T19:40:38.234722452Z","id":"f2f0db8c723b2da9","machine":"neve","actor":"lyt:DOBBY","slug":"lyt3-cost-tent-off","kind":"run-start","what":"started the run's first pass","why":""}
 {"time":"2026-12-16T19:41:13.164573855Z","id":"6363fbca70116b55","machine":"neve","actor":"operator","handle":"T5","slug":"lyt3-cost-tent-on","kind":"board-write","what":"removed T5 lyt3-cost-tent-on","why":""}
+{"time":"2026-12-16T19:45:55.895854089Z","id":"2c6788ea700bfa35","machine":"neve","actor":"ly:area-trial-sandboxes-round-3:darn","kind":"config-change","what":"shuttle.tenting false → true in the default layer","why":""}
