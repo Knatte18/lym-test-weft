@@ -1,0 +1,16 @@
+{
+  "slug": "lyt3-cost-tent-on",
+  "handle": "T5",
+  "title": "Add an IsBlank helper to services/api (tenting on)",
+  "recipe": "darn",
+  "parent_branch": "main",
+  "landing_commit": "b36bc9ce3ae9a0f3a95402458a5e1c9900b856f6",
+  "landing_time": "2026-12-16T19:40:15Z",
+  "kept_records": [
+    "_lym/discussion/decision-record.md",
+    "_lym/reviews",
+    "_lym/landing",
+    "_lym/kept/landing.json",
+    "_lym/kept/index-row.json"
+  ]
+}
