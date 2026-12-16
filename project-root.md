@@ -15,7 +15,7 @@ An entry waits only on the open entries it names under After, so the entries in 
 | # | Task | Slug | Recipe | At | Owner | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | **Document what a session in services/api can and cannot reach**<br>• Probe closed-means-closed and creel posts, report in the change description | [`glyph-closed-probe`](design-glyph-closed-probe.md) | darn | halted · Darn-Write | neve | `A [1]` | 18h<br>18h |  |
-| T3 | **Probe what a session in services/api can reach** | [`closed-reach`](design-closed-reach.md) | darn · speed | Drift-Expect | neve |  | 1m<br>1m |  |
+| T3 | **Probe what a session in services/api can reach** | [`closed-reach`](design-closed-reach.md) | darn · speed | Darn-Write | neve |  | 2m<br>2m |  |
 
 ## Draft (5)
 
@@ -23,6 +23,6 @@ An entry waits only on the open entries it names under After, so the entries in 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T1 | `draft` **Add and rename a greeting helper in services/api**<br>• Add a small greeting helper, call it from main, then rename it to a clearer name. | [`glyph-demo-greet`](design-glyph-demo-greet.md) | darn · speed |  |  | `B [2]` |  |  |
 | T4 | `draft` **Add a ComposeGreeting helper with default-name handling in services/api**<br>• Extend the FormatGreeting helper in services/api with default-name handling and a unit test. | [`dummy-r2-greet`](design-dummy-r2-greet.md) | darn · speed |  |  |  | <br>2d |  |
-| T5 | `draft` **Add a ComposeWelcome helper** | [`daily-greet`](design-daily-greet.md) | darn · speed |  |  |  | 1m<br>1m |  |
+| T5 | `draft` **Add a ComposeWelcome helper** | [`daily-greet`](design-daily-greet.md) | darn · speed |  |  |  | 2m<br>2m |  |
 | T6 | `draft` **Add a ComposeThanks helper** | [`cost-thanks`](design-cost-thanks.md) | darn · speed |  |  |  | 1m<br>1m |  |
 | T7 | `draft` **Add a ComposeApology helper** | [`cost-sorry`](design-cost-sorry.md) | darn · speed |  |  |  | 1m<br>1m |  |
