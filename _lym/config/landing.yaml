@@ -1,2 +1,2 @@
 conflict: opus[effort=high] # model-spec for the conflict-resolution session both producers' resolver runs under (see contracts/specs/llm-model-spec.md)
-deploy: ""
+deploy: go -C services/api build -o /dev/null ./...
