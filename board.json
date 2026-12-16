@@ -76,6 +76,25 @@
       "status": "draft",
       "created": "2026-12-16T09:40:46Z",
       "revised": "2026-12-16T09:40:46Z"
+    },
+    {
+      "id": 6,
+      "handle": "T5",
+      "slug": "daily-greet",
+      "title": "Add a ComposeWelcome helper",
+      "kind": "task",
+      "labels": [
+        "enhancement"
+      ],
+      "issues": [],
+      "recipe": "darn",
+      "depends_on": [],
+      "isolated": false,
+      "brief": "",
+      "body": "Add `ComposeWelcome(name string) string` to `services/api/greeting.go`, returning `Welcome, \u003cname\u003e!` and using\n\"world\" for an empty or whitespace-only name, with a table test beside the existing ones,\nand print `ComposeWelcome(\"\")` from `main()`.\n",
+      "status": "draft",
+      "created": "2026-12-16T09:40:46Z",
+      "revised": "2026-12-16T09:40:46Z"
     }
   ],
   "prime_owner": "neve",
