@@ -1,0 +1,16 @@
+{
+  "slug": "daily-greet",
+  "handle": "T5",
+  "title": "Add a ComposeWelcome helper",
+  "recipe": "darn",
+  "parent_branch": "main",
+  "landing_commit": "96b01115171785fd7b7cb9f7d339eca173536521",
+  "landing_time": "2026-12-16T11:35:38Z",
+  "kept_records": [
+    "_lym/discussion/decision-record.md",
+    "_lym/reviews",
+    "_lym/landing",
+    "_lym/kept/landing.json",
+    "_lym/kept/index-row.json"
+  ]
+}
