@@ -1,0 +1,57 @@
+diff --git a/services/api/greeting.go b/services/api/greeting.go
+index b098cfe..8ede905 100644
+--- a/services/api/greeting.go
++++ b/services/api/greeting.go
+@@ -20,6 +20,11 @@ func ComposeFarewell(name string) string {
+ 	return "Goodbye, " + defaultName(name) + "!"
+ }
+ 
++// ComposeWelcome returns a welcome for name, using "world" when name is empty or whitespace.
++func ComposeWelcome(name string) string {
++	return "Welcome, " + defaultName(name) + "!"
++}
++
+ // ShoutGreeting returns the greeting for name upper-cased, using "world" when name is empty or whitespace.
+ func ShoutGreeting(name string) string {
+ 	return strings.ToUpper(ComposeGreeting(name))
+diff --git a/services/api/greeting_test.go b/services/api/greeting_test.go
+index cdc0023..0425198 100644
+--- a/services/api/greeting_test.go
++++ b/services/api/greeting_test.go
+@@ -66,6 +66,26 @@ func TestComposeFarewell(t *testing.T) {
+ 	}
+ }
+ 
++func TestComposeWelcome(t *testing.T) {
++	tests := []struct {
++		description string
++		name        string
++		want        string
++	}{
++		{description: "named", name: "Ada", want: "Welcome, Ada!"},
++		{description: "empty", name: "", want: "Welcome, world!"},
++		{description: "whitespace-only", name: " \t\n", want: "Welcome, world!"},
++	}
++
++	for _, test := range tests {
++		t.Run(test.description, func(t *testing.T) {
++			if got := ComposeWelcome(test.name); got != test.want {
++				t.Errorf("ComposeWelcome(%q) = %q, want %q", test.name, got, test.want)
++			}
++		})
++	}
++}
++
+ func TestShoutGreeting(t *testing.T) {
+ 	tests := []struct {
+ 		description string
+diff --git a/services/api/main.go b/services/api/main.go
+index 6b83536..430ed00 100644
+--- a/services/api/main.go
++++ b/services/api/main.go
+@@ -5,4 +5,5 @@ import "fmt"
+ func main() {
+ 	fmt.Println(ComposeGreeting(""))
+ 	fmt.Println(ComposeFarewell(""))
++	fmt.Println(ComposeWelcome(""))
+ }
