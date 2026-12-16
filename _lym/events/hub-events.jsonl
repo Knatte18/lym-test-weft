@@ -332,3 +332,4 @@
 {"time":"2026-12-16T19:21:46.593897835Z","id":"fb99585e78f369b8","machine":"neve","actor":"ly:area-trial-sandboxes-round-3:darn","handle":"T3","slug":"lyt3-daily-farewell","kind":"board-write","what":"created T3 lyt3-daily-farewell (task)","why":""}
 {"time":"2026-12-16T19:21:46.783048702Z","id":"de4bc6cc873e2d8c","machine":"neve","actor":"ly:area-trial-sandboxes-round-3:darn","kind":"config-change","what":"landing.deploy  → go -C services/api build -o /dev/null ./... in the default layer","why":""}
 {"time":"2026-12-16T19:21:47.016034484Z","id":"444d3dc4458fcb7f","machine":"neve","actor":"ly:area-trial-sandboxes-round-3:darn","handle":"T3","slug":"lyt3-daily-farewell","kind":"board-write","what":"changed T3 lyt3-daily-farewell: released, status draft → none","why":""}
+{"time":"2026-12-16T19:21:47.60148053Z","id":"e9490db1e5001fea","machine":"neve","actor":"lyt:DOBBY","slug":"lyt3-daily-farewell","kind":"run-start","what":"started the run's first pass","why":""}

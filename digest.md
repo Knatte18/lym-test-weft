@@ -3,6 +3,10 @@
 The important events of the 24 hours up to 2026-12-16T19:21:47Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
+## lyt3-daily-farewell
+
+- 12-16 19:21 run-start by lyt:DOBBY: started the run's first pass
+
 ## daily-greet
 
 - 12-16 11:35 settle by piecer: the piecer settled the run-notice driver-dead|running|1797416665244800987 with respawn, because The notice said daily-greet was running at Darn-Write with its driver strand dead since 10:24:25Z. Status showed state running, no pause requested, and no error, so I ran `lym loom start`, which brought the driver back. Status afterwards shows the run moved on to Drift-Recheck (step 9 of 12), running.
