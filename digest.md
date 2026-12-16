@@ -5,6 +5,7 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 
 ## closed-reach
 
+- 12-16 09:47 settle by arbiter: driver restep at failed of Darn-Write: arbiter resume
 - 12-16 09:47 settle by arbiter: driver spawn at failed of Darn-Write: arbiter spawned, to attempt-1
 - 12-16 09:46 settle by tackler: driver spawn at failed of Darn-Write: tackler spawned, to attempt-2
 - 12-16 09:44 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
