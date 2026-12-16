@@ -93,9 +93,5 @@
       "reason": "child failed → running at Darn-Write",
       "machine": "neve"
     }
-  ],
-  "pause_intent": {
-    "by": "ly:orch",
-    "at": "2026-12-16T10:49:19+01:00"
-  }
+  ]
 }
