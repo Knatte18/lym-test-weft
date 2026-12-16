@@ -5,6 +5,7 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 
 ## closed-reach
 
+- 12-16 09:49 settle by lyt:AUTONOMY: mailed lyt:orch the run-watch item with its info instruction, because the info verdict of the item's row
 - 12-16 09:49 settle by lyt:AUTONOMY: mailed lyt:orch the run-post item with its info instruction, because the info verdict of the item's row
 - 12-16 09:49 settle by lyt:AUTONOMY: held closed-reach: the halt Darn-Write/20261216T094812.849813142Z-3 waits for the operator (settle: operator); way forward: the operator settles the halt, then lifts the hold with `lym tender resume closed-reach`, because the held-round-hold row gives lym the hold of a run the settlement table holds at its level
 - 12-16 09:47 settle by arbiter: driver restep at failed of Darn-Write: arbiter resume
