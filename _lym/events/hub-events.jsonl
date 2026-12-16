@@ -346,3 +346,4 @@
 {"time":"2026-12-16T19:33:55.126303682Z","id":"aecfd081a7e42ae6","machine":"neve","actor":"ly:area-trial-sandboxes-round-3:darn","handle":"T5","slug":"lyt3-cost-tent-on","kind":"board-write","what":"created T5 lyt3-cost-tent-on (task)","why":""}
 {"time":"2026-12-16T19:33:55.346229062Z","id":"26bed3b706f8ea38","machine":"neve","actor":"ly:area-trial-sandboxes-round-3:darn","handle":"T5","slug":"lyt3-cost-tent-on","kind":"board-write","what":"changed T5 lyt3-cost-tent-on: released, status draft → none","why":""}
 {"time":"2026-12-16T19:33:56.31578298Z","id":"876be1b9305e9a6b","machine":"neve","actor":"lyt:DOBBY","slug":"lyt3-cost-tent-on","kind":"run-start","what":"started the run's first pass","why":""}
+{"time":"2026-12-16T19:34:32.928032186Z","id":"46e228d861f74a16","machine":"neve","actor":"operator","handle":"T3","slug":"lyt3-daily-farewell","kind":"board-write","what":"removed T3 lyt3-daily-farewell","why":""}
