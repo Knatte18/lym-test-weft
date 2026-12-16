@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-16T09:48:12Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-16T09:49:50Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## closed-reach
 
+- 12-16 09:49 settle by lyt:AUTONOMY: held closed-reach: the halt Darn-Write/20261216T094812.849813142Z-3 waits for the operator (settle: operator); way forward: the operator settles the halt, then lifts the hold with `lym tender resume closed-reach`, because the held-round-hold row gives lym the hold of a run the settlement table holds at its level
 - 12-16 09:47 settle by arbiter: driver restep at failed of Darn-Write: arbiter resume
 - 12-16 09:47 settle by arbiter: driver spawn at failed of Darn-Write: arbiter spawned, to attempt-1
 - 12-16 09:46 settle by tackler: driver spawn at failed of Darn-Write: tackler spawned, to attempt-2
