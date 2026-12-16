@@ -1,0 +1,11 @@
+{
+  "fix_scope": "source",
+  "target_paths": null,
+  "target_id": "d4d07a60cc245c79ebe42d747c3aef252c13f925",
+  "added_decisions": [
+    {
+      "title": "Farewell delegates to ComposeFarewell",
+      "digest": "3942bcf57cbee7ab1a1c5fc539edb18cd14d0c919c2b017d9d2ac402c323e442"
+    }
+  ]
+}
