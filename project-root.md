@@ -10,12 +10,11 @@ Autonomy **full** · Triage cadence _batch_ (default) · Triage types _bug_ (def
 Tasks are grouped by dependency layer and notes by type.
 An entry waits only on the open entries it names under After, so the entries in one layer can run in parallel.
 
-## Running (2)
+## Running (1)
 
 | # | Task | Slug | Recipe | At | Owner | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | **Document what a session in services/api can and cannot reach**<br>• Probe closed-means-closed and creel posts, report in the change description | [`glyph-closed-probe`](design-glyph-closed-probe.md) | darn | halted · Darn-Write | neve | `A [1]` | 1d<br>1d |  |
-| T5 | **Add an IsBlank helper to services/api (tenting on)**<br>• Timed task, tenting on | [`lyt3-cost-tent-on`](design-lyt3-cost-tent-on.md) | darn | landing · Finalize | neve | `A [1]` | 6m<br>6m |  |
 
 ## Ready (1)
 
