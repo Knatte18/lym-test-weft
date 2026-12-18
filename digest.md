@@ -1,7 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-18T19:49:48Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-18T19:50:16Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
+
+## U1 approve-tenter-policy-0822a00
+
+- 12-18 19:50 board-write by lyt:orch: created U1 approve-tenter-policy-0822a00 (note), because The relay reports the hub tenter policy changed; tenter refuses the next tented launch until the operator approves it, a step only the operator can take.
 
 ## gitshim-commit-timing
 
