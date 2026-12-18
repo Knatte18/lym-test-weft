@@ -91,7 +91,8 @@
       "brief": "Run lym tenter approve for the changed _tenter policy from your own terminal",
       "body": "The hub's tenter policy in `_bolt/_tenter/grants.yaml` changed in commit `0822a00` of the Bolt checkout, which takes in lym's shipped agent policy of `ef2ddaa2b`.\nUntil this content is approved on this machine, tenter refuses the next launch or restart of a tented session in this hub.\nSessions already running keep the policy approved at their start.\n\n## The step\n\nFrom your own terminal, outside tenter:\n\n```\nTENTER_CONFIG_DIR=/home/knatte/Code/lym-test-LYMHUB/_bolt/_tenter lym tenter approve\n```\n\n## What the change does\n\n- Drops the session's own `TMPDIR` grant; each start gets a private, empty `/tmp` and a private home instead,\n  holding only what the grants name beneath them.\n  The host's `/tmp` and home are no longer visible in the session beyond those grants.\n- Adds a read-only grant on the host's NuGet package cache, `~/.nuget/packages`.\n- Names in its header the `lym sandbox` route through the hub's own creel socket,\n  and the connect the private `/tmp` gives on every socket under lym's temp root.\n\nThe NuGet read grant and the sandbox route widen what a session reaches;\nthe private `/tmp` and home narrow it.\n\nClose this note done once the approval passes.\n",
       "created": "2026-12-18T19:50:13Z",
-      "revised": "2026-12-18T19:50:13Z"
+      "revised": "2026-12-18T19:50:13Z",
+      "triage_skip": "A user note: a step only the operator can take, lym tenter approve from their own terminal; it never runs as a task."
     }
   ],
   "prime_owner": "neve",
