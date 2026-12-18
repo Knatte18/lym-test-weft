@@ -1,9 +1,10 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-18T06:41:41Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-18T06:41:44Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## T5 gitshim-commit-timing
 
+- 12-18 06:41 board-write by ly:orch: changed T5 gitshim-commit-timing: released, status draft → none
 - 12-18 06:41 board-write by ly:orch: created T5 gitshim-commit-timing (task)
 
