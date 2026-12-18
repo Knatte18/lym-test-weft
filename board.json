@@ -93,26 +93,6 @@
       "created": "2026-12-18T19:50:13Z",
       "revised": "2026-12-18T19:50:13Z",
       "triage_skip": "A user note: a step only the operator can take, lym tenter approve from their own terminal; it never runs as a task."
-    },
-    {
-      "id": 11,
-      "handle": "T3",
-      "slug": "lyt-add-praise",
-      "title": "Add Praise to services/api",
-      "kind": "task",
-      "labels": [
-        "enhancement"
-      ],
-      "issues": [],
-      "recipe": "darn",
-      "depends_on": [],
-      "isolated": false,
-      "brief": "Add a Praise helper with a test",
-      "body": "Add `Praise(name string) string` to `services/api/greeting.go`, returning `Great job, \u003cname\u003e!`, with a test in `services/api/greeting_test.go`.",
-      "status": "done",
-      "created": "2026-12-18T21:08:36Z",
-      "revised": "2026-12-18T21:08:36Z",
-      "released": "2026-12-18T21:08:36Z"
     }
   ],
   "prime_owner": "neve",
