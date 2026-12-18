@@ -1,11 +1,11 @@
 {
-  "current_producer": "Darn-Write",
+  "current_producer": "Drift-Verify",
   "state": "running",
   "error": "",
   "pause_requested": false,
   "activity": {
-    "now": "Darn-Write",
-    "last": "Drift-Expect → skipped",
+    "now": "Drift-Verify",
+    "last": "Darn-Write → done",
     "wait": ""
   },
   "history": [
@@ -43,6 +43,46 @@
       "output": "",
       "at": "2026-12-18T21:09:16Z",
       "reason": "drift.enabled = false"
+    },
+    {
+      "producer": "Darn-Write",
+      "outcome": "done",
+      "output": "/home/knatte/Code/lym-test-LYMHUB/lyt-add-praise/_lym/landing/summary.md",
+      "at": "2026-12-18T21:09:47Z",
+      "started_at": "2026-12-18T21:09:16Z",
+      "gate_attempts": 0,
+      "gate_spans": [
+        {
+          "gate": "clean",
+          "kind": "gate",
+          "start": "2026-12-18T21:09:44.483695967Z",
+          "end": "2026-12-18T21:09:44.486052344Z"
+        },
+        {
+          "gate": "verify",
+          "kind": "gate",
+          "start": "2026-12-18T21:09:44.533682302Z",
+          "end": "2026-12-18T21:09:46.352176959Z"
+        },
+        {
+          "gate": "red-first",
+          "kind": "gate",
+          "start": "2026-12-18T21:09:46.392085965Z",
+          "end": "2026-12-18T21:09:46.392857257Z"
+        },
+        {
+          "gate": "drift",
+          "kind": "gate",
+          "start": "2026-12-18T21:09:46.429682025Z",
+          "end": "2026-12-18T21:09:46.444823505Z"
+        },
+        {
+          "gate": "description",
+          "kind": "gate",
+          "start": "2026-12-18T21:09:46.488494618Z",
+          "end": "2026-12-18T21:09:46.488749134Z"
+        }
+      ]
     }
   ],
   "product": {
