@@ -1,6 +1,6 @@
 # Board
 
-Rendered 2026-12-18 06:52 UTC; every age below is as of then.
+Rendered 2026-12-18 06:54 UTC; every age below is as of then.
 Prime owner: `neve`.
 
 ## Settings
@@ -23,16 +23,15 @@ As read on `neve`.
 Tasks are grouped by dependency layer and notes by type.
 An entry waits only on the open entries it names under After, so the entries in one layer can run in parallel.
 
-## [P0 Root: entries under no project](project-root.md) (5)
+## [P0 Root: entries under no project](project-root.md) (4)
 
 Owner `neve`
 
-### Running (2)
+### Running (1)
 
 | # | Task | Slug | Recipe | At | Owner | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | **Document what a session in services/api can and cannot reach**<br>• Probe closed-means-closed and creel posts, report in the change description | [`glyph-closed-probe`](design-glyph-closed-probe.md) | darn | halted · Darn-Write | neve | `A [1]` | 2d<br>2d |  |
-| T5 | **Measure the whole brokered commit step by step** | [`gitshim-commit-timing`](design-gitshim-commit-timing.md) | darn · research | landing · Finalize | neve | `A [1]` | 11m<br>11m |  |
 
 ### Draft (2)
 
@@ -43,6 +42,6 @@ Owner `neve`
 
 ### Features (1)
 
-| # | Prio | Note | Slug | After | Account | Age<br>Revised | Labels |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| F1 |  | **Decide the next cut in the brokered git commit** | [`gitshim-commit-timing-decisions`](design-gitshim-commit-timing-decisions.md) | T5 |  | 5m<br>5m |  |
+| # | Prio | Note | Slug | Account | Age<br>Revised | Labels |
+| --- | --- | --- | --- | --- | --- | --- |
+| F1 |  | **Decide the next cut in the brokered git commit** | [`gitshim-commit-timing-decisions`](design-gitshim-commit-timing-decisions.md) |  | 6m<br>6m |  |
