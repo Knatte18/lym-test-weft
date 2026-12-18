@@ -59,46 +59,6 @@
       "released": "2026-12-15T14:43:10Z"
     },
     {
-      "id": 7,
-      "handle": "T3",
-      "slug": "lyt3-cost-tent-off",
-      "title": "Add an IsEmptyName helper to services/api (tenting off)",
-      "kind": "task",
-      "labels": [
-        "enhancement"
-      ],
-      "issues": [],
-      "depends_on": [],
-      "isolated": false,
-      "brief": "Timed task, tenting off",
-      "body": "In services/api add an IsEmptyName(name string) bool helper in greeting.go returning true when name is empty or only spaces, with one test in greeting_test.go. Run the tests with the lym gate before you finish.",
-      "status": "done",
-      "created": "2026-12-16T19:40:36Z",
-      "revised": "2026-12-16T19:40:36Z",
-      "released": "2026-12-16T19:40:36Z"
-    },
-    {
-      "id": 8,
-      "handle": "T5",
-      "slug": "gitshim-commit-timing",
-      "title": "Measure the whole brokered commit step by step",
-      "kind": "task",
-      "labels": [
-        "research"
-      ],
-      "issues": [],
-      "recipe": "darn",
-      "depends_on": [],
-      "isolated": false,
-      "brief": "",
-      "body": "Measure the whole brokered `git commit -m` of one changed file, split step by step, so the next cut in lym's git shim targets the largest remaining step.\n\n## Background\n\nlym's git shim routes a tented agent's `git commit` to a host broker.\nA recent change started tenter once in place of three times, and measured only the host side (393.7 ms before, 140.2 ms after).\nThe whole commit, step by step, has not been measured.\nThis hub runs its agents tented, so the writer's own commits go through the shim and the broker.\n\n## What to measure\n\nWith the installed lym, time each of these for one brokered `git commit -m` of one changed file:\n\n- the shim's steps inside the tent, its rev-parse and git config lookups;\n- the repository's commit hooks;\n- the socket round trip;\n- the broker's placement reads: tmux pane listing, git worktree list, identity records and config reads;\n- the host part, the tenter start included.\n\n## Caps and who runs it\n\n- The writer runs every timing from its own pane, inside its tent, in the task's own worktree.\n- One input: a commit of one changed text file in the task's worktree, on the machine the run is on.\n- 10 repeats of the whole commit, plus 3 warm-up commits that are not counted.\n- The timing commits stay on the task branch.\n- No model calls are part of the measurement.\n- The writer keeps scratch files under the worktree's `.scratch/`, and keeps every other rule and shell guard.\n\n## Report\n\nA report under `docs/research/` with a table of each step's median and spread over the 10 repeats, the largest step named, and one proposal for cutting it.\nThe run changes no code.\n",
-      "status": "done",
-      "created": "2026-12-18T06:41:40Z",
-      "revised": "2026-12-18T06:41:40Z",
-      "released": "2026-12-18T06:41:44Z",
-      "profile": "research"
-    },
-    {
       "id": 9,
       "handle": "F1",
       "slug": "gitshim-commit-timing-decisions",
@@ -108,9 +68,7 @@
         "feature"
       ],
       "issues": [],
-      "depends_on": [
-        "gitshim-commit-timing"
-      ],
+      "depends_on": [],
       "isolated": false,
       "brief": "",
       "body": "The brokered-commit timing study is at `docs/research/gitshim-commit-timing.md`.\nOver 10 commits of one changed file, the whole `git commit -m` took a median of 173 ms (136–550 ms under heavy machine load).\n\nFindings that ask for a decision:\n\n1. The wait on the broker socket is the largest step: a median of 129 ms, 74% of the commit.\n   It holds the round trip, the broker's placement reads and the host part with the tenter start,\n   which cannot be split from inside the tent: the broker reply carries no timings and no host log is readable there.\n   Decide whether to add host-side step timings to the broker reply (socket receive, each placement read, tenter start, host commit),\n   written to the shim's trace log, and then re-run the study to pick the host step to cut.\n2. lym's own process start is the largest in-tent step: a median of 25 ms, up to 139 ms under load.\n   Decide whether it is worth a cut after the broker side.\n",
