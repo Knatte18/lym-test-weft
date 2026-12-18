@@ -1,6 +1,6 @@
 # Board
 
-Rendered 2026-12-18 21:12 UTC; every age below is as of then.
+Rendered 2026-12-18 21:13 UTC; every age below is as of then.
 Prime owner: `neve`.
 
 ## Settings
@@ -23,16 +23,15 @@ As read on `neve`.
 Tasks are grouped by dependency layer and notes by type.
 An entry waits only on the open entries it names under After, so the entries in one layer can run in parallel.
 
-## [P0 Root: entries under no project](project-root.md) (6)
+## [P0 Root: entries under no project](project-root.md) (5)
 
 Owner `neve`
 
-### Running (2)
+### Running (1)
 
 | # | Task | Slug | Recipe | At | Owner | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | **Document what a session in services/api can and cannot reach**<br>• Probe closed-means-closed and creel posts, report in the change description | [`glyph-closed-probe`](design-glyph-closed-probe.md) | darn | halted · Darn-Write | neve | `A [1]` | 3d<br>3d |  |
-| T3 | **Add Praise to services/api**<br>• Add a Praise helper with a test | [`lyt-add-praise`](design-lyt-add-praise.md) | darn | landing · Finalize | neve | `A [1]` | 3m<br>3m |  |
 
 ### Draft (2)
 
