@@ -7,5 +7,6 @@
       "title": "Broker side reported as one measured block",
       "digest": "30350473ecce42e4434dddf777feecd25724f50c2e1493f4136f980503f4901c"
     }
-  ]
+  ],
+  "decisions_routed": true
 }
