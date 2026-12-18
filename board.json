@@ -109,7 +109,7 @@
       "isolated": false,
       "brief": "Add a Praise helper with a test",
       "body": "Add `Praise(name string) string` to `services/api/greeting.go`, returning `Great job, \u003cname\u003e!`, with a test in `services/api/greeting_test.go`.",
-      "status": "running · Drift-Baseline",
+      "status": "running · Drift-Await",
       "created": "2026-12-18T21:08:36Z",
       "revised": "2026-12-18T21:08:36Z",
       "released": "2026-12-18T21:08:36Z"
