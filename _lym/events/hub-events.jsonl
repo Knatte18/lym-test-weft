@@ -372,3 +372,4 @@
 {"time":"2026-12-18T19:57:38.283787038Z","id":"c43dab04d4343676","machine":"neve","actor":"ly:orch","kind":"config-change","what":"shuttle.tenting true → false in the default layer","why":""}
 {"time":"2026-12-18T19:58:59.133514933Z","id":"36bd6b089477dd69","machine":"neve","actor":"lyt:AUTONOMY","kind":"settle","what":"mailed lyt:orch the tidy item with its orch instruction","why":"the orch verdict of the item's row","class":"lym-settle"}
 {"time":"2026-12-18T21:08:28.25577921Z","id":"b71ee2db2ccf15c6","machine":"neve","actor":"ly:trial-step3-rer-1b9c97-decisions:darn","kind":"config-change","what":"shuttle.tenting false → true in the default layer","why":"rerun step 3 of the tenter trial"}
+{"time":"2026-12-18T21:08:36.484636597Z","id":"3638b92a48c91077","machine":"neve","actor":"ly:trial-step3-rer-1b9c97-decisions:darn","handle":"T3","slug":"lyt-add-praise","kind":"board-write","what":"created T3 lyt-add-praise (task)","why":""}
