@@ -1,6 +1,6 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-18T13:31:04Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-18T19:49:48Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## gitshim-commit-timing
@@ -14,6 +14,7 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 
 ## Events with no entry
 
+- 12-18 19:49 settle by lyt:RELAY: mailed lyt:orch the notice item with its info instruction, because the info verdict of the item's kind
 - 12-18 13:31 settle by lyt:RELAY: took over 0 forwards, 0 answerers, 1 held halts and 0 waits, because the run relay took over the relay files the autonomy module of an older build left
 - 12-18 06:54 board-write by operator: changed F1 gitshim-commit-timing-decisions: depends_on; removed T3 lyt3-cost-tent-off; removed T5 gitshim-commit-timing
 - 12-18 06:47 settle by lyt:AUTONOMY: dropped lyt:gitshim-commit-timing:darn's reply #396, because its forward has no entry in the relay record
