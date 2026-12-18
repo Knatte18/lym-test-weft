@@ -1,6 +1,6 @@
 # Measure the whole brokered commit step by step
 
-`gitshim-commit-timing` · Task · research · starting · Worktree-Create
+`gitshim-commit-timing` · Task · research · starting · Seed-Child
 
 Measure the whole brokered `git commit -m` of one changed file, split step by step, so the next cut in lym's git shim targets the largest remaining step.
 
