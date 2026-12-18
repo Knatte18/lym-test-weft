@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-18T21:12:30Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-18T21:14:00Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
-## lyt-add-praise
+## T3 lyt-add-praise
 
+- 12-18 21:14 board-write by operator: removed T3 lyt-add-praise
 - 12-18 21:08 run-start by lyt:DOBBY: started the run's first pass
 
 ## U1 approve-tenter-policy-0822a00
