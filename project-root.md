@@ -15,7 +15,7 @@ An entry waits only on the open entries it names under After, so the entries in 
 | # | Task | Slug | Recipe | At | Owner | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | **Document what a session in services/api can and cannot reach**<br>• Probe closed-means-closed and creel posts, report in the change description | [`glyph-closed-probe`](design-glyph-closed-probe.md) | darn | halted · Darn-Write | neve | `A [1]` | 2d<br>2d |  |
-| T5 | **Measure the whole brokered commit step by step** | [`gitshim-commit-timing`](design-gitshim-commit-timing.md) | darn · research | Preflight | neve |  | 0m<br>0m |  |
+| T5 | **Measure the whole brokered commit step by step** | [`gitshim-commit-timing`](design-gitshim-commit-timing.md) | darn · research | Record-Write | neve |  | 0m<br>0m |  |
 
 ## Draft (2)
 

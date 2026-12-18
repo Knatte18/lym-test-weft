@@ -1,6 +1,6 @@
 # Measure the whole brokered commit step by step
 
-`gitshim-commit-timing` · Task · research · running · Preflight
+`gitshim-commit-timing` · Task · research · running · Record-Write
 
 Measure the whole brokered `git commit -m` of one changed file, split step by step, so the next cut in lym's git shim targets the largest remaining step.
 
