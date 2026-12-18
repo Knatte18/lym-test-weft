@@ -1,0 +1,16 @@
+{
+  "slug": "gitshim-commit-timing",
+  "handle": "T5",
+  "title": "Measure the whole brokered commit step by step",
+  "recipe": "darn",
+  "parent_branch": "main",
+  "landing_commit": "2014de01337a5fd63bc55d78e9cf15d97c4ed9fa",
+  "landing_time": "2026-12-18T06:53:29Z",
+  "kept_records": [
+    "_lym/discussion/decision-record.md",
+    "_lym/reviews",
+    "_lym/landing",
+    "_lym/kept/landing.json",
+    "_lym/kept/index-row.json"
+  ]
+}
