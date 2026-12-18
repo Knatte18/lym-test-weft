@@ -1,6 +1,6 @@
 # Measure the whole brokered commit step by step
 
-`gitshim-commit-timing` · Task · research · running · Drift-Expect
+`gitshim-commit-timing` · Task · research · running · Darn-Write
 
 Measure the whole brokered `git commit -m` of one changed file, split step by step, so the next cut in lym's git shim targets the largest remaining step.
 
