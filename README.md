@@ -32,7 +32,7 @@ Owner `neve`
 | # | Task | Slug | Recipe | At | Owner | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | **Document what a session in services/api can and cannot reach**<br>• Probe closed-means-closed and creel posts, report in the change description | [`glyph-closed-probe`](design-glyph-closed-probe.md) | darn | halted · Darn-Write | neve | `A [1]` | 3d<br>3d |  |
-| T3 | **Add Praise to services/api**<br>• Add a Praise helper with a test | [`lyt-add-praise`](design-lyt-add-praise.md) | darn | PR-Review | neve | `A [1]` | 3m<br>3m |  |
+| T3 | **Add Praise to services/api**<br>• Add a Praise helper with a test | [`lyt-add-praise`](design-lyt-add-praise.md) | darn | landing · Finalize | neve | `A [1]` | 3m<br>3m |  |
 
 ### Draft (2)
 
