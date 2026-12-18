@@ -39,6 +39,12 @@ The run changes no code.
 
 ## Decisions
 
+### Added after Discussion (parent, 2026-12-18): Broker side reported as one measured block
+
+Decision: No broker-side step timings are supplied from outside the run. The report gives the creel socket wait as one measured block, with its median and spread over the 10 repeats. It names that block the largest step and states that the round trip, the broker's placement reads and the host part with tenter start cannot be split from inside the tent, because the reply carries no timings and no host log is readable there. Its one proposal is host-side step timings in the broker reply, as the change that makes the cut measurable. The run takes no new commits for this.
+
+Rationale: The entry has the writer run every timing from its own pane inside its tent. Timings read from host logs by the orch or the operator would be measurement work done outside the run, which the research rules forbid. Reporting the block as measured stays within the record and keeps the gap visible.
+
 ## Constraints
 
 ## Auto-mode assumptions
