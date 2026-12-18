@@ -2,6 +2,8 @@
 
 `gitshim-commit-timing-decisions` · Note · feature
 
+Depends on: [`gitshim-commit-timing`](design-gitshim-commit-timing.md)
+
 The brokered-commit timing study is at `docs/research/gitshim-commit-timing.md`.
 Over 10 commits of one changed file, the whole `git commit -m` took a median of 173 ms (136–550 ms under heavy machine load).
 
