@@ -1,6 +1,6 @@
 # Board
 
-Rendered 2026-12-18 21:09 UTC; every age below is as of then.
+Rendered 2026-12-18 21:10 UTC; every age below is as of then.
 Prime owner: `neve`.
 
 ## Settings
@@ -32,7 +32,7 @@ Owner `neve`
 | # | Task | Slug | Recipe | At | Owner | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | **Document what a session in services/api can and cannot reach**<br>• Probe closed-means-closed and creel posts, report in the change description | [`glyph-closed-probe`](design-glyph-closed-probe.md) | darn | halted · Darn-Write | neve | `A [1]` | 3d<br>3d |  |
-| T3 | **Add Praise to services/api**<br>• Add a Praise helper with a test | [`lyt-add-praise`](design-lyt-add-praise.md) | darn | Code-Bouncer | neve | `A [1]` | 1m<br>1m |  |
+| T3 | **Add Praise to services/api**<br>• Add a Praise helper with a test | [`lyt-add-praise`](design-lyt-add-praise.md) | darn | Code-Burler-Review | neve | `A [1]` | 1m<br>1m |  |
 
 ### Draft (2)
 
