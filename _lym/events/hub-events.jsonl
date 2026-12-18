@@ -355,3 +355,4 @@
 {"time":"2026-12-16T19:45:55.895854089Z","id":"2c6788ea700bfa35","machine":"neve","actor":"ly:area-trial-sandboxes-round-3:darn","kind":"config-change","what":"shuttle.tenting false → true in the default layer","why":""}
 {"time":"2026-12-18T06:41:41.185200934Z","id":"384b7cb0dbef30ee","machine":"neve","actor":"ly:orch","handle":"T5","slug":"gitshim-commit-timing","kind":"board-write","what":"created T5 gitshim-commit-timing (task)","why":""}
 {"time":"2026-12-18T06:41:44.899204115Z","id":"e6651c9b09a9b226","machine":"neve","actor":"ly:orch","handle":"T5","slug":"gitshim-commit-timing","kind":"board-write","what":"changed T5 gitshim-commit-timing: released, status draft → none","why":""}
+{"time":"2026-12-18T06:41:45.482199111Z","id":"f17b156f6b8613b3","machine":"neve","actor":"lyt:DOBBY","slug":"gitshim-commit-timing","kind":"run-start","what":"started the run's first pass","why":""}
