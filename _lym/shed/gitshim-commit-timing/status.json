@@ -1,11 +1,11 @@
 {
-  "current_producer": "Darn-Write",
+  "current_producer": "Drift-Verify",
   "state": "running",
   "error": "",
   "pause_requested": false,
   "activity": {
-    "now": "Darn-Write",
-    "last": "Drift-Expect → skipped",
+    "now": "Drift-Verify",
+    "last": "Darn-Write → done",
     "wait": ""
   },
   "history": [
@@ -43,6 +43,46 @@
       "output": "",
       "at": "2026-12-18T06:42:24Z",
       "reason": "drift.enabled = false"
+    },
+    {
+      "producer": "Darn-Write",
+      "outcome": "done",
+      "output": "/home/knatte/Code/lym-test-LYMHUB/gitshim-commit-timing/_lym/landing/summary.md",
+      "at": "2026-12-18T06:47:45Z",
+      "started_at": "2026-12-18T06:42:24Z",
+      "gate_attempts": 0,
+      "gate_spans": [
+        {
+          "gate": "clean",
+          "kind": "gate",
+          "start": "2026-12-18T06:47:42.656940051Z",
+          "end": "2026-12-18T06:47:42.660341125Z"
+        },
+        {
+          "gate": "verify",
+          "kind": "gate",
+          "start": "2026-12-18T06:47:42.765160288Z",
+          "end": "2026-12-18T06:47:44.066816183Z"
+        },
+        {
+          "gate": "red-first",
+          "kind": "gate",
+          "start": "2026-12-18T06:47:44.112589927Z",
+          "end": "2026-12-18T06:47:44.113469122Z"
+        },
+        {
+          "gate": "drift",
+          "kind": "gate",
+          "start": "2026-12-18T06:47:44.162795043Z",
+          "end": "2026-12-18T06:47:44.1707933Z"
+        },
+        {
+          "gate": "description",
+          "kind": "gate",
+          "start": "2026-12-18T06:47:44.26688981Z",
+          "end": "2026-12-18T06:47:44.267836552Z"
+        }
+      ]
     }
   ],
   "product": {
