@@ -1,5 +1,5 @@
 # Add Praise to services/api
 
-`lyt-add-praise` · Task · enhancement · running · Drift-Recheck
+`lyt-add-praise` · Task · enhancement · running · Describe
 
 Add `Praise(name string) string` to `services/api/greeting.go`, returning `Great job, <name>!`, with a test in `services/api/greeting_test.go`.
