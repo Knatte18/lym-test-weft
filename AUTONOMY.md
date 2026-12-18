@@ -25,7 +25,7 @@ in the root's file for the root and in a beam's own file for that beam.
 | `promote-sketch` | promote a motif run's Sketch to its raddle run | operator | orch | orch | text: contracts/orchrole/orch-role.md |
 | `discussion` | run a Discussion with no operator interview; motif.discussion.interactive decides at the level off | setting: motif.discussion.interactive | lym | lym | code |
 | `raddle-proposal` | approve a raddle proposal at Raddle-Write, which files it; loom.raddle.auto_approve decides at the level off | setting: loom.raddle.auto_approve | orch | orch | text: contracts/orchrole/orch-role.md |
-| `motif-from-note` | hand a note that needs a Discussion to the triage agent, to bundle into a motif task | operator | operator | lym | text: contracts/orchrole/role-triage.md |
+| `motif-from-note` | hand a note the rule set makes a motif task to the triage agent, as a task of its own | operator | operator | lym | text: contracts/orchrole/role-triage.md |
 | `task-from-note` | the orch triages notes itself: bundles notes into a draft task, promotes a note to one, or sets `triage_skip` on a note; a `feature` note is the `feature-note` row's | operator | operator | orch, reports | text: contracts/orchrole/role-triage.md |
 | `feature-note` | make a task of a `feature` note, by triage or by hand, or release a draft task labelled `feature` | operator | operator | operator | text: internal/heddleengine/board-policy.md |
 | `research-note` | promote a `research` note whose `depends_on` names no open entry to a task, and release that task | operator | operator | orch, reports | text: internal/heddleengine/board-policy.md |
@@ -44,10 +44,10 @@ in the root's file for the root and in a beam's own file for that beam.
 | `other-hub` | set up another hub, write its board, or ask its orch by mail to start work | operator | operator | orch, reports | text: contracts/orchrole/orch-role.md |
 | `orch-choice` | pick among the options the orch would put to the operator, such as the design of a fix for a finding of its own or the task to file for it, where an option another row covers keeps that row's cell, and take a step no other row covers; never a step that needs the operator's terminal or hands, such as `lym tenter approve`, the release of a task that runs in the operator's own pane, or a choice that widens what an agent may reach, such as a grant or a weaker start guard | operator | operator | orch, reports | text: contracts/orchrole/orch-role.md |
 | `chase` | chase the orch over an unsettled stall | none | lym | lym | code |
-| `knock-off` | post a stall still standing after its chase to Slack as a knock-off | none | none | lym | code |
+| `knock-off` | post a stall still standing after its second chase to Slack as a knock-off | none | none | lym | code |
 | `intake` | list the hub's open issues and start the intake agent on a timer | none | none | lym | code |
 | `intake-by-orch` | the orch starts the intake agent over the hub's open issues | operator | operator | orch, reports | text: contracts/orchrole/role-intake.md |
-| `vet-issue` | vet an issue an account other than the hub's own wrote to, which lets intake import it | operator | operator | operator | text: contracts/orchrole/role-intake.md |
+| `vet-issue` | vet an issue an account the hub does not trust wrote to, which lets intake import it, or set board.intake_trusted_logins, which trusts an account | operator | operator | operator | text: contracts/orchrole/role-intake.md |
 | `drift-judge` | a Drift judge rules with the run's parent and never an operator interview; drift.judge_ask_parent decides at the level off | setting: drift.judge_ask_parent | lym | lym | code |
 | `beam-drained` | post `[beam drained]` to the orch once a beam's work is done | none | lym | lym | code |
 | `orch-wake` | deliver a run event of a batchable class to the orch: at once, or in the batched report when beam.orch_wake_batched lists its class | orch | orch | setting: beam.orch_wake_batched | code |
