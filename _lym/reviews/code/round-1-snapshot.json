@@ -2,6 +2,7 @@
   "fix_scope": "source",
   "target_paths": null,
   "target_id": "68e51680928026657519ec9b458ac327be731583",
+  "post_fix_target_id": "7a798888864076b43e172d362a5ea41f8407b284",
   "added_decisions": [
     {
       "title": "Broker side reported as one measured block",
