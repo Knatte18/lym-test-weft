@@ -27,17 +27,12 @@ An entry waits only on the open entries it names under After, so the entries in 
 
 Owner `neve`
 
-### Running (1)
+### Running (2)
 
 | # | Task | Slug | Recipe | At | Owner | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | **Document what a session in services/api can and cannot reach**<br>• Probe closed-means-closed and creel posts, report in the change description | [`glyph-closed-probe`](design-glyph-closed-probe.md) | darn | halted · Darn-Write | neve | `A [1]` | 2d<br>2d |  |
-
-### Ready (1)
-
-| # | Task | Slug | Recipe | After | Queue | Account | Age<br>Revised | Labels |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| T5 | **Measure the whole brokered commit step by step** | [`gitshim-commit-timing`](design-gitshim-commit-timing.md) | darn · research |  | 1 |  | 0m<br>0m |  |
+| T5 | **Measure the whole brokered commit step by step** | [`gitshim-commit-timing`](design-gitshim-commit-timing.md) | darn · research | starting · Worktree-Create | neve |  | 0m<br>0m |  |
 
 ### Draft (2)
 
