@@ -1,0 +1,16 @@
+{
+  "slug": "lyt-add-praise",
+  "handle": "T3",
+  "title": "Add Praise to services/api",
+  "recipe": "darn",
+  "parent_branch": "main",
+  "landing_commit": "e0e494b0ec94ad7202f8367c4622259b65edcec9",
+  "landing_time": "2026-12-18T21:13:07Z",
+  "kept_records": [
+    "_lym/discussion/decision-record.md",
+    "_lym/reviews",
+    "_lym/landing",
+    "_lym/kept/landing.json",
+    "_lym/kept/index-row.json"
+  ]
+}
