@@ -44,7 +44,7 @@ Owner `neve`
 
 | # | Prio | Note | Slug | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- |
-| U1 |  | **Approve the hub tenter policy of 6fa1680**<br>• Take in lym shipped agent policy of 7817994d6, then run lym tenter approve from your own terminal | [`approve-tenter-policy-9bab5f8`](design-approve-tenter-policy-9bab5f8.md) |  | 20h<br>18m |  |
+| U1 |  | **Approve the hub tenter policy of 9bab5f8**<br>• Run lym tenter approve for the changed _tenter policy from your own terminal | [`approve-tenter-policy-9bab5f8`](design-approve-tenter-policy-9bab5f8.md) |  | 20h<br>0m |  |
 
 ### Features (1)
 
