@@ -1,6 +1,6 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-19T09:48:02Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-19T09:49:04Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## U1 approve-tenter-policy-6fa1680
@@ -20,6 +20,7 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 
 ## Events with no entry
 
+- 12-19 09:49 settle by lyt:RELAY: mailed lyt:orch the notice item with its info instruction, because the info verdict of the item's kind
 - 12-19 09:48 settle by lyt:RELAY: mailed lyt:orch the notice item with its info instruction, because the info verdict of the item's kind
 - 12-19 09:45 settle by lyt:RELAY: mailed lyt:orch the notice item with its info instruction, because the info verdict of the item's kind
 - 12-18 21:12 settle by lyt:RELAY: mailed lyt:orch the notice item with its info instruction, because the info verdict of the item's kind
