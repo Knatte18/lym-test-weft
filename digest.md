@@ -1,10 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-19T09:45:23Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-19T09:45:25Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## U1 approve-tenter-policy-6fa1680
 
+- 12-19 09:45 board-write by lyt:orch: changed U1 approve-tenter-policy-6fa1680: body, brief, title, because The tenter policy changed again in 6fa1680 and needs the operator approval
 - 12-19 09:45 board-write by lyt:orch: renamed approve-tenter-policy-0822a00 to approve-tenter-policy-6fa1680, because The tenter policy changed again in 6fa1680; one approval covers the current content
 
 ## T3 lyt-add-praise
