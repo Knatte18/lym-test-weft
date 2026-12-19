@@ -27,7 +27,7 @@ An entry waits only on the open entries it names under After, so the entries in 
 
 | # | Prio | Note | Slug | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- |
-| U1 |  | **Approve the hub tenter policy of 0822a00**<br>• Run lym tenter approve for the changed _tenter policy from your own terminal | [`approve-tenter-policy-6fa1680`](design-approve-tenter-policy-6fa1680.md) |  | 13h<br>13h |  |
+| U1 |  | **Approve the hub tenter policy of 6fa1680**<br>• Run lym tenter approve for the changed _tenter policy (local TCP allowed) from your own terminal | [`approve-tenter-policy-6fa1680`](design-approve-tenter-policy-6fa1680.md) |  | 13h<br>0m |  |
 
 ## Features (1)
 
