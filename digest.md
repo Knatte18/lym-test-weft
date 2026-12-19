@@ -1,7 +1,11 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-19T16:39:44Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-19T16:39:58Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
+
+## U1 approve-tenter-policy-9bab5f8
+
+- 12-19 16:39 board-write by lyt:orch: renamed approve-tenter-policy-6fa1680 to approve-tenter-policy-9bab5f8, because The operator took in the shipped policy as 9bab5f8; one approval covers it
 
 ## U1 approve-tenter-policy-6fa1680
 
