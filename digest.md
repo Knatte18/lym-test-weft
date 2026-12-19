@@ -1,6 +1,6 @@
 # Hub digest
 
-The important events of the 24 hours up to 2026-12-19T09:53:46Z UTC, newest first, grouped by entry.
+The important events of the 24 hours up to 2026-12-19T16:21:31Z UTC, newest first, grouped by entry.
 It is rendered from `_lym/events/hub-events.jsonl` on every change of the record and is overwritten.
 
 ## U1 approve-tenter-policy-6fa1680
@@ -20,6 +20,7 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 
 ## Events with no entry
 
+- 12-19 16:21 settle by lyt:RELAY: mailed lyt:orch the notice item with its info instruction, because the info verdict of the item's kind
 - 12-19 09:53 settle by lyt:RELAY: mailed lyt:orch the notice item with its info instruction, because the info verdict of the item's kind
 - 12-19 09:53 settle by lyt:RELAY: mailed lyt:orch the notice item with its info instruction, because the info verdict of the item's kind
 - 12-19 09:53 settle by lyt:RELAY: mailed lyt:orch the notice item with its info instruction, because the info verdict of the item's kind
@@ -51,5 +52,4 @@ It is rendered from `_lym/events/hub-events.jsonl` on every change of the record
 - 12-18 19:58 settle by lyt:AUTONOMY: mailed lyt:orch the tidy item with its orch instruction, because the orch verdict of the item's row
 - 12-18 19:50 settle by lyt:AUTONOMY: mailed lyt:orch the triage item with its orch instruction, because the orch verdict of the item's row
 - 12-18 19:49 settle by lyt:RELAY: mailed lyt:orch the notice item with its info instruction, because the info verdict of the item's kind
-- 12-18 13:31 settle by lyt:RELAY: took over 0 forwards, 0 answerers, 1 held halts and 0 waits, because the run relay took over the relay files the autonomy module of an older build left
 
