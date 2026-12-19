@@ -1,6 +1,6 @@
 # P0 Root: entries under no project
 
-Rendered 2026-12-19 16:21 UTC; every age below is as of then.
+Rendered 2026-12-19 16:39 UTC; every age below is as of then.
 Under: [Board](README.md).
 
 Owner `neve`
@@ -27,7 +27,7 @@ An entry waits only on the open entries it names under After, so the entries in 
 
 | # | Prio | Note | Slug | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- |
-| U1 |  | **Approve the hub tenter policy of 6fa1680**<br>• Take in lym shipped agent policy of 7817994d6, then run lym tenter approve from your own terminal | [`approve-tenter-policy-6fa1680`](design-approve-tenter-policy-6fa1680.md) |  | 20h<br>0m |  |
+| U1 |  | **Approve the hub tenter policy of 6fa1680**<br>• Take in lym shipped agent policy of 7817994d6, then run lym tenter approve from your own terminal | [`approve-tenter-policy-9bab5f8`](design-approve-tenter-policy-9bab5f8.md) |  | 20h<br>18m |  |
 
 ## Features (1)
 

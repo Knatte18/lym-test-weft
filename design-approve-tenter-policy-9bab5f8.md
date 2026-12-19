@@ -1,6 +1,6 @@
 # Approve the hub tenter policy of 6fa1680
 
-`approve-tenter-policy-6fa1680` · Note · user
+`approve-tenter-policy-9bab5f8` · Note · user
 
 The hub's tenter policy in `_bolt/_tenter/grants.yaml` changed again in commit `6fa1680` of the Bolt checkout, on top of `0822a00`.
 Until this content is approved on this machine, tenter refuses the next launch or restart of a tented session in this hub.
