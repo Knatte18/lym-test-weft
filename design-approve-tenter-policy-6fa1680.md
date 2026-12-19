@@ -27,4 +27,16 @@ If `0822a00` was never approved here, the same approval also takes in its change
 - Names in its header the `lym sandbox` route through the hub's own creel socket,
   and the connect the private `/tmp` gives on every socket under lym's temp root.
 
+## Drift from lym's shipped policy
+
+lym now reports that the hub policy differs from lym's shipped agent policy, `internal/tenting/agentpolicy/grants.yaml` as of loomyard `7817994d6`, at:
+`env.set.GOCACHE`, `env.set.GOMODCACHE`, `grants.agent-cache`, `grants.agent-go-build-cache`, `grants.agent-go-module-cache`,
+`grants.cargo-bin`, `grants.etc.except`, `grants.fnm-node`, `grants.git-user-config`, `grants.gitconfig`, `grants.rustup`,
+`grants.uv-python`, `network.proxy.untrusted.budgets.session_bytes`, `placeholders.agent_cache`, `private.home.size`,
+`private.tmp.size` and `required`.
+
+The shipped policy raises `session_bytes` from 16384 to 1048576, which ends the repeated budget notices (loomyard issue 510).
+Taking the shipped policy in, as `0822a00` did for `ef2ddaa2b`, and then approving once covers both steps.
+Keep `local_tcp: allow`; the shipped policy sets it too.
+
 Close this note done once the approval passes.
