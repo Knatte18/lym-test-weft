@@ -1,6 +1,6 @@
 # Approve the hub tenter policy of 0822a00
 
-`approve-tenter-policy-0822a00` · Note · user
+`approve-tenter-policy-6fa1680` · Note · user
 
 The hub's tenter policy in `_bolt/_tenter/grants.yaml` changed in commit `0822a00` of the Bolt checkout, which takes in lym's shipped agent policy of `ef2ddaa2b`.
 Until this content is approved on this machine, tenter refuses the next launch or restart of a tented session in this hub.

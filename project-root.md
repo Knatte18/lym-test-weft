@@ -1,6 +1,6 @@
 # P0 Root: entries under no project
 
-Rendered 2026-12-18 21:14 UTC; every age below is as of then.
+Rendered 2026-12-19 09:45 UTC; every age below is as of then.
 Under: [Board](README.md).
 
 Owner `neve`
@@ -27,10 +27,10 @@ An entry waits only on the open entries it names under After, so the entries in 
 
 | # | Prio | Note | Slug | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- |
-| U1 |  | **Approve the hub tenter policy of 0822a00**<br>• Run lym tenter approve for the changed _tenter policy from your own terminal | [`approve-tenter-policy-0822a00`](design-approve-tenter-policy-0822a00.md) |  | 1h<br>1h |  |
+| U1 |  | **Approve the hub tenter policy of 0822a00**<br>• Run lym tenter approve for the changed _tenter policy from your own terminal | [`approve-tenter-policy-6fa1680`](design-approve-tenter-policy-6fa1680.md) |  | 13h<br>13h |  |
 
 ## Features (1)
 
 | # | Prio | Note | Slug | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- |
-| F1 |  | **Decide the next cut in the brokered git commit** | [`gitshim-commit-timing-decisions`](design-gitshim-commit-timing-decisions.md) |  | 14h<br>14h |  |
+| F1 |  | **Decide the next cut in the brokered git commit** | [`gitshim-commit-timing-decisions`](design-gitshim-commit-timing-decisions.md) |  | 1d<br>1d |  |

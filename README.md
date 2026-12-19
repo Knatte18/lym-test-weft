@@ -1,6 +1,6 @@
 # Board
 
-Rendered 2026-12-18 21:14 UTC; every age below is as of then.
+Rendered 2026-12-19 09:45 UTC; every age below is as of then.
 Prime owner: `neve`.
 
 ## Settings
@@ -18,7 +18,7 @@ As read on `neve`.
 | Intake | every `60` min, triage wait `24` h; automatic, since the root's autonomy is full |
 | Default recipe | `darn` |
 | Default profiles | arras `solid`, darn `light`, motif `solid`, raddle `light`, tapestry `solid` |
-| Re-login | `A [1]` 11d 22h left, until Dec 30 19:48 UTC; `B [2]` 9d 12h left, until Dec 28 09:40 UTC |
+| Re-login | `A [1]` 11d 10h left, until Dec 30 19:48 UTC; `B [2]` 8d 23h left, until Dec 28 09:40 UTC |
 
 Tasks are grouped by dependency layer and notes by type.
 An entry waits only on the open entries it names under After, so the entries in one layer can run in parallel.
@@ -44,10 +44,10 @@ Owner `neve`
 
 | # | Prio | Note | Slug | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- |
-| U1 |  | **Approve the hub tenter policy of 0822a00**<br>• Run lym tenter approve for the changed _tenter policy from your own terminal | [`approve-tenter-policy-0822a00`](design-approve-tenter-policy-0822a00.md) |  | 1h<br>1h |  |
+| U1 |  | **Approve the hub tenter policy of 0822a00**<br>• Run lym tenter approve for the changed _tenter policy from your own terminal | [`approve-tenter-policy-6fa1680`](design-approve-tenter-policy-6fa1680.md) |  | 13h<br>13h |  |
 
 ### Features (1)
 
 | # | Prio | Note | Slug | Account | Age<br>Revised | Labels |
 | --- | --- | --- | --- | --- | --- | --- |
-| F1 |  | **Decide the next cut in the brokered git commit** | [`gitshim-commit-timing-decisions`](design-gitshim-commit-timing-decisions.md) |  | 14h<br>14h |  |
+| F1 |  | **Decide the next cut in the brokered git commit** | [`gitshim-commit-timing-decisions`](design-gitshim-commit-timing-decisions.md) |  | 1d<br>1d |  |
